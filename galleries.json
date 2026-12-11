@@ -2062,5 +2062,21 @@
     "year": 2017,
     "month": 2,
     "day": 20
+  },
+  "349840d1-104f-4a9d-9465-2b1e3a94178f": {
+    "name": "Col des Ayes ( Chartreuse )",
+    "date": "2026-12-08",
+    "description": "Un petit tour au dessus de la mer de nuages ( 1050m )",
+    "year": 2026,
+    "month": 12,
+    "day": 8
+  },
+  "6f22fcd7-49b7-4c3d-a8a3-96e4c793316b": {
+    "name": "Mont Colombier ( Bauges )",
+    "date": "2026-11-14",
+    "description": "Avant la neige , un joli sommet des Bauges ",
+    "year": 2026,
+    "month": 11,
+    "day": 14
   }
 }

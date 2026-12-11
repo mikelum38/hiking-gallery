@@ -24,5 +24,6 @@
   },
   "files.maxMemoryForLargeFilesMB": 2048,
   "search.maxFileSize": "5MB",
-  "makefile.configureOnOpen": false
+  "makefile.configureOnOpen": false,
+  "python.terminal.useEnvFile": true
 }
