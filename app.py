@@ -2272,7 +2272,7 @@ def year_view(year):
                     galleries_by_month[month_key]['cover'] = gallery['cover_image']
                     # Optimize cover image URL
                     galleries_by_month[month_key]['optimized_cover'] = get_cloudinary_background_url(gallery['cover_image'])
-                    app.logger.info(f"Galerie ajoutée pour {year}: {gallery['name']}")
+                    app.logger.debug(f"Galerie ajoutée pour {year}: {gallery['name']}")
         except Exception as e:
             app.logger.error(f"Erreur lors du traitement de la galerie {gallery_id}: {str(e)}")
     

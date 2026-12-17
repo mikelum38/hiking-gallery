@@ -2078,5 +2078,37 @@
     "year": 2026,
     "month": 11,
     "day": 14
+  },
+  "d7bdf325-d715-4287-9032-ced4f7193249": {
+    "name": "Grand Rocher",
+    "date": "2026-12-16",
+    "description": "Retour au grand rocher pour profiter du soleil , avec la boucle du crêt du poulet .",
+    "year": 2026,
+    "month": 12,
+    "day": 16
+  },
+  "90de9b78-b0da-41e5-9c82-b6f0dcaf51c3": {
+    "name": "Grand Chat",
+    "date": "2026-12-15",
+    "description": "Une belle sortie neige avec raquettes , première de l'année , sur les crêtes du grand chat .",
+    "year": 2026,
+    "month": 12,
+    "day": 15
+  },
+  "db5fb6f3-134d-4f8e-87cc-6c151136591a": {
+    "name": "La Croix d'Allant ( Bauges )",
+    "date": "2026-12-06",
+    "description": "Escapade dans les Bauges , pour un petit sommet au soleil ( peu de neige ) ",
+    "year": 2026,
+    "month": 12,
+    "day": 6
+  },
+  "9de49747-519d-449f-beed-1102fa37aca9": {
+    "name": "Grand Rocher",
+    "date": "2026-12-05",
+    "description": "Retour au grand rocher autrement, via le col de merdaret , en traversée ; pas mal de neige et sans raquettes .",
+    "year": 2026,
+    "month": 12,
+    "day": 5
   }
 }

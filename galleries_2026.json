@@ -816,5 +816,320 @@
     "month": 11,
     "day": 14,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1796994962/g6uki9e6bnawsfn73gb6.jpg"
+  },
+  "d7bdf325-d715-4287-9032-ced4f7193249": {
+    "name": "Grand Rocher",
+    "date": "2026-12-16",
+    "description": "Retour au grand rocher pour profiter du soleil , avec la boucle du crêt du poulet .",
+    "distance": null,
+    "denivele": null,
+    "photos": [
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536097/t5mxbeszt8axgpmgovdo.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536099/pch5sazj0ngbddpgnq16.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536100/w7tjkrqi23dlragcngyb.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536101/ukv6bzfhajim7h4sg316.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536101/aqah66sgppmmt3tzndac.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536102/bkiv7exrfyni1o4in132.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536103/kisyo2wtdrqphntimmzf.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536104/swpz6qtgseefqzv298wc.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536105/anhaeecfcgypvgt9ir8v.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536106/uc8xd7yj87idfrj83pcd.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536107/i7qt8fhjlzlh5awzaiyu.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536108/eqvwnmkyextudkyydf81.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536109/plxv9unplg6kugx1euoo.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536110/xj9vq0wtcm6ywpvd92zv.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536110/p3wb4nzifnzuhmbcpf4v.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536112/rdabt31tedtubxnzxmco.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536113/rxvghyitgz3igy6lppjr.jpg"
+      }
+    ],
+    "lat": 45.188529,
+    "lon": 5.724524,
+    "year": 2026,
+    "month": 12,
+    "day": 16,
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536012/ikcplcf5n8f9bmb6jckw.jpg"
+  },
+  "90de9b78-b0da-41e5-9c82-b6f0dcaf51c3": {
+    "name": "Grand Chat",
+    "date": "2026-12-15",
+    "description": "Une belle sortie neige avec raquettes , première de l'année , sur les crêtes du grand chat .",
+    "distance": null,
+    "denivele": null,
+    "photos": [
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536523/o2yx43ab819mpejy6m6r.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536524/yduyjfxwpj7uxjgphb5k.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536525/c13webtkd57jhuwauwe8.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536526/gdokpocwmj4legtjemvx.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536527/v6dtpsfmdky8fksbtgwl.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536528/zlvnkea2x85vdcoxwfsl.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536529/hu3hxlz0yncc9gu2p6sr.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536529/afpp99c5snkxtwdkzayy.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536530/b73zopbb0kkmf69cgazc.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536531/srwibumfnd0ctibfspfu.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536532/gq3wmm7sy6obdruyanne.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536533/sp5xgntixqqnmo9az2gt.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536534/v8e9prkgxkho1wrf5eeg.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536536/we06p3do3appmpdcnqmk.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536537/mr3u6z4t07blnc6g9sgm.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536538/rza5lyozaoq63dar9keo.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536538/uzwnrvvccmrkxy23qq6d.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536539/kzmcaektvipmtidxvvz9.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536540/qt3jkm4wubaw2mxnjdye.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536541/m9xvzgispx0i9wqplce5.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536542/xgvi3mcumma6cf0t7yxp.jpg"
+      }
+    ],
+    "lat": 45.188529,
+    "lon": 5.724524,
+    "year": 2026,
+    "month": 12,
+    "day": 15,
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536213/tnsokhnyokbfwtkeyftv.jpg"
+  },
+  "db5fb6f3-134d-4f8e-87cc-6c151136591a": {
+    "name": "La Croix d'Allant ( Bauges )",
+    "date": "2026-12-06",
+    "description": "Escapade dans les Bauges , pour un petit sommet au soleil ( peu de neige ) ",
+    "distance": null,
+    "denivele": null,
+    "photos": [
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536763/umtpkf7kukg4hvaptt8z.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536764/q1mpffezgflelaqswtmi.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536765/hl5ogr2furvliu9gwbnm.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536766/cnlixdhciu7rhw1hwunk.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536768/s9i30sdknasr1k3cpaxl.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536770/jvigo21w2lmw4gtktfqh.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536771/h5gkgy38yhjopptt1rln.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536771/x270fqfyl2xlm7u659e8.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536772/dcyukjvivouv9xtbwsby.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536774/w36jlnxv20ghyhisk2ri.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536775/uaduwi7kwr9rq7oldgjq.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536776/jpi4rwnfcdregd27yw3b.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536777/zbg2cwa856k6dqorbcfv.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536778/cgcprkh5yfrztvuejvcr.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536779/vutjg2nqrbdxm2duvfaf.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536780/xbcmde2ologep08icdch.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536781/opxpjs1vtnp2f4gt9ogn.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536782/whdfmjagn33khu5wn9qa.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536783/xbyxgx3fby09idvhor5e.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536784/mkxyjukzuwzpczetr2bq.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536785/ywmfdsewsn3lgeordmr1.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536785/ndclpp1mumzdvggsbh9b.jpg"
+      }
+    ],
+    "lat": 45.91667,
+    "lon": 6.13333,
+    "year": 2026,
+    "month": 12,
+    "day": 6,
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536708/jo2txfxpqrvicmcfwk8b.jpg"
+  },
+  "9de49747-519d-449f-beed-1102fa37aca9": {
+    "name": "Grand Rocher",
+    "date": "2026-12-05",
+    "description": "Retour au grand rocher autrement, via le col de merdaret , en traversée ; pas mal de neige et sans raquettes .",
+    "distance": null,
+    "denivele": null,
+    "photos": [
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537063/bdq7rlot93crdyzagwth.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537064/xl3flvdqnh63s7uufgih.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537065/ymlx5pinclh201y1pzn2.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537066/jhwhfmyq6jn17tgdng8i.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537068/eygebeara61qtkkxcmkh.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537068/pwxcdi2idq57utq96arv.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537069/nemt8qh1rssu2pzmbdhc.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537070/g2r2nzfpjai6pqfcmoz6.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537071/qjmwxwvgmjjxbnomumyl.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537073/u9pxgnwuvds6ymxnclzt.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537074/wublsrz2hwrhjtdvshno.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537075/w5zimvwv1ywksxiue8hz.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537076/oebmb64czivpcic7bppq.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537077/gusckkx3cxeqwiderjbs.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537078/hqljocgb4wxuczhwjvrf.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537079/rezleng82q1otyillzem.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537080/qpnr2frupcz0cjj8zjzu.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537081/mtgj36g0mqtnqybxqc41.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537082/agpsfmfjmrfkjf5eju9a.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537083/fpnhlzrrkgdzhxixcb4n.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537084/wbcrihblbrezkkejyxnu.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537085/sm3u431hv2rml9xt3dny.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537086/woqqkts2l2iaewukfhst.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537087/labvo2347eaoi5qqfslv.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797537088/eegbhejj5zjw8y5j1yob.jpg"
+      }
+    ],
+    "lat": 45.188529,
+    "lon": 5.724524,
+    "year": 2026,
+    "month": 12,
+    "day": 5,
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536997/cy8y8whyizgmzgngu6wl.jpg"
   }
 }
