@@ -343,10 +343,15 @@ class SearchEngine:
         gallery = self.galleries.get(gallery_id)
         if not gallery:
             return None
-        
+
+        # Injecter l'ID (clé du dictionnaire) pour que le template puisse
+        # générer le lien /gallery/<id>
+        gallery_with_id = gallery.copy()
+        gallery_with_id['id'] = gallery_id
+
         # Si déjà cover_image, retourner directement
         if gallery.get('cover_image'):
-            return gallery
+            return gallery_with_id
         
         # Sinon, chercher dans le fichier annuel
         date = gallery.get('date', '')
@@ -362,14 +367,14 @@ class SearchEngine:
                     annual_gallery = annual_galleries.get(gallery_id)
                     if annual_gallery and annual_gallery.get('cover_image'):
                         # Ajouter cover_image à la galerie
-                        gallery_with_cover = gallery.copy()
+                        gallery_with_cover = gallery_with_id.copy()
                         gallery_with_cover['cover_image'] = annual_gallery['cover_image']
                         return gallery_with_cover
             except (ValueError, FileNotFoundError, json.JSONDecodeError):
                 pass
         
         # Retourner la galerie sans cover_image
-        return gallery
+        return gallery_with_id
     
     def get_gallery(self, gallery_id: str) -> Optional[Dict]:
         """Récupère une galerie par son ID"""
