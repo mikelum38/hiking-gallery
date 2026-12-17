@@ -661,7 +661,7 @@
             
             // Positionner chaque bloc en 3D
             const angle = anglePerItem * index;
-            const radius = 500;
+            const radius = window.innerWidth <= 768 ? 400 : 500;
             block.style.transform = `
                 translate(-50%, -50%) rotateY(${-angle}deg) translateZ(${radius}px)
             `;
@@ -917,3 +917,128 @@
         }
     }
     </style>
+    <style>
+    /* ===== Correctifs mobile : roue, titre et boutons ===== */
+    @media (max-width: 768px) {
+        /* L'animation d'intro fige transform: scale(1) et annule les media queries */
+        .wheel-container {
+            animation: none;
+            transform: scale(0.56);
+            margin-top: 0;
+        }
+
+        .main-title {
+            top: 85px;
+            font-size: 2rem;
+            letter-spacing: 2px;
+        }
+
+        /* Boutons du haut : version icône seule pour ne pas masquer le titre */
+        .nav-btn,
+        .treks-btn,
+        .flowers-btn {
+            font-size: 0;
+            gap: 0;
+            padding: 0.7rem;
+        }
+
+        .nav-btn i,
+        .treks-btn i,
+        .flowers-btn i {
+            font-size: 1.05rem;
+        }
+
+        .nav-btn {
+            top: 20px;
+            right: 15px;
+        }
+
+        .treks-btn {
+            top: 78px;
+            right: 15px;
+        }
+
+        .flowers-btn {
+            top: 136px;
+            right: 15px;
+        }
+
+        /* Cartes de la roue plus lisibles sur petit écran */
+        .year-card {
+            padding: 8px;
+            background: rgba(0, 0, 0, 0.55) !important;
+        }
+
+        .year-card h2 {
+            font-size: 3.5rem;
+            margin-bottom: 4px;
+            text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+        }
+
+        .year-card p {
+            font-size: 1.4rem;
+            line-height: 1.3;
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        .year-card.central h2 {
+            font-size: 4rem;
+        }
+
+        .year-card.central p {
+            font-size: 1.45rem;
+        }
+
+        /* Flèches de contrôle remontées pour dégager les boutons du bas */
+        .controls {
+            bottom: 240px;
+            gap: 3rem;
+        }
+
+        .control-btn {
+            width: 44px;
+            height: 44px;
+            font-size: 1.1rem;
+        }
+
+        /* Boutons du bas remontés et bien visibles */
+        .ulm-btn {
+            bottom: 185px;
+        }
+
+        .archives-btn {
+            bottom: 125px;
+        }
+
+        .stats-btn {
+            bottom: 175px;
+        }
+
+        .search-btn {
+            bottom: 115px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .wheel-container {
+            transform: scale(0.4);
+        }
+
+        .main-title {
+            top: 85px;
+            font-size: 1.6rem;
+            letter-spacing: 1px;
+        }
+
+        .controls {
+            bottom: 235px;
+            gap: 2.5rem;
+        }
+
+        .control-btn {
+            width: 40px;
+            height: 40px;
+        }
+    }
+    </style>
+
