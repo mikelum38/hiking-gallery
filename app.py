@@ -2233,7 +2233,7 @@ def delete_animal(animal_id):
 @app.route('/<int:year>')
 def year_view(year):
     # Validation de l'année
-    if year < 2008 or year > 2026:
+    if year < 2008 or year > 2027:
         abort(404)
     
     # OPTIMISATION : Charger uniquement les galeries de l'année demandée

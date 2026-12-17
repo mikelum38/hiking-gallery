@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2027 : Nouveaux horizons - Escapades en altitude</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <style>
+        body {
+            overflow: hidden;
+        }
+
+        /* Fond par défaut avant la première galerie */
+        .home-hero {
+            height: 100vh;
+            background-image: linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5)), url('{{ cover_image_url or "https://res.cloudinary.com/dfuzvu8c5/image/upload/f_auto,q_auto/image_316571ba_jtxomu" }}');
+            background-size: cover;
+            background-position: center;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            text-align: center;
+            color: white;
+            padding-top: 4rem;
+            animation: fadeIn 1.5s ease-out forwards;
+        }
+
+        .home-hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 600;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+            letter-spacing: 1px;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: slideUp 1s ease-out forwards 0.5s;
+        }
+
+        .home-hero p {
+            font-family: 'Poppins', sans-serif;
+            font-size: 1.2rem;
+            font-weight: 300;
+            margin: 1rem 0 3rem;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.5);
+            max-width: 600px;
+            letter-spacing: 0.5px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: slideUp 1s ease-out forwards 0.8s;
+        }
+
+        .year-tag {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 0.4rem 1.2rem;
+            border-radius: 30px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 0.9rem;
+            font-weight: 500;
+            letter-spacing: 0.2rem;
+            margin-top: 1rem;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+            opacity: 0;
+            animation: slideUp 1s ease-out forwards 1.4s, yearTagPulse 2s ease-in-out infinite 2.4s;
+        }
+
+        @keyframes yearTagPulse {
+            0%, 100% {
+                transform: scale(1);
+                box-shadow: 0 0 0 rgba(255, 255, 255, 0.4);
+            }
+            50% {
+                transform: scale(1.05);
+                box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+            }
+        }
+
+        .add-hike-btn {
+            font-family: 'Poppins', sans-serif;
+            background-color: white;
+            color: #2c3e50;
+            padding: 0.8rem 1.8rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+            margin-top: 1rem;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: slideUp 1s ease-out forwards 1.1s;
+        }
+
+        .add-hike-btn i {
+            margin-right: 8px;
+            font-size: 0.9rem;
+        }
+
+        .add-hike-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            background-color: #f8f9fa;
+        }
+
+        .month-card {
+            flex: 0 0 248px !important;
+            scroll-snap-align: start;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            height: 180px;
+            position: relative;
+        }
+
+        .month-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+
+        .month-name {
+            font-size: 1.3rem;
+            margin: 0;
+            font-weight: 500;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8);
+            margin-bottom: 0.3rem;
+        }
+
+        .gallery-count {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        .nav-buttons {
+            position: fixed;
+            top: 20px;
+            left: 20px;
+            z-index: 1000;
+        }
+
+        .back-link {
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            white-space: nowrap;
+        }
+
+        .back-link:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        .back-link i {
+            font-size: 1.1rem;
+        }
+
+        .right-buttons {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            z-index: 100;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 1rem 0.8rem;
+            border-radius: 30px;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            max-height: calc(100vh - 120px);
+            overflow-y: auto;
+        }
+
+        .nav-btn {
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            padding: 0.6rem 1.2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(5px);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            white-space: nowrap;
+        }
+
+        .nav-btn:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        .right-buttons .nav-btn {
+            width: 40px;
+            height: 40px;
+            padding: 0.8rem;
+            overflow: hidden;
+        }
+
+        .right-buttons .nav-btn:hover {
+            width: auto;
+            padding: 0.8rem 1.6rem;
+        }
+
+        .right-buttons .nav-btn span {
+            opacity: 0;
+            width: 0;
+            transition: opacity 0.3s ease, width 0.3s ease;
+        }
+
+        .right-buttons .nav-btn:hover span {
+            opacity: 1;
+            width: auto;
+        }
+
+        .months-container {
+            position: absolute;
+            bottom: 2rem;
+            left: 0;
+            right: 0;
+            padding: 0 2rem;
+            z-index: 2;
+            opacity: 0;
+            transform: translateY(30px);
+            animation: slideUp 1s ease-out forwards 1.7s;
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .months-scroll {
+            display: flex;
+            overflow-x: auto;
+            scroll-behavior: smooth;
+            -webkit-overflow-scrolling: touch;
+            gap: 1rem;
+            padding: 1rem;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            position: relative;
+            cursor: grab;
+        }
+        
+        .months-scroll:active {
+            cursor: grabbing;
+        }
+
+        .months-scroll::-webkit-scrollbar {
+            display: none;
+        }
+
+        .month-cover {
+            width: 100%;
+            height: 100%;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        .month-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            padding: 1rem;
+            background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+            color: white;
+        }
+
+        .nav-button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            z-index: 10;
+            transition: all 0.3s ease;
+        }
+
+        .nav-button:hover {
+            background: white;
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .nav-button.prev {
+            left: 10px;
+        }
+
+        .nav-button.next {
+            right: 10px;
+        }
+
+        .nav-button svg {
+            width: 24px;
+            height: 24px;
+            fill: #333;
+        }
+
+        .modal {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            width: 90%;
+            max-width: 500px;
+            display: none;
+            position: fixed;
+            z-index: 1000;
+        }
+
+        .modal-content {
+            position: relative;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: #333;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.5rem;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 1rem;
+            box-sizing: border-box;
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 1rem;
+            justify-content: flex-end;
+        }
+
+        .submit-button,
+        .cancel-button {
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .submit-button {
+            background: #4CAF50;
+            color: white;
+        }
+
+        .cancel-button {
+            background: #f44336;
+            color: white;
+        }
+
+        .alert {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            color: #333;
+            padding: 1rem 1.5rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            z-index: 1000;
+            animation: slideIn 0.3s ease-out;
+        }
+
+        @media (max-width: 768px) {
+            .home-hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .home-hero p {
+                font-size: 1rem;
+            }
+
+            .month-card {
+                flex: 0 0 248px !important;
+                height: 160px;
+            }
+
+            .month-name {
+                font-size: 1.1rem;
+            }
+
+            .gallery-count {
+                font-size: 0.9rem;
+            }
+
+            .nav-button {
+                width: 35px;
+                height: 35px;
+            }
+
+            .nav-button svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .nav-button.prev {
+                left: 10px;
+            }
+
+            .nav-button.next {
+                right: 10px;
+            }
+
+            .months-container {
+                padding: 0 1rem;
+                bottom: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .alert {
+                top: 10px;
+                right: 10px;
+                left: 10px;
+                gap: 0.4rem;
+                flex-direction: column;
+                align-items: flex-end;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .home-hero, .home-hero h1, .home-hero p, .add-hike-btn, .back-link, .months-container {
+            will-change: transform, opacity;
+        }
+
+        /* Bouton musique flottant */
+        .audio-control {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            backdrop-filter: blur(5px);
+            z-index: 1002;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .audio-control:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        .audio-hint {
+            position: fixed;
+            bottom: 90px;
+            left: 30px;
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            z-index: 1002;
+            animation: fadeIn 1s ease-out 2s both;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-buttons">
+        <a href="{{ url_for('years') }}" class="back-link"><i class="fas fa-arrow-left"></i> Retour</a>
+    </div>
+
+    <div class="home-hero">
+        <h1>2027 : Nouveaux horizons</h1>
+        <p>Une nouvelle année d'évasions en altitude</p>
+        <div class="year-tag">2027</div>
+        {% if dev_mode %}
+        <button class="add-hike-btn" onclick="toggleCreateGallery()">
+            <i class="fas fa-plus"></i> Ajouter une randonnée
+        </button>
+        {% endif %}
+    </div>
+
+    <div class="months-container">
+        <button class="nav-button prev" onclick="scrollMonths('prev')">
+            <svg viewBox="0 0 24 24">
+                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+            </svg>
+        </button>
+        <button class="nav-button next" onclick="scrollMonths('next')">
+            <svg viewBox="0 0 24 24">
+                <path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
+            </svg>
+        </button>
+        <div class="months-scroll">
+            {% for month, data in galleries_by_month.items()|sort(attribute='1.month') %}
+            <a href="{{ url_for('month_galleries', year=data.year, month=data.month) }}" class="month-card">
+                    <div class="month-cover"
+                    {% if data.galleries|length > 0 and data.galleries[0].photos|length > 0 %}
+                        {% set first_gallery = data.galleries[0] %}
+                        {% set first_photo_url = first_gallery.photos[0].url %}
+                        {% set transformations = 'f_auto,q_auto,w_400,h_300,c_fill' %}
+                        {% set optimized_cover_url = first_photo_url|replace('/upload/', '/upload/' + transformations + '/') %}
+                        style="background-image: url('{{ optimized_cover_url }}')"
+                    {% endif %}>
+                    <div class="month-overlay">
+                        <h2 class="month-name">{{ month.split(' ')[0] }}</h2>
+                    </div>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+
+    {% with messages = get_flashed_messages() %}
+        {% if messages %}
+            {% for message in messages %}
+                <div class="alert">{{ message }}</div>
+            {% endfor %}
+        {% endif %}
+    {% endwith %}
+
+    {% if dev_mode %}
+    <div id="createGalleryForm" class="modal">
+        <div class="modal-content">
+            <form action="{{ url_for('create_gallery') }}" method="post" enctype="multipart/form-data">
+                <h2>Nouvelle randonnée</h2>
+                
+                <div class="form-group">
+                    <label for="name">Nom de la randonnée:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="date">Date:</label>
+                    <input type="date" id="date" name="date" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="description">Description:</label>
+                    <textarea id="description" name="description"></textarea>
+                </div>
+                
+                <div class="form-group">
+                    <label for="cover_image">Image de couverture:</label>
+                    <input type="file" id="cover_image" name="cover_image" accept="image/*">
+                </div>
+                
+                <div class="button-group">
+                    <button type="submit" class="submit-button">Créer</button>
+                    <button type="button" class="cancel-button" onclick="toggleCreateGallery()">Annuler</button>
+                </div>
+            </form>
+        </div>
+    </div>
+    {% endif %}
+
+    <script>
+        function scrollMonths(direction) {
+            const container = document.querySelector('.months-scroll');
+            const cardWidth = document.querySelector('.month-card').offsetWidth + 24;
+            const scrollAmount = direction === 'next' ? cardWidth : -cardWidth;
+            container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const monthsScroll = document.querySelector('.months-scroll');
+            const prevButton = document.querySelector('.nav-button.prev');
+            const nextButton = document.querySelector('.nav-button.next');
+            
+            // Fonction pour vérifier si le défilement est nécessaire et masquer/afficher les flèches
+            function checkScrollNeeded() {
+                const isOverflowing = monthsScroll.scrollWidth > monthsScroll.clientWidth;
+                
+                if (isOverflowing) {
+                    prevButton.style.display = 'flex';
+                    nextButton.style.display = 'flex';
+                } else {
+                    prevButton.style.display = 'none';
+                    nextButton.style.display = 'none';
+                }
+            }
+            
+            // Vérifier au chargement et au redimensionnement
+            checkScrollNeeded();
+            window.addEventListener('resize', checkScrollNeeded);
+            
+            monthsScroll.addEventListener('wheel', (e) => {
+                if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+                    e.preventDefault();
+                    monthsScroll.scrollLeft += e.deltaY * 0.8;
+                }
+            }, { passive: false });
+
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+
+            monthsScroll.addEventListener('mousedown', (e) => {
+                isDown = true;
+                startX = e.pageX - monthsScroll.offsetLeft;
+                scrollLeft = monthsScroll.scrollLeft;
+                monthsScroll.style.cursor = 'grabbing';
+                monthsScroll.style.userSelect = 'none';
+            });
+
+            monthsScroll.addEventListener('mouseleave', () => {
+                isDown = false;
+                monthsScroll.style.cursor = 'grab';
+                monthsScroll.style.removeProperty('user-select');
+            });
+
+            monthsScroll.addEventListener('mouseup', () => {
+                isDown = false;
+                monthsScroll.style.cursor = 'grab';
+                monthsScroll.style.removeProperty('user-select');
+            });
+
+            monthsScroll.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - monthsScroll.offsetLeft;
+                const walk = (x - startX) * 2;
+                monthsScroll.scrollLeft = scrollLeft - walk;
+            });
+
+            document.addEventListener('selectstart', (e) => {
+                if (isDown) {
+                    e.preventDefault();
+                }
+            });
+        });
+
+        function toggleCreateGallery() {
+            const form = document.getElementById('createGalleryForm');
+            form.style.display = form.style.display === 'none' ? 'block' : 'none';
+        }
+
+        // Fond musical de la page 2027
+        // ⚠️ MORCEAU : static/audio/2027.mp3
+        document.addEventListener('DOMContentLoaded', () => {
+            const bgMusic = document.getElementById('bgMusic');
+            const audioIcon = document.getElementById('audioIcon');
+            const audioHint = document.getElementById('audioHint');
+            let isPlaying = false;
+
+            window.toggleAudio = function() {
+                if (isPlaying) {
+                    bgMusic.pause();
+                    audioIcon.className = 'fas fa-volume-mute';
+                } else {
+                    bgMusic.play().catch(() => {});
+                    audioIcon.className = 'fas fa-volume-up';
+                }
+                isPlaying = !isPlaying;
+            };
+
+            // Masquer l'indice après le premier clic sur le bouton musique
+            document.getElementById('audioBtn').addEventListener('click', () => {
+                audioHint.style.display = 'none';
+            });
+        });
+    </script>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="{{ url_for('cached_static', filename='audio/2027.mp3') }}" type="audio/mp3">
+        Votre navigateur ne supporte pas l'élément audio.
+    </audio>
+
+    <button id="audioBtn" class="audio-control" onclick="toggleAudio()" title="Musique">
+        <i class="fas fa-volume-mute" id="audioIcon"></i>
+    </button>
+
+    <div id="audioHint" class="audio-hint">
+        🎵 Cliquez pour la musique de 2027
+    </div>
+</body>
+</html>

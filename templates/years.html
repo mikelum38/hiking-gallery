@@ -247,6 +247,7 @@
         .year-link:nth-child(17) .year-card { background: linear-gradient(135deg, rgba(128, 222, 234, 0.2), rgba(128, 222, 234, 0.4)); }
         .year-link:nth-child(18) .year-card { background: linear-gradient(135deg, rgba(255, 195, 0, 0.2), rgba(255, 195, 0, 0.4)); }
         .year-link:nth-child(19) .year-card { background: linear-gradient(135deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.4)); }
+        .year-link:nth-child(20) .year-card { background: linear-gradient(135deg, rgba(144, 238, 144, 0.2), rgba(144, 238, 144, 0.4)); }
 
         .year-card:hover {
             transform: scale(1.05);
@@ -634,12 +635,13 @@
             { year: 2023, route: '/2023', desc: 'Autour du géant catalan' },
             { year: 2024, route: '/2024', desc: 'Sur la crête de la Corse' },
             { year: 2025, route: '/2025', desc: 'Au cœur du Queyras' },
-            { year: 2026, route: '/2026', desc: 'L\'Appel des sentiers' }
+            { year: 2026, route: '/2026', desc: 'L\'Appel des sentiers' },
+            { year: 2027, route: '/2027', desc: 'Nouveaux horizons' }
         ];
 
         const wheel = document.getElementById('wheel');
         let currentRotation = 0;
-        let currentCentralIndex = 18; // Index de 2026 (dernière position dans le tableau - 19 éléments)
+        let currentCentralIndex = 19; // Index de 2027 (dernière position dans le tableau - 20 éléments)
         const anglePerItem = 360 / years.length;
         
         // Rotation initiale pour centrer 2026
