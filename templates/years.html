@@ -921,6 +921,15 @@
     </style>
     <style>
     /* ===== Correctifs mobile : roue, titre et boutons ===== */
+    /* Desktop : texte foncé pour contraste sur les cartes pastel */
+    @media (min-width: 769px) {
+        .year-card h2,
+        .year-card p {
+            color: #1f2937;
+            text-shadow: 0 1px 3px rgba(255, 255, 255, 0.5);
+        }
+    }
+
     @media (max-width: 768px) {
         /* L'animation d'intro fige transform: scale(1) et annule les media queries */
         .wheel-container {
