@@ -16,3 +16,6 @@ venv/
 env/
 .env/
 .venv/
+
+# Vercel env (secrets)
+vercel.env
