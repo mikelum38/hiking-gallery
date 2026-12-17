@@ -513,6 +513,31 @@
         .home-hero, .home-hero h1, .home-hero p, .add-hike-btn, .back-link, .months-container {
             will-change: transform, opacity;
         }
+
+        @media (max-width: 768px) {
+            /* Boutons de navigation : version compacte 2 colonnes sous le titre */
+            .right-buttons {
+                top: 230px;
+                right: 10px;
+                flex-direction: row;
+                flex-wrap: wrap;
+                justify-content: flex-start;
+                width: 78px;
+                gap: 6px;
+                padding: 8px;
+                background: rgba(0, 0, 0, 0.35);
+            }
+
+            .right-buttons .nav-btn {
+                width: 32px;
+                height: 32px;
+                padding: 0;
+            }
+
+            .right-buttons .nav-btn i {
+                font-size: 0.95rem;
+            }
+        }
     </style>
 </head>
 <body>
