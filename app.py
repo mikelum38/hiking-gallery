@@ -1243,6 +1243,9 @@ def create_gallery():
             'day': date_obj.day
         })
         
+        # 3. Régénérer l'index des galeries pour que /gallery/<id> reste rapide
+        rebuild_galleries_index()
+        
         app.logger.info(f"✅ Galerie {gallery_id} sauvegardée dans les deux systèmes")
         
     except Exception as e:
