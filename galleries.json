@@ -2110,5 +2110,165 @@
     "year": 2026,
     "month": 12,
     "day": 5
+  },
+  "c887d08b-4a80-4624-849b-607157ae08d0": {
+    "name": "Lac Fourchu",
+    "date": "2026-11-01",
+    "description": "Une montée au plateau des lacs , depuis Ornon ( une première ) ",
+    "year": 2026,
+    "month": 11,
+    "day": 1
+  },
+  "9176a8b6-e5ed-4398-bc1e-692a08bf29e8": {
+    "name": "Chapeau de Napoléon ( Bauges )",
+    "date": "2026-11-08",
+    "description": "Retour dans les Bauges avec cette belle classique d'automne . ",
+    "year": 2026,
+    "month": 11,
+    "day": 8
+  },
+  "11988c40-3477-4414-8f01-af83b3bd5459": {
+    "name": "Au pied du pic St Michel",
+    "date": "2026-11-21",
+    "description": "Randonnée vers le pic de l'ours , abortée après passage délicat , on se contentera d'une longue marche dans les bois ce jour la .",
+    "year": 2026,
+    "month": 11,
+    "day": 21
+  },
+  "048b9469-b4b8-4279-87db-d5a6505cc6bf": {
+    "name": "Pointe de la Mandallaz",
+    "date": "2026-11-28",
+    "description": "Reprise contact avec la neige , par une matinée glaciale et ventée sur la crête .",
+    "year": 2026,
+    "month": 11,
+    "day": 28
+  },
+  "368c2fe6-b738-4dca-a5b7-6fae356d6c4a": {
+    "name": "Aulp du Seuil",
+    "date": "2026-11-29",
+    "description": "Retour à l'aulp du Seuil , sans les raquettes ( expo sud ) , ni crampons .",
+    "year": 2026,
+    "month": 11,
+    "day": 29
+  },
+  "757d4a99-2efe-4ac4-a836-3139e6cbace5": {
+    "name": "Grand Som",
+    "date": "2026-10-05",
+    "description": "Par la racapée puis l'arête , très belle boucle .",
+    "year": 2026,
+    "month": 10,
+    "day": 5
+  },
+  "40d26d85-c8bb-4986-afba-2b3042fc0e86": {
+    "name": "Cheval noir (2832m)",
+    "date": "2026-10-11",
+    "description": "Par le col de la Madeleine .",
+    "year": 2026,
+    "month": 10,
+    "day": 11
+  },
+  "d1001596-25dd-45f0-91a9-d94e040248c9": {
+    "name": "Grand Rocher",
+    "date": "2026-10-22",
+    "description": "Un tour au grand rocher avant l'hiver ",
+    "year": 2026,
+    "month": 10,
+    "day": 22
+  },
+  "dbfbd94e-295b-49a3-a415-b89de15acb7d": {
+    "name": "Lac de la Douche",
+    "date": "2026-10-27",
+    "description": "En chemin pour la clarée , on monte visiter ce lac bien célèbre .",
+    "year": 2026,
+    "month": 10,
+    "day": 27
+  },
+  "3308959e-6dc5-4621-b31b-77846075ad13": {
+    "name": "Les guardioles",
+    "date": "2026-10-28",
+    "description": "Exceptionnelle randonnée jusqu'aux lacs des guardioles , par le balcon intégral au dessus de la clarée .",
+    "year": 2026,
+    "month": 10,
+    "day": 28
+  },
+  "6c6b28f2-5b50-4d91-bbbe-3c5bdd85eea5": {
+    "name": "Aiguille Rouge",
+    "date": "2026-10-29",
+    "description": "Je fais découvrir ce beau sommet , comme l'an dernier .",
+    "year": 2026,
+    "month": 10,
+    "day": 29
+  },
+  "2165c6c7-d1c5-488f-a8cb-e756949f382c": {
+    "name": "Lac des Béraudes",
+    "date": "2026-10-30",
+    "description": "Le lac incontournable de la clarée , très beau en automne .",
+    "year": 2026,
+    "month": 10,
+    "day": 30
+  },
+  "d91e20dc-6e92-484d-a65e-07320e947f83": {
+    "name": "Pic de Caramentran ( 3021m )",
+    "date": "2026-09-04",
+    "description": "Montée au refuge , pour un séjour Queyras , depuis st Veran",
+    "year": 2026,
+    "month": 9,
+    "day": 4
+  },
+  "bb76ed98-f634-453e-8e11-74eee94bb1b3": {
+    "name": "Tour de la tête des Toillies",
+    "date": "2026-09-05",
+    "description": "Superbe tour avec passage en italie ",
+    "year": 2026,
+    "month": 9,
+    "day": 5
+  },
+  "f5904ea1-da9d-4293-92dc-0907a26d8b2e": {
+    "name": "Pic de la Farnéiréita ( 3134m ) ",
+    "date": "2026-09-06",
+    "description": "superbe 3000 depuis le col de la Noire ",
+    "year": 2026,
+    "month": 9,
+    "day": 6
+  },
+  "579c0af8-9b9f-40c6-8bee-cbf23e451d0a": {
+    "name": "Grand canal St Veran",
+    "date": "2026-09-07",
+    "description": "Retour à St Veran par le grand canal .",
+    "year": 2026,
+    "month": 9,
+    "day": 7
+  },
+  "601244be-ddd0-41eb-9b53-03bd02ae9d72": {
+    "name": "Pointe des Cerces (  3097m )",
+    "date": "2026-09-12",
+    "description": "Le sommet emblématique par une belle journée d'été ",
+    "year": 2026,
+    "month": 9,
+    "day": 12
+  },
+  "b71362e0-2015-4aad-a229-2bb8b8545f4c": {
+    "name": "Tête des chaudières ( Vercors )",
+    "date": "2026-09-15",
+    "description": "Un joli sommet du Vercors , que je ne connaissais pas",
+    "year": 2026,
+    "month": 9,
+    "day": 15
+  },
+  "f4a365de-9742-4754-9c44-30158db636bf": {
+    "name": "Tête de la Maille",
+    "date": "2026-09-19",
+    "description": "Retour à la Bérarde , et découverte du village détruit ...",
+    "year": 2026,
+    "month": 9,
+    "day": 19
+  },
+  "eadd5aad-2c6b-4369-90f0-39b3cec16086": {
+    "name": "Cime du Sambuis ( 2734m )",
+    "date": "2026-09-26",
+    "description": "Avant la fermeture du col , retour à la Sambuis ",
+    "year": 2026,
+    "month": 9,
+    "day": 26
   }
 }
