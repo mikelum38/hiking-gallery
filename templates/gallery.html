@@ -511,7 +511,15 @@
                     <div class="gallery-meta">
                         {{ gallery.formatted_date }}
                     </div>
-                    
+
+                    {% if gallery.get('activity') == 'velo' %}
+                    <div style="margin-top: 0.75rem;">
+                        <span style="display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; color: white; background: rgba(230, 81, 0, 0.85); backdrop-filter: blur(5px); text-transform: uppercase; letter-spacing: 0.5px;">
+                            <i class="fas fa-bicycle"></i> Sortie vélo
+                        </span>
+                    </div>
+                    {% endif %}
+
                     {% if gallery.description %}
                     <div class="gallery-description">{{ gallery.description }}</div>
                     {% endif %}
@@ -629,6 +637,13 @@
                     <div class="form-group">
                         <label for="denivele">Dénivelé (m):</label>
                         <input type="number" id="denivele" name="denivele" step="1" min="0" value="{{ gallery.get('denivele', '') }}" placeholder="Ex: 850">
+                    </div>
+                    <div class="form-group">
+                        <label for="activity">Type d'activité:</label>
+                        <select id="activity" name="activity">
+                            <option value="" {% if not gallery.get('activity') %}selected{% endif %}>Randonnée (par défaut)</option>
+                            <option value="velo" {% if gallery.get('activity') == 'velo' %}selected{% endif %}>Vélo</option>
+                        </select>
                     </div>
                     <div class="button-group">
                         <button type="button" onclick="hideEditModal()">Annuler</button>

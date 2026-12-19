@@ -1298,6 +1298,13 @@ def edit_gallery(gallery_id):
         gallery['denivele'] = int(denivele)
     elif 'denivele' in gallery:
         del gallery['denivele']
+
+    # Type d'activité (randonnée par défaut, velo, etc.)
+    activity = request.form.get('activity', '').strip()
+    if activity:
+        gallery['activity'] = activity
+    elif 'activity' in gallery:
+        del gallery['activity']
     
     # Mettre à jour la date et gérer le changement d'année
     new_date = request.form.get('date')

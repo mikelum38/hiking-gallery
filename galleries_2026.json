@@ -5639,8 +5639,6 @@
     "name": "Le Cormet de Roselend",
     "date": "2026-05-24",
     "description": "Défi cycliste s'il en est , 20 ans après",
-    "distance": null,
-    "denivele": null,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797617008/e0inm1bwqtj0duj9uirx.jpg"
@@ -5756,7 +5754,8 @@
     "year": 2026,
     "month": 5,
     "day": 24,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797616903/fqdsizdoqtzs3zxeqwzh.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797616903/fqdsizdoqtzs3zxeqwzh.jpg",
+    "activity": "velo"
   },
   "d234dfa1-0e8c-43be-a85a-2badb14922b3": {
     "name": "Les 7 laux en ski",
@@ -5972,7 +5971,8 @@
     "year": 2026,
     "month": 3,
     "day": 19,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797617574/cm8dms28tq7fruz3hv2c.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797617574/cm8dms28tq7fruz3hv2c.jpg",
+    "activity": "velo"
   },
   "8463217e-3932-4ad7-a487-a094c6b1e640": {
     "name": "Reprise vélo après grippe",
@@ -6062,7 +6062,8 @@
     "year": 2026,
     "month": 2,
     "day": 26,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797618278/pkr1gx872yd7avnfaieb.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797618278/pkr1gx872yd7avnfaieb.jpg",
+    "activity": "velo"
   },
   "2387863c-d74c-4755-b898-9e937689b683": {
     "name": "Neige au col du Barioz",
@@ -6191,7 +6192,8 @@
     "year": 2026,
     "month": 3,
     "day": 24,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797669796/sqjpi1xlr27s1ajtemyg.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797669796/sqjpi1xlr27s1ajtemyg.jpg",
+    "activity": "velo"
   },
   "b654f4dd-b49b-45e8-b730-368c785c87af": {
     "name": "Col du barioz ( par Allevard )",
@@ -6263,7 +6265,8 @@
     "year": 2026,
     "month": 4,
     "day": 4,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797672740/tefwt7qecgxcrjw7tsvg.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797672740/tefwt7qecgxcrjw7tsvg.jpg",
+    "activity": "velo"
   },
   "f6cde528-f626-4c75-9695-0be650fa3376": {
     "name": "Croix Rousse en vélo",
@@ -6419,7 +6422,8 @@
     "year": 2026,
     "month": 4,
     "day": 7,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675492/kzuakh67fiigotqogpop.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675492/kzuakh67fiigotqogpop.jpg",
+    "activity": "velo"
   },
   "722ecef6-c1e2-4dbc-983b-e1c65e1b6ac9": {
     "name": "Tour du Grand Large en vélo",
@@ -6509,7 +6513,8 @@
     "year": 2026,
     "month": 4,
     "day": 8,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675659/jvnglgzuii6w5pevyjaw.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675659/jvnglgzuii6w5pevyjaw.jpg",
+    "activity": "velo"
   },
   "ba89a03e-1068-468f-bbbc-5a9b2efc48f6": {
     "name": "col de Ayes + col du Lautaret",
@@ -6683,7 +6688,8 @@
     "year": 2026,
     "month": 4,
     "day": 10,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675918/jzdunnajtltyxakxkguh.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675918/jzdunnajtltyxakxkguh.jpg",
+    "activity": "velo"
   },
   "be0a4d71-9c36-4578-9d2f-b9b569f62dac": {
     "name": "Col de Marcieu",
@@ -6764,7 +6770,8 @@
     "year": 2026,
     "month": 4,
     "day": 15,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676230/fco0tmvp27vjbz2b0uvu.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676230/fco0tmvp27vjbz2b0uvu.jpg",
+    "activity": "velo"
   },
   "2ad57ebd-471c-4d3e-a131-ead8338c7731": {
     "name": "Col des Ayes ( 3ème )",
@@ -6830,7 +6837,8 @@
     "year": 2026,
     "month": 4,
     "day": 17,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676425/fjc4kpcmeqjp00opun8n.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676425/fjc4kpcmeqjp00opun8n.jpg",
+    "activity": "velo"
   },
   "39f46b5f-c43b-41aa-ac71-8d28be604acd": {
     "name": "Les plagnes en ski de randonnée",
@@ -7064,7 +7072,8 @@
     "year": 2026,
     "month": 4,
     "day": 21,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676881/ph1gxv0mcmaembaijtg5.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676881/ph1gxv0mcmaembaijtg5.jpg",
+    "activity": "velo"
   },
   "9fb7f053-690f-464a-ac35-715a48d719e8": {
     "name": "Ski de rando à Chamrousse",
@@ -7305,14 +7314,13 @@
     "year": 2026,
     "month": 4,
     "day": 25,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797677383/xuwmmdzpxedudacmdcps.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797677383/xuwmmdzpxedudacmdcps.jpg",
+    "activity": "velo"
   },
   "06c250f7-805f-42c5-b5ad-c14448a1f408": {
-    "name": "Tour du lac d'Annecy ( par le Semnoz ! ) ",
+    "name": "Tour du lac d'Annecy ( par le Semnoz ! )",
     "date": "2026-04-30",
     "description": "Très grosse sortie avec le tour du lac , par la montagne , très difficile ascension du Semnoz .",
-    "distance": null,
-    "denivele": null,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797677914/jsgzizz5orrvksejzvqu.jpg"
@@ -7524,7 +7532,8 @@
     "year": 2026,
     "month": 4,
     "day": 30,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797677812/x2olhnuznvby8qvfwp5z.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797677812/x2olhnuznvby8qvfwp5z.jpg",
+    "activity": "velo"
   },
   "fa322ba5-12b1-420e-bb6e-e4021413ea89": {
     "name": "Mont Cindre en vélo",
@@ -7683,7 +7692,8 @@
     "year": 2026,
     "month": 5,
     "day": 2,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797684159/jgw9eysgswwdwvebgrn5.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797684159/jgw9eysgswwdwvebgrn5.jpg",
+    "activity": "velo"
   },
   "07bcd3b0-a2d0-4b5d-abde-fb0b892a1d5d": {
     "name": "Prapoutel les 7 laux ( en vélo ) ",
@@ -7812,7 +7822,8 @@
     "year": 2026,
     "month": 5,
     "day": 7,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797684534/pxndvezbbx0blizpbgbl.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797684534/pxndvezbbx0blizpbgbl.jpg",
+    "activity": "velo"
   },
   "4189fde8-633d-419d-832b-f703a7548019": {
     "name": "Le Revard en vélo",
@@ -7953,7 +7964,8 @@
     "year": 2026,
     "month": 5,
     "day": 9,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797685334/xaavvxngpyunrmdfe0bo.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797685334/xaavvxngpyunrmdfe0bo.jpg",
+    "activity": "velo"
   },
   "960326c5-8fd7-4bd0-b667-dae1895f32d2": {
     "name": "Col du Barioz ( 3ème )",
@@ -8082,7 +8094,8 @@
     "year": 2026,
     "month": 5,
     "day": 13,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797685627/ts18jpgygjzzvs1xqam9.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797685627/ts18jpgygjzzvs1xqam9.jpg",
+    "activity": "velo"
   },
   "0eab6bf0-9445-409d-9381-c2db665010fd": {
     "name": "Col de Marcieu ( 2ème )",
@@ -8166,7 +8179,8 @@
     "year": 2026,
     "month": 5,
     "day": 17,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797686266/svoh9oz3fnqlb5kb6rts.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797686266/svoh9oz3fnqlb5kb6rts.jpg",
+    "activity": "velo"
   },
   "1d224695-25e4-446f-969a-e71d89d19f5a": {
     "name": "Col de l'épine",
@@ -8235,7 +8249,8 @@
     "year": 2026,
     "month": 5,
     "day": 21,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797686885/cqgkyoxfgv7alxmqflzz.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797686885/cqgkyoxfgv7alxmqflzz.jpg",
+    "activity": "velo"
   },
   "5d4a59ae-c78d-4515-8d64-a7e42ed84c5b": {
     "name": "Col des Aravis , de la Croix Fry",
@@ -8343,7 +8358,8 @@
     "year": 2026,
     "month": 5,
     "day": 28,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797687094/dl4etvntk4bchxmvol8p.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797687094/dl4etvntk4bchxmvol8p.jpg",
+    "activity": "velo"
   },
   "11be4456-2226-49f9-9fbb-ef4c768a77b2": {
     "name": "col de Marcieu ( 3ème )",
@@ -8409,7 +8425,8 @@
     "year": 2026,
     "month": 5,
     "day": 30,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797687500/zvlvuhnljsrxvco3xd7y.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797687500/zvlvuhnljsrxvco3xd7y.jpg",
+    "activity": "velo"
   },
   "56f975a8-dce2-44ba-9b35-d5f291f9e331": {
     "name": "Pont de la Betta en vélo ( 4 cols )",
@@ -8529,7 +8546,8 @@
     "year": 2026,
     "month": 6,
     "day": 1,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797692947/hsnzu85w8ftckb2sdjij.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797692947/hsnzu85w8ftckb2sdjij.jpg",
+    "activity": "velo"
   },
   "0d08eba1-0f94-443d-88fd-d3efbcbca9e9": {
     "name": "Aulp du Seuil",
@@ -8949,7 +8967,8 @@
     "year": 2026,
     "month": 6,
     "day": 10,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797693941/gqd6f2fmnb702phuphcu.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797693941/gqd6f2fmnb702phuphcu.jpg",
+    "activity": "velo"
   },
   "d800aa64-0bb8-4a94-8770-5d1b494cbdcd": {
     "name": "Pas de l'aiguille ( Vercors )",
@@ -9189,7 +9208,8 @@
     "year": 2026,
     "month": 6,
     "day": 15,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797697326/andpuomxyokb7h0awffx.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797697326/andpuomxyokb7h0awffx.jpg",
+    "activity": "velo"
   },
   "5e50e84f-55e9-4398-8063-6e33c723760e": {
     "name": "La Bérarde ( en vélo ! ) ",
@@ -9420,7 +9440,8 @@
     "year": 2026,
     "month": 6,
     "day": 17,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797697548/kgu2e6o6gszb2vywmdec.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797697548/kgu2e6o6gszb2vywmdec.jpg",
+    "activity": "velo"
   },
   "91971abd-a550-478e-883f-2d0f5636fe3d": {
     "name": "Mont charvin",
@@ -9561,7 +9582,8 @@
     "year": 2026,
     "month": 6,
     "day": 26,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797698658/xklqpxkcq9651ksii5yo.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797698658/xklqpxkcq9651ksii5yo.jpg",
+    "activity": "velo"
   },
   "2fec8703-dbfe-4ea9-a8b3-cc371bfa4015": {
     "name": "Foyer de ski de fond du Col du Barioz ",
@@ -9630,7 +9652,8 @@
     "year": 2026,
     "month": 7,
     "day": 2,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797699328/nun2mtdvamfeftom9cub.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797699328/nun2mtdvamfeftom9cub.jpg",
+    "activity": "velo"
   },
   "b8a618e5-d026-411d-bf4e-4a370ebace5d": {
     "name": "Col des Ayes ( 7 )",
@@ -9696,7 +9719,8 @@
     "year": 2026,
     "month": 7,
     "day": 7,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797699722/zmdoe5r2xgih2kealhbw.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797699722/zmdoe5r2xgih2kealhbw.jpg",
+    "activity": "velo"
   },
   "f3aa3288-25e1-4fd1-882d-b715862cc28e": {
     "name": "Col des Ayes + Col du Barioz",
@@ -9765,7 +9789,8 @@
     "year": 2026,
     "month": 7,
     "day": 16,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797700275/fwipuekyexnwghvyoeaq.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797700275/fwipuekyexnwghvyoeaq.jpg",
+    "activity": "velo"
   },
   "a1117bd3-4b9d-40ba-97e7-22825fb2608d": {
     "name": "Col de marcieu (4)",
@@ -9843,7 +9868,8 @@
     "year": 2026,
     "month": 7,
     "day": 24,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797700767/jneexsp08xkbgtiadxuv.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797700767/jneexsp08xkbgtiadxuv.jpg",
+    "activity": "velo"
   },
   "e727227b-b3a2-461a-a6af-3391a5ac9353": {
     "name": "Col de Ayes (9)",
@@ -9930,7 +9956,8 @@
     "year": 2026,
     "month": 8,
     "day": 15,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797701189/zo08dcdztoqshhxgp0oi.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797701189/zo08dcdztoqshhxgp0oi.jpg",
+    "activity": "velo"
   },
   "50917007-7c82-4b59-b80f-c74781285608": {
     "name": "Col des Ayes (9)",
@@ -9978,7 +10005,8 @@
     "year": 2026,
     "month": 9,
     "day": 10,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797701992/dq6bf6eftsjvcmpabmlk.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797701992/dq6bf6eftsjvcmpabmlk.jpg",
+    "activity": "velo"
   },
   "51b2c8d1-d508-4d3d-b100-652c1bb025ea": {
     "name": "Col des Ayes (10)",
@@ -10026,7 +10054,8 @@
     "year": 2026,
     "month": 9,
     "day": 17,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797702302/n0aoi2ewg2db0vkadw3t.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797702302/n0aoi2ewg2db0vkadw3t.jpg",
+    "activity": "velo"
   },
   "887fcd91-e9ac-442d-9867-f8c431ab9ddd": {
     "name": "Col de Marcieu (5)",
@@ -10077,7 +10106,8 @@
     "year": 2026,
     "month": 9,
     "day": 23,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797702803/mwgeqmuk4ffn7uclanwe.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797702803/mwgeqmuk4ffn7uclanwe.jpg",
+    "activity": "velo"
   },
   "908c273b-889f-449f-90e9-52ae7e719a98": {
     "name": "Col du Barioz (5)",
@@ -10131,7 +10161,8 @@
     "year": 2026,
     "month": 9,
     "day": 29,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797703243/za6mgqmroscvrr9xvn6k.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797703243/za6mgqmroscvrr9xvn6k.jpg",
+    "activity": "velo"
   },
   "8b5b047f-f0c5-40c4-b036-b1d54aa14666": {
     "name": "Col des Ayes (12)",
@@ -10206,7 +10237,8 @@
     "year": 2026,
     "month": 10,
     "day": 14,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797703826/clofw4fgebh0jebheekf.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797703826/clofw4fgebh0jebheekf.jpg",
+    "activity": "velo"
   },
   "64f25366-8c4b-4404-b0bc-03c5bb449ba2": {
     "name": "Col des Ayes (13)",
@@ -10278,6 +10310,7 @@
     "year": 2026,
     "month": 10,
     "day": 16,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797704253/x407drmrbbyilk78djrt.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797704253/x407drmrbbyilk78djrt.jpg",
+    "activity": "velo"
   }
 }

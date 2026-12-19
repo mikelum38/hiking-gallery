@@ -128,6 +128,30 @@
             background: linear-gradient(to top, rgba(255, 255, 255, 0.95), transparent);
         }
 
+        .activity-badge {
+            position: absolute;
+            top: 0.75rem;
+            left: 0.75rem;
+            z-index: 5;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            padding: 0.35rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: white;
+            background: rgba(230, 81, 0, 0.85);
+            backdrop-filter: blur(5px);
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .activity-badge i {
+            font-size: 0.9rem;
+        }
+
         .gallery-info {
             padding: 1.5rem;
             background: rgba(255, 255, 255, 0.95);
@@ -239,6 +263,9 @@
             {% for gallery in galleries %}
             <a href="{{ url_for('gallery', gallery_id=gallery.id) }}" class="gallery-card">
                <div class="gallery-cover" {% if gallery.optimized_cover_url %}style="background-image: url('{{ gallery.optimized_cover_url }}')"{% endif %}>
+                 {% if gallery.activity == 'velo' %}
+                 <span class="activity-badge"><i class="fas fa-bicycle"></i> Vélo</span>
+                 {% endif %}
                  </div>
                    <div class="gallery-info">
                     <h2>{{ gallery.name }}</h2>
