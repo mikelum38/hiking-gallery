@@ -340,7 +340,7 @@
     "activity": "neige"
   },
   "43a70ab0-f78b-4005-955e-e1f64171eeab": {
-    "name": "Tête Chevalière (1951m) ",
+    "name": "Tête Chevalière (1951m)",
     "date": "2025-01-19",
     "description": "Par le vallon de Combeau , Vercors sud ( drôme ) , un régal pour les yeux",
     "photos": [
@@ -514,7 +514,8 @@
     "month": 1,
     "day": 19,
     "lat": 44.75,
-    "lon": 5.65
+    "lon": 5.65,
+    "activity": "neige"
   },
   "9090f6bf-6f32-48d9-92a7-60def275ab61": {
     "name": "Grande Odyssée",
@@ -977,7 +978,7 @@
     "lon": 5.6
   },
   "e42a9d35-3ae4-4f3b-ba57-9f994a6cc2ac": {
-    "name": "Croix du Léat (1825m) ",
+    "name": "Croix du Léat (1825m)",
     "date": "2025-02-09",
     "description": "Croix du Leat par le Chalet du bout ... Dénivelé : 780 m.\r\nSapins qui ont été datés de plus de 400 ans (période de Henri IV).\r\nMagnifique belvédère sur le lac du Léat et sur la vallée du Breda.",
     "photos": [
@@ -1115,7 +1116,8 @@
     "month": 2,
     "day": 9,
     "lat": 45.4333,
-    "lon": 5.9167
+    "lon": 5.9167,
+    "activity": "neige"
   },
   "a415ab08-7762-4822-bb90-4b16c5a31654": {
     "name": "Queyras",
@@ -1296,12 +1298,13 @@
     "month": 2,
     "day": 19,
     "lat": 44.75,
-    "lon": 6.8
+    "lon": 6.8,
+    "activity": "neige"
   },
   "3ba4a1b9-d695-4888-b4c2-fe33ea82590c": {
     "name": "Queyras",
     "date": "2025-02-20",
-    "description": "J2 : ville vieille - Meyries - cabane de l'ouragan ",
+    "description": "J2 : ville vieille - Meyries - cabane de l'ouragan",
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/f_auto,q_auto,c_limit,w_1280/cputfxhympxonocps48l.jpg",
@@ -1517,7 +1520,8 @@
     "month": 2,
     "day": 20,
     "lat": 44.75,
-    "lon": 6.8
+    "lon": 6.8,
+    "activity": "neige"
   },
   "db85ebe8-1cb8-414d-8110-e2a997f88dc3": {
     "name": "Tête Chevalière (1951m)",
@@ -10655,7 +10659,8 @@
     "month": 4,
     "day": 19,
     "lat": 44.6833,
-    "lon": 6.0833
+    "lon": 6.0833,
+    "activity": "neige"
   },
   "ff96f249-4529-4b2b-93dc-62bbb16c51db": {
     "name": "Balcons du Champsaur",
@@ -15577,7 +15582,8 @@
     "month": 11,
     "day": 28,
     "lat": 45.3167,
-    "lon": 5.8833
+    "lon": 5.8833,
+    "activity": "neige"
   },
   "d97f56bf-327d-4cbb-a25b-ad25c38bb6d0": {
     "name": "Plateau des petites roches",

@@ -2037,7 +2037,7 @@
     "name": "Grand Rocher",
     "date": "2023-12-30",
     "description": "La der de l'année .",
-    "distance": 13.434,
+    "distance": 13.0,
     "denivele": 704,
     "photos": [
       {
@@ -2152,7 +2152,8 @@
       "min_elevation": 1564.2,
       "max_elevation": 1926.8
     },
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770378958/jy8yj4pem49pmc387pyu.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770378958/jy8yj4pem49pmc387pyu.jpg",
+    "activity": "neige"
   },
   "11677656-17a4-4f11-82c9-e9805024e651": {
     "name": "Croix de Chamrousse ( 2250m )",
@@ -2274,7 +2275,7 @@
     "name": "Roche Cornue ( 2145m )",
     "date": "2023-01-31",
     "description": "En compagnie de DR , vieille connaissance alpine , secteur lauzière .",
-    "distance": 11.052,
+    "distance": 11.0,
     "denivele": 883,
     "photos": [
       {
@@ -2398,6 +2399,7 @@
       "min_elevation": 1304.4,
       "max_elevation": 2137.2
     },
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770388752/dtauoa1npp7lufs81rgy.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770388752/dtauoa1npp7lufs81rgy.jpg",
+    "activity": "neige"
   }
 }

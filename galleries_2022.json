@@ -1527,8 +1527,6 @@
     "name": "Croix de Chamrousse",
     "date": "2022-01-18",
     "description": "Pendant qu'il faut un pass sanitaire pour skier ...",
-    "distance": null,
-    "denivele": null,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770401381/t3rdoppexptjz3gx7cuk.jpg"
@@ -1605,6 +1603,7 @@
     "year": 2022,
     "month": 1,
     "day": 18,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770401232/fm3bmxafmeapqwodrwia.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770401232/fm3bmxafmeapqwodrwia.jpg",
+    "activity": "neige"
   }
 }

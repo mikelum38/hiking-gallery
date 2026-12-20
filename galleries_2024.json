@@ -2953,7 +2953,8 @@
     "month": 11,
     "day": 23,
     "lat": 44.73,
-    "lon": 6.83
+    "lon": 6.83,
+    "activity": "neige"
   },
   "20241214_212716": {
     "name": "St Véran",
@@ -10326,7 +10327,8 @@
     "month": 4,
     "day": 4,
     "lat": 45.1167,
-    "lon": 5.8833
+    "lon": 5.8833,
+    "activity": "velo"
   },
   "20241219_130008": {
     "name": "Croix de l'Aulp du seuil",
@@ -11251,7 +11253,9 @@
     "month": 3,
     "day": 16,
     "lat": 45.7333,
-    "lon": 5.8667
+    "lon": 5.8667,
+    "denivele": 0,
+    "activity": "velo"
   },
   "20241219_141039": {
     "name": "Les Plagnes (2096m) par Super Collet - Allevard",
@@ -11392,7 +11396,8 @@
     "month": 3,
     "day": 19,
     "lat": 45.3833,
-    "lon": 6.0667
+    "lon": 6.0667,
+    "activity": "neige"
   },
   "20241219_141928": {
     "name": "Croix de Chamrousse (Belledonne, 2250m)",
@@ -11657,7 +11662,8 @@
     "month": 3,
     "day": 22,
     "lat": 45.1167,
-    "lon": 5.8833
+    "lon": 5.8833,
+    "activity": "neige"
   },
   "20241219_143125": {
     "name": "Arêches Beaufort",
@@ -13135,7 +13141,8 @@
     "month": 1,
     "day": 23,
     "lat": 45.25,
-    "lon": 5.9667
+    "lon": 5.9667,
+    "activity": "neige"
   },
   "20241229_212258": {
     "name": "Grand Rocher de noël",
