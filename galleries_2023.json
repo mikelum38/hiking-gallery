@@ -1915,7 +1915,8 @@
       "min_elevation": 1614.2,
       "max_elevation": 2212.0
     },
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770375295/pg5bsn6igkm0xwpyu0ls.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770375295/pg5bsn6igkm0xwpyu0ls.jpg",
+    "activity": "neige"
   },
   "b3d9cdf4-b118-418d-bfff-e4aeadb52f75": {
     "name": "Col de la Temple (écrins)",
@@ -2266,7 +2267,8 @@
       "min_elevation": 1725.0,
       "max_elevation": 2260.6
     },
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770387287/gxlt88ohv6kzya64mtvw.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770387287/gxlt88ohv6kzya64mtvw.jpg",
+    "activity": "neige"
   },
   "e3a8ff28-6f6e-47d9-afa7-369a6cef2ccc": {
     "name": "Roche Cornue ( 2145m )",

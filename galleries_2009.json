@@ -29,8 +29,8 @@
       }
     ],
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1769862857/dpd0evyi0um8ggzksrjj.jpg",
-    "lat": 45.188529,
-    "lon": 5.724524,
+    "lat": 46.161056,
+    "lon": 6.922986,
     "year": 2009,
     "month": 8,
     "day": 4
@@ -67,11 +67,12 @@
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1771333399/nimnooprw3pa5bfdozve.jpg"
       }
     ],
-    "lat": 45.188529,
-    "lon": 5.724524,
+    "lat": 45.266,
+    "lon": 6.015,
     "year": 2009,
     "month": 11,
     "day": 1,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1771333374/utvftrpzgjcg8p0ik657.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1771333374/utvftrpzgjcg8p0ik657.jpg",
+    "activity": "neige"
   }
 }

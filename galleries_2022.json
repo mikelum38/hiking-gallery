@@ -1318,7 +1318,8 @@
     "year": 2022,
     "month": 4,
     "day": 17,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770395184/e32fil9xbkwx5qssvmai.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770395184/e32fil9xbkwx5qssvmai.jpg",
+    "activity": "neige"
   },
   "7ca9a1d8-0ee4-43dd-9ffa-079c8067fbbb": {
     "name": "St victoire",
@@ -1519,7 +1520,8 @@
     "year": 2022,
     "month": 2,
     "day": 26,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770400527/bc42weuxnxlasuspc6po.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1770400527/bc42weuxnxlasuspc6po.jpg",
+    "activity": "neige"
   },
   "d245fbb5-6967-4bba-bd39-6d5bad10370a": {
     "name": "Croix de Chamrousse",

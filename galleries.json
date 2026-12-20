@@ -2098,7 +2098,7 @@
   "db5fb6f3-134d-4f8e-87cc-6c151136591a": {
     "name": "La Croix d'Allant ( Bauges )",
     "date": "2026-12-06",
-    "description": "Escapade dans les Bauges , pour un petit sommet au soleil ( peu de neige ) ",
+    "description": "Escapade dans les Bauges , pour un petit sommet au soleil ( peu de neige )",
     "year": 2026,
     "month": 12,
     "day": 6
@@ -2136,7 +2136,7 @@
     "day": 21
   },
   "048b9469-b4b8-4279-87db-d5a6505cc6bf": {
-    "name": "Pointe de la Mandallaz",
+    "name": "Pointe de la Galoppaz",
     "date": "2026-11-28",
     "description": "Reprise contact avec la neige , par une matinée glaciale et ventée sur la crête .",
     "year": 2026,
@@ -2184,9 +2184,9 @@
     "day": 27
   },
   "3308959e-6dc5-4621-b31b-77846075ad13": {
-    "name": "Les guardioles",
+    "name": "Les Gardioles",
     "date": "2026-10-28",
-    "description": "Exceptionnelle randonnée jusqu'aux lacs des guardioles , par le balcon intégral au dessus de la clarée .",
+    "description": "Exceptionnelle randonnée jusqu'aux lacs des gardioles , par le balcon intégral au dessus de la clarée .\r\n\r\nLes Gardioles, à Névache, désignent surtout un ensemble de lacs d’altitude dans la vallée de la Clarée. La randonnée classique passe par le lac Laramon puis le lac du Serpent, avant de monter vers les lacs des Gardioles",
     "year": 2026,
     "month": 10,
     "day": 28
@@ -2208,7 +2208,7 @@
     "day": 30
   },
   "d91e20dc-6e92-484d-a65e-07320e947f83": {
-    "name": "Pic de Caramentran ( 3021m )",
+    "name": "Pic de Caramantran ( 3021m )",
     "date": "2026-09-04",
     "description": "Montée au refuge , pour un séjour Queyras , depuis st Veran",
     "year": 2026,
@@ -2224,9 +2224,9 @@
     "day": 5
   },
   "f5904ea1-da9d-4293-92dc-0907a26d8b2e": {
-    "name": "Pic de la Farnéiréita ( 3134m ) ",
+    "name": "Pic de la Farnéiréta ( 3134m )",
     "date": "2026-09-06",
-    "description": "superbe 3000 depuis le col de la Noire ",
+    "description": "superbe 3000 depuis le col de la Noire",
     "year": 2026,
     "month": 9,
     "day": 6
@@ -2602,7 +2602,7 @@
   "0d08eba1-0f94-443d-88fd-d3efbcbca9e9": {
     "name": "Aulp du Seuil",
     "date": "2026-06-03",
-    "description": "Retour à la montagne : montée à l'aulp du seuil en express , test cardio ( 3j de courbatures ensuite ! ) ",
+    "description": "Retour à la montagne : montée à l'aulp du seuil en express , test cardio ( 3j de courbatures ensuite ! ) \r\n\r\nL'Aulp du Seuil est une randonnée emblématique de Chartreuse offrant un panorama spectaculaire sur Belledonne, le Mont Blanc et le Vallon de Marcieu, avec un parcours exigeant mais sécurisé.",
     "year": 2026,
     "month": 6,
     "day": 3
@@ -2626,7 +2626,7 @@
   "d800aa64-0bb8-4a94-8770-5d1b494cbdcd": {
     "name": "Pas de l'aiguille ( Vercors )",
     "date": "2026-06-13",
-    "description": "superbe boucle dans le Vercors , une classique",
+    "description": "superbe boucle dans le Vercors , une classique/\r\n\r\nLa nécropole nationale du Pas de l'Aiguille est un haut lieu de mémoire pour la Résistance du massif du Vercors. Le 22 Juillet 1944, au Pas de l'Aiguille, 23 maquisards sont coincés dans une grotte prise sous le feu ennemi. Ils résistent pendant plus de 30h aux assauts.",
     "year": 2026,
     "month": 6,
     "day": 13
@@ -2750,5 +2750,53 @@
     "year": 2026,
     "month": 10,
     "day": 16
+  },
+  "87922fb6-82bd-406f-9d6a-c713658df5b1": {
+    "name": "J1 Trek Val d'Ayas (Italie Val d'Aoste)",
+    "date": "2026-07-27",
+    "description": "Première étape , après regroupement à Courmayeur .\r\nDu village de Graine , jusqu'au gîte à Estoul .",
+    "year": 2026,
+    "month": 7,
+    "day": 27
+  },
+  "e78fd543-62b0-42e1-bbb5-54948e16ddb7": {
+    "name": "J2 Corno Bussola (3023m)",
+    "date": "2026-07-28",
+    "description": "Un magnifique 3000 , pour cette seconde étape , face aux glaciers du Mt Rose  .\r\nGrosse journée , 7h de marche , 1400m d-",
+    "year": 2026,
+    "month": 7,
+    "day": 28
+  },
+  "da577951-2475-4091-b8fb-a89b9a92b9e0": {
+    "name": "J3 Punta Valfredda (2944m)",
+    "date": "2026-07-29",
+    "description": "Deux beaux sommets , puis nuit à rifugio Arp",
+    "year": 2026,
+    "month": 7,
+    "day": 29
+  },
+  "92062928-abfa-492e-9d72-c069f436dcaa": {
+    "name": "J4 Punta Palasina (2782m)",
+    "date": "2026-07-30",
+    "description": "En direction du rifugio vieux Crest ; près de 6h de marche ; 1336m d-",
+    "year": 2026,
+    "month": 7,
+    "day": 30
+  },
+  "da91fe95-cbd8-43af-b73d-286fe8b154e5": {
+    "name": "J5 Alpe Della Forca",
+    "date": "2026-07-31",
+    "description": "5ème jour de marche , avec une petite pluie en cours de route , nous faisons réduire le tracé .\r\nLa fatigue se fait sentir",
+    "year": 2026,
+    "month": 7,
+    "day": 31
+  },
+  "d9820537-6dc5-4fe6-81c9-d3722000578d": {
+    "name": "J6 Rifugio Mezzalama (3004m)",
+    "date": "2026-08-01",
+    "description": "Le refuge Mezzalama est situé au fond du val d'Ayas, sur la moraine rive gauche du glacier de Vera. Il se trouve sous le refuge des Guides d'Ayas.\r\n\r\nPuis très longue descente jusqu'au village de la Croisettaz .\r\n6h30 de marche et 1472m d- !",
+    "year": 2026,
+    "month": 8,
+    "day": 1
   }
 }

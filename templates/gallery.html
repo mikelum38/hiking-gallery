@@ -514,8 +514,14 @@
 
                     {% if gallery.get('activity') == 'velo' %}
                     <div style="margin-top: 0.75rem;">
-                        <span style="display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; color: white; background: rgba(230, 81, 0, 0.85); backdrop-filter: blur(5px); text-transform: uppercase; letter-spacing: 0.5px;">
+                        <span style="display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; color: white; background: rgba(234, 179, 8, 0.9); backdrop-filter: blur(5px); text-transform: uppercase; letter-spacing: 0.5px;">
                             <i class="fas fa-bicycle"></i> Sortie vélo
+                        </span>
+                    </div>
+                    {% elif gallery.get('activity') == 'neige' %}
+                    <div style="margin-top: 0.75rem;">
+                        <span style="display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.35rem 0.9rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; color: white; background: rgba(59, 130, 246, 0.9); backdrop-filter: blur(5px); text-transform: uppercase; letter-spacing: 0.5px;">
+                            <i class="fas fa-snowflake"></i> Sortie neige
                         </span>
                     </div>
                     {% endif %}
@@ -643,6 +649,7 @@
                         <select id="activity" name="activity">
                             <option value="" {% if not gallery.get('activity') %}selected{% endif %}>Randonnée (par défaut)</option>
                             <option value="velo" {% if gallery.get('activity') == 'velo' %}selected{% endif %}>Vélo</option>
+                            <option value="neige" {% if gallery.get('activity') == 'neige' %}selected{% endif %}>Neige (raquettes/ski)</option>
                         </select>
                     </div>
                     <div class="button-group">

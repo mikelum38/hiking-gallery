@@ -264,7 +264,9 @@
             <a href="{{ url_for('gallery', gallery_id=gallery.id) }}" class="gallery-card">
                <div class="gallery-cover" {% if gallery.optimized_cover_url %}style="background-image: url('{{ gallery.optimized_cover_url }}')"{% endif %}>
                  {% if gallery.activity == 'velo' %}
-                 <span class="activity-badge"><i class="fas fa-bicycle"></i> Vélo</span>
+                 <span class="activity-badge" style="background: rgba(234, 179, 8, 0.9);"><i class="fas fa-bicycle"></i> Vélo</span>
+                 {% elif gallery.activity == 'neige' %}
+                 <span class="activity-badge" style="background: rgba(59, 130, 246, 0.9);"><i class="fas fa-snowflake"></i> Neige</span>
                  {% endif %}
                  </div>
                    <div class="gallery-info">

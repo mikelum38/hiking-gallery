@@ -192,6 +192,28 @@ def deduire_coordonnees_gps(name, description, date):
         'grenoble': (45.188529, 5.724524),
         'villard de lans': (44.950000, 5.616670),
         'chamrousse': (45.083927, 5.884837),
+        'val d\'ayas': (45.7606, 7.7178),
+        'val d ayas': (45.7606, 7.7178),
+        'vallee d\'ayas': (45.7606, 7.7178),
+        'vallée d\'ayas': (45.7606, 7.7178),
+        'val d\'aoste': (45.7606, 7.7178),
+        'vallee d\'aoste': (45.7606, 7.7178),
+        'vallée d\'aoste': (45.7606, 7.7178),
+        'aoste': (45.7370, 7.3200),
+        'italie': (45.7606, 7.7178),
+        'belledonne': (45.3000, 6.0500),
+        'grandes rousses': (45.1500, 6.1000),
+        'beaufortain': (45.6200, 6.5800),
+        'aravis': (45.9300, 6.5500),
+        'cerces': (45.1000, 6.8500),
+        'queyras': (44.6500, 6.7000),
+        'mercantour': (44.2000, 6.8500),
+        'mont blanc': (45.9236, 6.8698),
+        'ecrins': (44.916670, 6.366670),
+        'baronnies': (44.4000, 5.5500),
+        'ventoux': (44.1167, 5.2833),
+        'mont ventoux': (44.1167, 5.2833),
+        'luberon': (43.8333, 5.3667),
     }
     
     for massif, coords in massifs.items():
@@ -2684,7 +2706,8 @@ def get_hikes_api():
                 'denivele': gallery.get('denivele', None),
                 'difficulty': gallery.get('difficulty', 'moyen'),
                 'duration': gallery.get('duration', None),
-                'gpx_file': gallery.get('gpx_file', None)
+                'gpx_file': gallery.get('gpx_file', None),
+                'activity': gallery.get('activity', None)
             }
             hikes.append(hike_data)
     

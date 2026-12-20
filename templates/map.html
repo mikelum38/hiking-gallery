@@ -558,15 +558,6 @@
                         </select>
                     </div>
                     <div class="filter-group">
-                        <label>Difficulté</label>
-                        <select id="difficultyFilter" onchange="applyFilters()">
-                            <option value="all">Toutes</option>
-                            <option value="facile">Facile</option>
-                            <option value="moyen">Moyen</option>
-                            <option value="difficile">Difficile</option>
-                        </select>
-                    </div>
-                    <div class="filter-group">
                         <label>Altitude max</label>
                         <select id="altitudeFilter" onchange="applyFilters()">
                             <option value="all">Toutes altitudes</option>
@@ -652,16 +643,10 @@
                 const response = await fetch(`/api/hikes?year=${year}`);
                 hikesData = await response.json();
                 
-                // Appliquer les filtres de difficulté et altitude
-                const difficulty = document.getElementById('difficultyFilter').value;
+                // Appliquer le filtre d'altitude
                 const altitude = document.getElementById('altitudeFilter').value;
-                
+
                 filteredHikes = hikesData.filter(hike => {
-                    // Filtre difficulté
-                    if (difficulty !== 'all' && hike.difficulty !== difficulty) {
-                        return false;
-                    }
-                    
                     // Filtre altitude
                     if (altitude !== 'all') {
                         const maxAlt = hike.max_altitude || 0;
@@ -723,11 +708,9 @@
             
             // Appliquer les filtres manuellement pour éviter le double appel
             const year = yearFilter.value;
-            const difficulty = document.getElementById('difficultyFilter').value;
-            
+
             filteredHikes = hikesData.filter(hike => {
                 if (year !== 'all' && !hike.date.startsWith(year)) return false;
-                if (difficulty !== 'all' && hike.difficulty !== difficulty) return false;
                 return true;
             });
             
@@ -766,16 +749,8 @@
         // Afficher une trace GPX sur la carte
         function displayGPXTrack(hikeId, segments, stats) {
             const hike = hikesData.find(h => h.id === hikeId);
-            const difficulty = hike?.difficulty || 'moyen';
-            
-            // Couleurs basées sur la difficulté
-            const colors = {
-                'facile': '#10b981',
-                'moyen': '#f59e0b', 
-                'difficile': '#ef4444'
-            };
-            
-            const trackColor = colors[difficulty] || '#667eea';
+            const activityColors = { 'velo': '#eab308', 'neige': '#3b82f6' };
+            const trackColor = activityColors[hike?.activity] || '#10b981';
             
             // Créer un polyline pour chaque segment
             segments.forEach((segment, index) => {
@@ -827,8 +802,14 @@
             filteredHikes.forEach(hike => {
                 if (hike.lat && hike.lon) {
                     const marker = L.marker([hike.lat, hike.lon], {
-                        icon: createCustomIcon(hike.difficulty)
+                        icon: createCustomIcon(hike.activity),
+                        draggable: isDevMode
                     });
+
+                    // En mode dev : glisser-déposer pour repositionner
+                    if (isDevMode) {
+                        marker.on('dragend', () => saveMarkerPosition(marker, hike));
+                    }
 
                     // Dans la fonction displayMarkers()
                     marker.bindPopup(createPopupContent(hike), {
@@ -846,17 +827,18 @@
         }
         
         // Créer une icône personnalisée
-        function createCustomIcon(difficulty) {
-            const colors = {
-                'facile': '#10b981',
-                'moyen': '#f59e0b',
-                'difficile': '#ef4444'
+        function createCustomIcon(activity) {
+            // Couleur selon le type d'activité : vélo=jaune, neige=bleu, rando=vert
+            const activityColors = {
+                'velo': '#eab308',
+                'neige': '#3b82f6'
             };
+            const color = activityColors[activity] || '#10b981';
 
             return L.divIcon({
                 className: 'custom-marker',
                 html: `<div style="
-                    background: ${colors[difficulty] || '#667eea'};
+                    background: ${color};
                     width: 30px;
                     height: 30px;
                     border-radius: 50% 50% 50% 0;
@@ -965,7 +947,6 @@
         // Appliquer les filtres
         function applyFilters() {
             const year = document.getElementById('yearFilter').value;
-            const difficulty = document.getElementById('difficultyFilter').value;
             const altitude = document.getElementById('altitudeFilter').value;
             
             // Si on change d'année, recharger les données
@@ -978,11 +959,6 @@
             // Sinon, appliquer les filtres sur les données existantes
             if (hikesData.length > 0) {
                 filteredHikes = hikesData.filter(hike => {
-                    // Filtre difficulté
-                    if (difficulty !== 'all' && hike.difficulty !== difficulty) {
-                        return false;
-                    }
-                    
                     // Filtre altitude
                     if (altitude !== 'all') {
                         const maxAlt = hike.max_altitude || 0;
@@ -993,10 +969,10 @@
                         if (altitude === '3500' && maxAlt < 3500) return false;
                         if (altitude === '4000' && maxAlt < 4000) return false;
                     }
-                    
+
                     return true;
                 });
-                
+
                 // Mettre à jour l'affichage
                 updateStats();
                 updateHikesList();
@@ -1066,9 +1042,14 @@
             filteredHikes.forEach(hike => {
                 if (hike.lat && hike.lon) {
                     const marker = L.marker([hike.lat, hike.lon], {
-                        icon: createCustomIcon(hike.difficulty)
+                        icon: createCustomIcon(hike.activity),
+                        draggable: isDevMode
                     });
-                    
+
+                    if (isDevMode) {
+                        marker.on('dragend', () => saveMarkerPosition(marker, hike));
+                    }
+
                     marker.bindPopup(createPopupContent(hike), {
                         autoPan: true,
                         keepInView: true,
@@ -1082,6 +1063,30 @@
                     clustersLayer.addLayer(marker);
                 }
             });
+        }
+
+        // Sauvegarder la nouvelle position d'un marker (mode dev)
+        async function saveMarkerPosition(marker, hike) {
+            const pos = marker.getLatLng();
+            try {
+                const response = await fetch(`/edit_gallery/${hike.id}/location`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ lat: pos.lat, lon: pos.lng })
+                });
+                const data = await response.json();
+                if (data.success) {
+                    hike.lat = pos.lat;
+                    hike.lon = pos.lng;
+                    alert(`Position de « ${hike.name} » enregistrée (${pos.lat.toFixed(4)}, ${pos.lng.toFixed(4)})`);
+                } else {
+                    alert(`Erreur : ${data.error || 'inconnue'}`);
+                    marker.setLatLng([hike.lat, hike.lon]);
+                }
+            } catch (e) {
+                alert('Erreur réseau lors de la sauvegarde');
+                marker.setLatLng([hike.lat, hike.lon]);
+            }
         }
 
         // Upload GPX
