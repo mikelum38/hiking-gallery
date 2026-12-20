@@ -3599,11 +3599,18 @@ def api_stats():
         
         # Organiser par année
         yearly_stats = {}
+        global_activity = {}
+        
+        # Années retenues pour les stats (les plus renseignées)
+        STATS_MIN_YEAR = 2023
         
         for gallery_id, gallery in galleries.items():
             try:
                 date = datetime.strptime(gallery['date'], '%Y-%m-%d')
                 year = date.year
+                
+                if year < STATS_MIN_YEAR:
+                    continue
                 
                 if year not in yearly_stats:
                     yearly_stats[year] = {
@@ -3611,13 +3618,32 @@ def api_stats():
                         'hikes': 0,
                         'photos': 0,
                         'totalKm': 0,
-                        'elevation': 0
+                        'elevation': 0,
+                        'byActivity': {}
                     }
+                
+                distance = gallery.get('distance', 0) or 0
+                denivele = gallery.get('denivele', 0) or 0
+                activity = gallery.get('activity') or 'rando'
                 
                 yearly_stats[year]['hikes'] += 1
                 yearly_stats[year]['photos'] += len(gallery.get('photos', []))
-                yearly_stats[year]['totalKm'] += gallery.get('distance', 0) or 0
-                yearly_stats[year]['elevation'] += gallery.get('denivele', 0) or 0
+                yearly_stats[year]['totalKm'] += distance
+                yearly_stats[year]['elevation'] += denivele
+                
+                # Cumuls par type d'activité
+                nb_photos = len(gallery.get('photos', []))
+                act = yearly_stats[year]['byActivity'].setdefault(activity, {'hikes': 0, 'km': 0, 'denivele': 0, 'photos': 0})
+                act['hikes'] += 1
+                act['km'] += distance
+                act['denivele'] += denivele
+                act['photos'] += nb_photos
+                
+                # Cumuls globaux par activité
+                global_activity.setdefault(activity, {'hikes': 0, 'km': 0, 'denivele': 0})
+                global_activity[activity]['hikes'] += 1
+                global_activity[activity]['km'] += distance
+                global_activity[activity]['denivele'] += denivele
                 
             except Exception as e:
                 app.logger.error(f"Erreur lors du traitement de {gallery_id}: {e}")
@@ -3641,9 +3667,26 @@ def api_stats():
         if total_stats['totalHikes'] > 0:
             total_stats['avgPhotosPerHike'] = round(total_stats['totalPhotos'] / total_stats['totalHikes'])
         
+        # Cumuls par activité avec libellés et couleurs
+        ACTIVITY_LABELS = {'velo': 'Vélo', 'neige': 'Neige', 'rando': 'Randonnée'}
+        ACTIVITY_COLORS = {'velo': '#eab308', 'neige': '#3b82f6', 'rando': '#10b981'}
+        activity_totals = []
+        for act, vals in global_activity.items():
+            activity_totals.append({
+                'activity': act,
+                'label': ACTIVITY_LABELS.get(act, act.capitalize()),
+                'color': ACTIVITY_COLORS.get(act, '#667eea'),
+                'hikes': vals['hikes'],
+                'km': round(vals['km'], 1),
+                'denivele': round(vals['denivele'])
+            })
+        activity_totals.sort(key=lambda x: x['km'], reverse=True)
+        
         return jsonify({
             'yearlyData': yearly_data,
-            'totalStats': total_stats
+            'totalStats': total_stats,
+            'activityTotals': activity_totals,
+            'statsMinYear': STATS_MIN_YEAR
         })
         
     except Exception as e:

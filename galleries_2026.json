@@ -650,8 +650,8 @@
     "name": "Col des Ayes ( Chartreuse )",
     "date": "2026-12-08",
     "description": "Un petit tour au dessus de la mer de nuages ( 1050m )",
-    "distance": null,
-    "denivele": null,
+    "distance": 2.0,
+    "denivele": 150,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1796994803/w2cni1up0ubs6aehkwed.jpg"
@@ -748,9 +748,9 @@
   "6f22fcd7-49b7-4c3d-a8a3-96e4c793316b": {
     "name": "Mont Colombier ( Bauges )",
     "date": "2026-11-14",
-    "description": "Avant la neige , un joli sommet des Bauges ",
-    "distance": null,
-    "denivele": null,
+    "description": "Avant la neige , un joli sommet des Bauges",
+    "distance": 12.0,
+    "denivele": 1215,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1796995059/mewevmjy6sgl8sh1s7yc.jpg"
@@ -880,14 +880,16 @@
     "month": 12,
     "day": 16,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536012/ikcplcf5n8f9bmb6jckw.jpg",
-    "activity": "neige"
+    "activity": "neige",
+    "distance": 10.0,
+    "denivele": 564
   },
   "90de9b78-b0da-41e5-9c82-b6f0dcaf51c3": {
     "name": "Grand Chat",
     "date": "2026-12-15",
     "description": "Une belle sortie neige avec raquettes , première de l'année , sur les crêtes du grand chat .",
-    "distance": null,
-    "denivele": null,
+    "distance": 14.0,
+    "denivele": 881,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536523/o2yx43ab819mpejy6m6r.jpg"
@@ -1039,7 +1041,9 @@
     "month": 12,
     "day": 6,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536708/jo2txfxpqrvicmcfwk8b.jpg",
-    "activity": "neige"
+    "activity": "neige",
+    "distance": 10.0,
+    "denivele": 619
   },
   "9de49747-519d-449f-beed-1102fa37aca9": {
     "name": "Grand Rocher",
@@ -1128,14 +1132,16 @@
     "month": 12,
     "day": 5,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797536997/cy8y8whyizgmzgngu6wl.jpg",
-    "activity": "neige"
+    "activity": "neige",
+    "distance": 12.0,
+    "denivele": 624
   },
   "c887d08b-4a80-4624-849b-607157ae08d0": {
     "name": "Lac Fourchu",
     "date": "2026-11-01",
-    "description": "Une montée au plateau des lacs , depuis Ornon ( une première ) ",
-    "distance": null,
-    "denivele": null,
+    "description": "Une montée au plateau des lacs , depuis Ornon ( une première )",
+    "distance": 12.0,
+    "denivele": 796,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797588924/g06mxrjvrtgimemsgkks.jpg"
@@ -1241,9 +1247,9 @@
   "9176a8b6-e5ed-4398-bc1e-692a08bf29e8": {
     "name": "Chapeau de Napoléon ( Bauges )",
     "date": "2026-11-08",
-    "description": "Retour dans les Bauges avec cette belle classique d'automne . ",
-    "distance": null,
-    "denivele": null,
+    "description": "Retour dans les Bauges avec cette belle classique d'automne .",
+    "distance": 16.0,
+    "denivele": 996,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797589067/qba0nbnbkmfepa5b6hxx.jpg"
@@ -1371,8 +1377,8 @@
     "name": "Au pied du pic St Michel",
     "date": "2026-11-21",
     "description": "Randonnée vers le pic de l'ours , abortée après passage délicat , on se contentera d'une longue marche dans les bois ce jour la .",
-    "distance": null,
-    "denivele": null,
+    "distance": 17.0,
+    "denivele": 898,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797589266/mooiid15cixpzz9epcou.jpg"
@@ -1517,7 +1523,9 @@
     "month": 11,
     "day": 28,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797589348/fkdovjwzn9rdactc1wgn.jpg",
-    "activity": "neige"
+    "activity": "neige",
+    "distance": 9.0,
+    "denivele": 763
   },
   "368c2fe6-b738-4dca-a5b7-6fae356d6c4a": {
     "name": "Aulp du Seuil",
@@ -1618,14 +1626,16 @@
     "month": 11,
     "day": 29,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797589510/oai2fblxzpqvpoqfaa4x.jpg",
-    "activity": "neige"
+    "activity": "neige",
+    "distance": 9.0,
+    "denivele": 809
   },
   "757d4a99-2efe-4ac4-a836-3139e6cbace5": {
     "name": "Grand Som",
     "date": "2026-10-05",
     "description": "Par la racapée puis l'arête , très belle boucle .",
-    "distance": null,
-    "denivele": null,
+    "distance": 15.0,
+    "denivele": 1575,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797590669/pqpamqszkpr9imbgckgg.jpg"
@@ -1738,8 +1748,8 @@
     "name": "Cheval noir (2832m)",
     "date": "2026-10-11",
     "description": "Par le col de la Madeleine .",
-    "distance": null,
-    "denivele": null,
+    "distance": 10.0,
+    "denivele": 899,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797591029/gxrxwypcskydug8qvtag.jpg"
@@ -1839,9 +1849,9 @@
   "d1001596-25dd-45f0-91a9-d94e040248c9": {
     "name": "Grand Rocher",
     "date": "2026-10-22",
-    "description": "Un tour au grand rocher avant l'hiver ",
-    "distance": null,
-    "denivele": null,
+    "description": "Un tour au grand rocher avant l'hiver",
+    "distance": 11.0,
+    "denivele": 562,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797591433/rhn3yg2ofqea6wstfh0t.jpg"
@@ -1933,8 +1943,8 @@
     "name": "Lac de la Douche",
     "date": "2026-10-27",
     "description": "En chemin pour la clarée , on monte visiter ce lac bien célèbre .",
-    "distance": null,
-    "denivele": null,
+    "distance": 9.0,
+    "denivele": 458,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797591813/xkieuwr2lxiprjug3vee.jpg"
@@ -2141,14 +2151,16 @@
     "year": 2026,
     "month": 10,
     "day": 28,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797592064/audj1dupa1js3jqu1zhn.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797592064/audj1dupa1js3jqu1zhn.jpg",
+    "distance": 16.0,
+    "denivele": 1070
   },
   "6c6b28f2-5b50-4d91-bbbe-3c5bdd85eea5": {
     "name": "Aiguille Rouge",
     "date": "2026-10-29",
     "description": "Je fais découvrir ce beau sommet , comme l'an dernier .",
-    "distance": null,
-    "denivele": null,
+    "distance": 12.0,
+    "denivele": 926,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797592568/l1fo3de2wnf8osz8h3qz.jpg"
@@ -2279,8 +2291,8 @@
     "name": "Lac des Béraudes",
     "date": "2026-10-30",
     "description": "Le lac incontournable de la clarée , très beau en automne .",
-    "distance": null,
-    "denivele": null,
+    "distance": 6.0,
+    "denivele": 586,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797592751/ch08rpuwsi9eidayictg.jpg"
@@ -2547,14 +2559,16 @@
     "year": 2026,
     "month": 9,
     "day": 4,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797600008/sjfbyijvllhqfx61v9w9.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797600008/sjfbyijvllhqfx61v9w9.jpg",
+    "distance": 8.0,
+    "denivele": 559
   },
   "bb76ed98-f634-453e-8e11-74eee94bb1b3": {
     "name": "Tour de la tête des Toillies",
     "date": "2026-09-05",
-    "description": "Superbe tour avec passage en italie ",
-    "distance": null,
-    "denivele": null,
+    "description": "Superbe tour avec passage en italie",
+    "distance": 11.0,
+    "denivele": 900,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797600354/cjgskbgbdd3beh4rcryu.jpg"
@@ -2977,14 +2991,16 @@
     "year": 2026,
     "month": 9,
     "day": 6,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797600654/ehzgejowhvqudkucz5cx.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797600654/ehzgejowhvqudkucz5cx.jpg",
+    "distance": 8.0,
+    "denivele": 934
   },
   "579c0af8-9b9f-40c6-8bee-cbf23e451d0a": {
     "name": "Grand canal St Veran",
     "date": "2026-09-07",
     "description": "Retour à St Veran par le grand canal .",
-    "distance": null,
-    "denivele": null,
+    "distance": 8.0,
+    "denivele": 0,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797601115/t9fe3jxinsdqxyuebjcs.jpg"
@@ -3054,9 +3070,9 @@
   "601244be-ddd0-41eb-9b53-03bd02ae9d72": {
     "name": "Pointe des Cerces (  3097m )",
     "date": "2026-09-12",
-    "description": "Le sommet emblématique par une belle journée d'été ",
-    "distance": null,
-    "denivele": null,
+    "description": "Le sommet emblématique par une belle journée d'été",
+    "distance": 13.0,
+    "denivele": 970,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797601293/veww5b7mhrret6nofeo4.jpg"
@@ -3172,8 +3188,8 @@
     "name": "Tête des chaudières ( Vercors )",
     "date": "2026-09-15",
     "description": "Un joli sommet du Vercors , que je ne connaissais pas",
-    "distance": null,
-    "denivele": null,
+    "distance": 13.0,
+    "denivele": 968,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797601460/zldch4kb94sr1eugwndf.jpg"
@@ -3358,8 +3374,8 @@
     "name": "Tête de la Maille",
     "date": "2026-09-19",
     "description": "Retour à la Bérarde , et découverte du village détruit ...",
-    "distance": null,
-    "denivele": null,
+    "distance": 10.0,
+    "denivele": 996,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797602606/rzhcp4etyb9wx2bn2ggh.jpg"
@@ -3600,9 +3616,9 @@
   "eadd5aad-2c6b-4369-90f0-39b3cec16086": {
     "name": "Cime du Sambuis ( 2734m )",
     "date": "2026-09-26",
-    "description": "Avant la fermeture du col , retour à la Sambuis ",
-    "distance": null,
-    "denivele": null,
+    "description": "Avant la fermeture du col , retour à la Sambuis",
+    "distance": 11.0,
+    "denivele": 1109,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797603412/je0rgqzvax049opvayjb.jpg"
@@ -3670,8 +3686,8 @@
     "name": "Tête des Ormans ( Dévoluy )",
     "date": "2026-08-07",
     "description": "Superbe découverte en Dévoluy , en petit comité .",
-    "distance": null,
-    "denivele": null,
+    "distance": 15.0,
+    "denivele": 1154,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797608638/wmdh81jpg3wvfkhhx8or.jpg"
@@ -3835,11 +3851,11 @@
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797608558/tszmfwxqtmngm8z9o6is.jpg"
   },
   "5f93c199-0c17-43f8-95ef-3e42b252020c": {
-    "name": "Glacier de l'Etendard ",
+    "name": "Glacier de l'Etendard",
     "date": "2026-08-12",
     "description": "approche du glacier puis éclipse solaire !",
-    "distance": null,
-    "denivele": null,
+    "distance": 21.0,
+    "denivele": 955,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797608845/x9otzwwtskvco1rjflcz.jpg"
@@ -3963,9 +3979,9 @@
   "0777e76c-ed09-431c-a5d6-c74d9c9fcb59": {
     "name": "Signal du Petit Mont Cenis ( 3162m )",
     "date": "2026-08-18",
-    "description": "Un magnifique 3000 , plutôt exigeant ",
-    "distance": null,
-    "denivele": null,
+    "description": "Un magnifique 3000 , plutôt exigeant",
+    "distance": 15.0,
+    "denivele": 1235,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797609098/gicuxnpxtatcq6dlrdt2.jpg"
@@ -4105,8 +4121,8 @@
     "name": "Tête nord des Fours (2756m)",
     "date": "2026-08-26",
     "description": "La Tête Nord des Fours (2756 m) est un sommet emblématique situé entre le Beaufortain et le massif du Mont Blanc. C’est un point de passage connu du Tour du Mont-Blanc (TMB) et du Tour du Beaufortain, offrant un panorama exceptionnel allant du Mont Rose aux Écrins.",
-    "distance": null,
-    "denivele": null,
+    "distance": 17.0,
+    "denivele": 1198,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797610484/wnpxyczokakq9rtgsitw.jpg"
@@ -4234,8 +4250,8 @@
     "name": "Refuge de la Selle",
     "date": "2026-08-22",
     "description": "A 2673m , un superbe refuge ou les repas sont excellents.",
-    "distance": null,
-    "denivele": null,
+    "distance": 9.0,
+    "denivele": 1082,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797610785/wdvuciehmpfpnmrdipum.jpg"
@@ -4399,8 +4415,8 @@
     "name": "Glacier de la Selle",
     "date": "2026-08-23",
     "description": "accès jusqu'au glacier , à 3000m",
-    "distance": null,
-    "denivele": null,
+    "distance": 13.0,
+    "denivele": 454,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797611043/eiscssfmakzlxhiry3zj.jpg"
@@ -4537,8 +4553,8 @@
     "name": "Refuge de la Muzelle",
     "date": "2026-08-30",
     "description": "Plan B après inondations à la bérarde , refuge temple écrins \r\nPoursuite jusqu'à l'oeil du glacier de la muzelle",
-    "distance": null,
-    "denivele": null,
+    "distance": 11.0,
+    "denivele": 1626,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797611279/fvweiodilfm68bls4ohy.jpg"
@@ -4749,9 +4765,9 @@
   "2567af84-b406-4b4d-8df1-c4222d54e010": {
     "name": "Col du Vallon",
     "date": "2026-08-31",
-    "description": "Au passage du col du vallon , trop froid , on descend sur le lauvitel ",
-    "distance": null,
-    "denivele": null,
+    "description": "Au passage du col du vallon , trop froid , on descend sur le lauvitel  ( 1641m d- )",
+    "distance": 11.0,
+    "denivele": 533,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797611534/pdcdlyrbzcgryfqxpfzu.jpg"
@@ -4875,9 +4891,9 @@
   "32ab1ffc-91c5-4e5e-b892-5bd23cebaf00": {
     "name": "Lac Blanc ( Belledonne )",
     "date": "2026-07-04",
-    "description": "le lac secret , au dessus du lac blanc ",
-    "distance": null,
-    "denivele": null,
+    "description": "le lac secret , au dessus du lac blanc",
+    "distance": 19.0,
+    "denivele": 1455,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797611815/esmqv82ibm0h5qayaace.jpg"
@@ -4966,8 +4982,8 @@
     "name": "Cime de la Jasse",
     "date": "2026-07-08",
     "description": "directe depuis Prapoutel",
-    "distance": null,
-    "denivele": null,
+    "distance": 17.0,
+    "denivele": 1336,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797611980/laizpedbfbhxq8tsfbju.jpg"
@@ -5053,8 +5069,8 @@
     "name": "Pointe de bizard ( Beaufortain )",
     "date": "2026-07-12",
     "description": "Belle boucle en Beaufortain",
-    "distance": null,
-    "denivele": null,
+    "distance": 15.0,
+    "denivele": 1402,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797612262/vj0gfhauj6yr7xnqk1vt.jpg"
@@ -5179,8 +5195,8 @@
     "name": "Crête de la molière ( Vercors )",
     "date": "2026-07-14",
     "description": "Pour essayer de se protéger de la canicule , à l'ombre de la forêt",
-    "distance": null,
-    "denivele": null,
+    "distance": 15.0,
+    "denivele": 795,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797612874/be7bga46nllrn9hcvvlz.jpg"
@@ -5236,8 +5252,8 @@
     "name": "Tête des chétives ( 2644m )",
     "date": "2026-07-18",
     "description": "La Tête des Chétives se situe à l'extrémité orientale du chaînon de l'Arcanier, dans le Parc national des Écrins, près du Lac Labarre et du vallon de Combe Guyon, descendant vers Valsenestre",
-    "distance": null,
-    "denivele": null,
+    "distance": 15.0,
+    "denivele": 1401,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797613097/befdt0sn5jvqgipd6dzp.jpg"
@@ -5368,8 +5384,8 @@
     "name": "Pic de l'Agnelin ( 2714m )",
     "date": "2026-07-21",
     "description": "Le Pic de l’Agnelin se trouve dans le massif de Belledonne, en Isère, au-dessus du secteur du Rivier-d’Allemont et du lac de Grand’Maison. Il existe aussi un sommet secondaire indiqué autour de 2 714 m, ainsi que le col de l’Agnelin, situé à une altitude inférieure",
-    "distance": null,
-    "denivele": null,
+    "distance": 9.0,
+    "denivele": 1102,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797613398/ic4ul7qrsc0qiwnnejek.jpg"
@@ -5514,9 +5530,9 @@
   "29bf0d91-6984-4a7b-a024-f7fff4f0c5c8": {
     "name": "Lac des Quirlies",
     "date": "2026-06-28",
-    "description": "Belle boucle en revenant par la crête ",
-    "distance": null,
-    "denivele": null,
+    "description": "Belle boucle en revenant par la crête",
+    "distance": 19.0,
+    "denivele": 1490,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797614280/j1eakavxk4x6jvkryfxm.jpg"
@@ -5745,14 +5761,16 @@
     "month": 5,
     "day": 24,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797616903/fqdsizdoqtzs3zxeqwzh.jpg",
-    "activity": "velo"
+    "activity": "velo",
+    "distance": 63.0,
+    "denivele": 1502
   },
   "d234dfa1-0e8c-43be-a85a-2badb14922b3": {
     "name": "Les 7 laux en ski",
     "date": "2026-04-27",
     "description": "Ultime tentative , monte jusqu'au dôme de pipay , par un grand soleil",
-    "distance": null,
-    "denivele": null,
+    "distance": 6.0,
+    "denivele": 367,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797617331/k0xqqhmvqp3rs4s748bq.jpg"
@@ -5886,9 +5904,9 @@
   "32115656-abd7-4328-a409-10676fe662c8": {
     "name": "Col des Ayes",
     "date": "2026-03-19",
-    "description": "1er col de la saison , en Belledonne ",
-    "distance": null,
-    "denivele": null,
+    "description": "1er col de la saison , en Belledonne",
+    "distance": 35.0,
+    "denivele": 837,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797617636/gdl4nou1q5ni941svvv4.jpg"
@@ -6059,9 +6077,9 @@
   "2387863c-d74c-4755-b898-9e937689b683": {
     "name": "Neige au col du Barioz",
     "date": "2026-01-11",
-    "description": "On ressort les raquettes pour un petit tour en forêt ",
-    "distance": null,
-    "denivele": null,
+    "description": "On ressort les raquettes pour un petit tour en forêt",
+    "distance": 4.0,
+    "denivele": 257,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797669401/mdvldwfwizrxyokfiy87.jpg"
@@ -6142,8 +6160,8 @@
     "name": "Col du Barioz",
     "date": "2026-03-24",
     "description": "Deuxième col de la saison , 16 sorties vélo ce mois ci , et aucune randonnée !",
-    "distance": null,
-    "denivele": null,
+    "distance": 35.0,
+    "denivele": 909,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797669844/em4kigouq6c8fmx1pyrj.jpg"
@@ -6191,8 +6209,8 @@
     "name": "Col du barioz ( par Allevard )",
     "date": "2026-04-04",
     "description": "Regrimpe du Barioz , mais versant Allevard , on allonge et en tenue estivale .",
-    "distance": null,
-    "denivele": null,
+    "distance": 42.0,
+    "denivele": 955,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797672785/eqhqbjyhnmzbtexpt9aq.jpg"
@@ -6263,9 +6281,9 @@
   "f6cde528-f626-4c75-9695-0be650fa3376": {
     "name": "Croix Rousse en vélo",
     "date": "2026-04-07",
-    "description": "Belle virée à lyon jusqu'au cailloux de la croix rousse , par la montée des S ",
-    "distance": null,
-    "denivele": null,
+    "description": "Belle virée à lyon jusqu'au cailloux de la croix rousse , par la montée des S",
+    "distance": 44.0,
+    "denivele": 169,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675527/q1heznyej4qqprr9iptw.jpg"
@@ -6420,9 +6438,9 @@
   "722ecef6-c1e2-4dbc-983b-e1c65e1b6ac9": {
     "name": "Tour du Grand Large en vélo",
     "date": "2026-04-08",
-    "description": "Balade vélo ",
-    "distance": null,
-    "denivele": null,
+    "description": "Balade vélo",
+    "distance": 13.0,
+    "denivele": 40,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675693/r1e4shytitdgpgomnmwf.jpg"
@@ -6512,8 +6530,8 @@
     "name": "col de Ayes + col du Lautaret",
     "date": "2026-04-10",
     "description": "baptême nouveau vélo , avec deux nouveaux cols ( 4ème et 5ème de la saison )",
-    "distance": null,
-    "denivele": null,
+    "distance": 41.0,
+    "denivele": 1053,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797675943/mgur5zpkv2qphry2iwec.jpg"
@@ -6686,9 +6704,9 @@
   "be0a4d71-9c36-4578-9d2f-b9b569f62dac": {
     "name": "Col de Marcieu",
     "date": "2026-04-15",
-    "description": "Première du col de Marcieu ( plus difficile que les précédents ) ",
-    "distance": null,
-    "denivele": null,
+    "description": "Première du col de Marcieu ( plus difficile que les précédents )",
+    "distance": 36.0,
+    "denivele": 961,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676286/wmjbi42zylicdr3pkvyo.jpg"
@@ -6769,8 +6787,8 @@
     "name": "Col des Ayes ( 3ème )",
     "date": "2026-04-17",
     "description": "Pousse un peu jusqu'à intersection pipay , avant la station de prapoutel .",
-    "distance": null,
-    "denivele": null,
+    "distance": 35.0,
+    "denivele": 993,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676484/vcl3eezsksqpy1prszxk.jpg"
@@ -6836,8 +6854,8 @@
     "name": "Les plagnes en ski de randonnée",
     "date": "2026-04-19",
     "description": "Première en ski de l'année , à super collet d'Allevard.",
-    "distance": null,
-    "denivele": null,
+    "distance": 6.0,
+    "denivele": 441,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676662/tbfj8arllhubmmlswix6.jpg"
@@ -6930,11 +6948,11 @@
     "activity": "neige"
   },
   "998dbbcc-4848-4186-b719-ef60f8d3804b": {
-    "name": "Trilogie col des Ayes , Lautaret , Mouilles ",
+    "name": "Trilogie col des Ayes , Lautaret , Mouilles",
     "date": "2026-04-21",
     "description": "Les balcons de belledonne un peu plus loin : jusqu'au col des mouilles .",
-    "distance": null,
-    "denivele": null,
+    "distance": 61.0,
+    "denivele": 1320,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797676939/pzxhwjrb3c4gpjb6zhee.jpg"
@@ -7137,14 +7155,16 @@
     "month": 4,
     "day": 23,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797677138/ju9vz9klkntcwbhxvuko.jpg",
-    "activity": "neige"
+    "activity": "neige",
+    "distance": 7.0,
+    "denivele": 501
   },
   "a93eebaa-6117-4d2d-8510-9a924bc82dec": {
     "name": "Grand tour du lac du Bourget ( par le col de la chambotte )",
     "date": "2026-04-25",
     "description": "Très grand tour du lac , avec gros coup de chaud dans le col de la chambotte au retour .",
-    "distance": null,
-    "denivele": null,
+    "distance": 71.0,
+    "denivele": 976,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797677455/kszknib65l0szsb1ogxz.jpg"
@@ -7527,14 +7547,16 @@
     "month": 4,
     "day": 30,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797677812/x2olhnuznvby8qvfwp5z.jpg",
-    "activity": "velo"
+    "activity": "velo",
+    "distance": 70.0,
+    "denivele": 1433
   },
   "fa322ba5-12b1-420e-bb6e-e4021413ea89": {
     "name": "Mont Cindre en vélo",
     "date": "2026-05-02",
     "description": "jusqu'au mt cindre en vélo !",
-    "distance": null,
-    "denivele": null,
+    "distance": 59.0,
+    "denivele": 499,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797684191/gm9ggoephdtdhr7tzdbx.jpg"
@@ -7690,11 +7712,11 @@
     "activity": "velo"
   },
   "07bcd3b0-a2d0-4b5d-abde-fb0b892a1d5d": {
-    "name": "Prapoutel les 7 laux ( en vélo ) ",
+    "name": "Prapoutel les 7 laux ( en vélo )",
     "date": "2026-05-07",
     "description": "Jusqu'à la station cette fois ci !",
-    "distance": null,
-    "denivele": null,
+    "distance": 48.0,
+    "denivele": 1223,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797684639/bhalzzk0v3ilgnbpmsu1.jpg"
@@ -7823,8 +7845,8 @@
     "name": "Le Revard en vélo",
     "date": "2026-05-09",
     "description": "Le défi du Revard , relevé .",
-    "distance": null,
-    "denivele": null,
+    "distance": 72.0,
+    "denivele": 1487,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797685382/rbx4u3jdpg9eo0xyhrwr.jpg"
@@ -7965,8 +7987,8 @@
     "name": "Col du Barioz ( 3ème )",
     "date": "2026-05-13",
     "description": "Boucle du Barioz augmentée ( remontée à fort barraux au retour )",
-    "distance": null,
-    "denivele": null,
+    "distance": 81.0,
+    "denivele": 1448,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797685936/qzqlm0vfjrqall5exrxs.jpg"
@@ -8095,8 +8117,8 @@
     "name": "Col de Marcieu ( 2ème )",
     "date": "2026-05-17",
     "description": "Une deuxième réalisation de mon col fétiche ( chartreuse )",
-    "distance": null,
-    "denivele": null,
+    "distance": 24.0,
+    "denivele": 796,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797686368/qhnzz28duind0dknl1bt.jpg"
@@ -8180,8 +8202,8 @@
     "name": "Col de l'épine",
     "date": "2026-05-21",
     "description": "Circuit passant par le lac d'Aiguebelette , depuis Chambery",
-    "distance": null,
-    "denivele": null,
+    "distance": 81.0,
+    "denivele": 1197,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797686916/uwvhztwhcblh4iy1jh1t.jpg"
@@ -8249,9 +8271,9 @@
   "5d4a59ae-c78d-4515-8d64-a7e42ed84c5b": {
     "name": "Col des Aravis , de la Croix Fry",
     "date": "2026-05-28",
-    "description": "Grosse boucle en Savoie , via les cols des Aravis , Croix Fry puis du Marais , par une journée caniculaire ( 4 litres d'eau consommées ! ) ",
-    "distance": null,
-    "denivele": null,
+    "description": "Grosse boucle en Savoie , via les cols des Aravis , Croix Fry puis du Marais , par une journée caniculaire ( 4 litres d'eau consommées ! )",
+    "distance": 80.0,
+    "denivele": 2065,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797687242/hpe8shri6zypf0had7yy.jpg"
@@ -8359,8 +8381,8 @@
     "name": "col de Marcieu ( 3ème )",
     "date": "2026-05-30",
     "description": "Un nouveau col de marcieu pour finir le mois .",
-    "distance": null,
-    "denivele": null,
+    "distance": 29.0,
+    "denivele": 1006,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797687560/p8qq1oybn9or9d8jykae.jpg"
@@ -8426,8 +8448,8 @@
     "name": "Pont de la Betta en vélo ( 4 cols )",
     "date": "2026-06-01",
     "description": "Avec l'entrainement endurance , grimpe jusqu'au terminus de la route , après les cols des balcons de belledonne , une petite performance .",
-    "distance": null,
-    "denivele": null,
+    "distance": 53.0,
+    "denivele": 1578,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797693005/abg97s1hj0arpzxe1hha.jpg"
@@ -8689,14 +8711,16 @@
     "year": 2026,
     "month": 6,
     "day": 3,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797693367/xodq8kutij9qhmrymzsf.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797693367/xodq8kutij9qhmrymzsf.jpg",
+    "distance": 10.0,
+    "denivele": 943
   },
   "615efa2c-1f72-466b-923a-4cac6f7f9242": {
     "name": "Orgues de Valsenestre",
     "date": "2026-06-07",
     "description": "Seconde rando , dans les écrins .",
-    "distance": null,
-    "denivele": null,
+    "distance": 13.0,
+    "denivele": 1085,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797693597/qzahmxrzurrfwzth2gbi.jpg"
@@ -8857,8 +8881,8 @@
     "name": "Le pleynet les 7 laux ( vélo )",
     "date": "2026-06-10",
     "description": "Défi de la montée jusqu'au pleynet , réussit , via fond de frances .",
-    "distance": null,
-    "denivele": null,
+    "distance": 102.0,
+    "denivele": 1517,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797693994/muwutrgjeqegb5qoalwx.jpg"
@@ -9093,14 +9117,16 @@
     "year": 2026,
     "month": 6,
     "day": 13,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797694332/vdirbt6piq4fxydqtv9p.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797694332/vdirbt6piq4fxydqtv9p.jpg",
+    "distance": 17.0,
+    "denivele": 1173
   },
   "aa5d7846-fb64-4b84-bc91-8703074841a6": {
     "name": "col du Coq",
     "date": "2026-06-15",
     "description": "Le redoutable col du Coq , vaincu dans la souffrance et la chaleur .",
-    "distance": null,
-    "denivele": null,
+    "distance": 50.0,
+    "denivele": 1498,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797697395/flytomlpspfv7cv43q6w.jpg"
@@ -9202,11 +9228,11 @@
     "activity": "velo"
   },
   "5e50e84f-55e9-4398-8063-6e33c723760e": {
-    "name": "La Bérarde ( en vélo ! ) ",
+    "name": "La Bérarde ( en vélo ! )",
     "date": "2026-06-17",
     "description": "En pleine canicule , air respirable seulement arrivé la haut !",
-    "distance": null,
-    "denivele": null,
+    "distance": 60.0,
+    "denivele": 1000,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797697598/wqamyqcezonhglbycpde.jpg"
@@ -9437,8 +9463,8 @@
     "name": "Mont charvin",
     "date": "2026-06-20",
     "description": "Jour caniculaire au mont Charvin",
-    "distance": null,
-    "denivele": null,
+    "distance": 11.0,
+    "denivele": 1095,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797698433/ehyap99nvtuapzyiof2z.jpg"
@@ -9521,8 +9547,8 @@
     "name": "col des ayes ( 6ème )",
     "date": "2026-06-26",
     "description": "Un 6ème col des ayes , par le col d'hurtières .",
-    "distance": null,
-    "denivele": null,
+    "distance": 37.0,
+    "denivele": 930,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797698689/r9jyr9kppv6l8kpbb0dt.jpg"
@@ -9576,11 +9602,11 @@
     "activity": "velo"
   },
   "2fec8703-dbfe-4ea9-a8b3-cc371bfa4015": {
-    "name": "Foyer de ski de fond du Col du Barioz ",
+    "name": "Foyer de ski de fond du Col du Barioz",
     "date": "2026-07-02",
     "description": "Pousse jusqu'au foyer de ski de fond , 1430m d+ pour 53km",
-    "distance": null,
-    "denivele": null,
+    "distance": 53.0,
+    "denivele": 1430,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797699390/bwnigi5wvvlfbxyqjje6.jpg"
@@ -9648,9 +9674,9 @@
   "b8a618e5-d026-411d-bf4e-4a370ebace5d": {
     "name": "Col des Ayes ( 7 )",
     "date": "2026-07-07",
-    "description": "Un autre col des ayes , le matin ",
-    "distance": null,
-    "denivele": null,
+    "description": "Un autre col des ayes , le matin",
+    "distance": 35.0,
+    "denivele": 863,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797699754/n1aed7azzrkhacmhycka.jpg"
@@ -9716,8 +9742,8 @@
     "name": "Col des Ayes + Col du Barioz",
     "date": "2026-07-16",
     "description": "Enchainement des deux cols , 11h puis midi , avant pluie orage à midi 30",
-    "distance": null,
-    "denivele": null,
+    "distance": 43.0,
+    "denivele": 1363,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797700302/y21biooumdziqfh03gg7.jpg"
@@ -9785,9 +9811,9 @@
   "a1117bd3-4b9d-40ba-97e7-22825fb2608d": {
     "name": "Col de marcieu (4)",
     "date": "2026-07-24",
-    "description": "Avec bascule sur autre versant pour rentrer ",
-    "distance": null,
-    "denivele": null,
+    "description": "Avec bascule sur autre versant pour rentrer",
+    "distance": 35.0,
+    "denivele": 950,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797700800/bo47ujofnjhdrql5aebg.jpg"
@@ -9865,8 +9891,8 @@
     "name": "Col de Ayes (9)",
     "date": "2026-08-15",
     "description": "Un 9ème col des ayes , puis la flachère le lendemain ...",
-    "distance": null,
-    "denivele": null,
+    "distance": 35.0,
+    "denivele": 811,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797701359/hbpc7ilsdcvhwi8vh9lh.jpg"
@@ -9953,8 +9979,8 @@
     "name": "Col des Ayes (9)",
     "date": "2026-09-10",
     "description": "En fin d'am , un nouveau col des ayes",
-    "distance": null,
-    "denivele": null,
+    "distance": 35.0,
+    "denivele": 821,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797702036/ordczbbtbdqfrti0kuta.jpg"
@@ -10002,8 +10028,8 @@
     "name": "Col des Ayes (10)",
     "date": "2026-09-17",
     "description": "Un col encore , en soirée , par Hurtières",
-    "distance": null,
-    "denivele": null,
+    "distance": 34.0,
+    "denivele": 767,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797702346/mtb62nawgbtou6ozfldt.jpg"
@@ -10051,8 +10077,8 @@
     "name": "Col de Marcieu (5)",
     "date": "2026-09-23",
     "description": "5ème et dernier col de marcieu",
-    "distance": null,
-    "denivele": null,
+    "distance": 25.0,
+    "denivele": 849,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797702830/xqfh9h5sylkutcfxyss1.jpg"
@@ -10102,9 +10128,9 @@
   "908c273b-889f-449f-90e9-52ae7e719a98": {
     "name": "Col du Barioz (5)",
     "date": "2026-09-29",
-    "description": "Un dernier col du Barioz ",
-    "distance": null,
-    "denivele": null,
+    "description": "Un dernier col du Barioz",
+    "distance": 41.0,
+    "denivele": 1064,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797703278/mgljyx85emqyljem3sqn.jpg"
@@ -10158,8 +10184,8 @@
     "name": "Col des Ayes (12)",
     "date": "2026-10-14",
     "description": "A la faveur de l'été indien , par hurtières",
-    "distance": null,
-    "denivele": null,
+    "distance": 34.0,
+    "denivele": 866,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797703858/kwonsz7qcuebsjpwjsr4.jpg"
@@ -10233,9 +10259,9 @@
   "64f25366-8c4b-4404-b0bc-03c5bb449ba2": {
     "name": "Col des Ayes (13)",
     "date": "2026-10-16",
-    "description": "Ultime et dernier col de l'année , le 45e .\r\n",
-    "distance": null,
-    "denivele": null,
+    "description": "Ultime et dernier col de l'année , le 45e .",
+    "distance": 34.0,
+    "denivele": 905,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797704281/u3yjrd9fnl2c4onmkbi4.jpg"

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Statistiques - Rêves de Montagne</title>
+    <title>Statistiques des activités - Rêves de Montagne</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
     <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
@@ -155,8 +155,8 @@
 
     <div class="container">
         <div class="header">
-            <h1>Statistiques des Randonnées</h1>
-            <p>Une vue d'ensemble de toutes vos aventures en montagne</p>
+            <h1>Statistiques des activités</h1>
+            <p>Une vue d'ensemble des sorties diverses (les mieux renseignées)</p>
         </div>
 
         <div id="loading" class="loading">
@@ -256,15 +256,15 @@
                     );
                 }
 
-                const { totalStats, yearlyData } = data;
+                const { totalStats, yearlyData, activityTotals } = data;
 
                 const mainStatsCards = [
-                    { number: totalStats.totalHikes, label: 'Randonnées totales', icon: 'fa-hiking' },
+                    { number: totalStats.totalHikes, label: 'Activités totales', icon: 'fa-hiking' },
                     { number: totalStats.totalPhotos, label: 'Photos prises', icon: 'fa-camera' },
                     { number: totalStats.totalKm + ' km', label: 'Distance totale', icon: 'fa-route' },
                     { number: totalStats.totalElevation + ' m', label: 'Dénivelé total', icon: 'fa-mountain' },
                     { number: totalStats.yearsActive, label: 'Années d\'activité', icon: 'fa-calendar' },
-                    { number: totalStats.avgPhotosPerHike, label: 'Photos par randonnée', icon: 'fa-images' }
+                    { number: totalStats.avgPhotosPerHike, label: 'Photos par sortie', icon: 'fa-images' }
                 ];
 
                 return React.createElement('div', null,
@@ -304,33 +304,101 @@
                                 } 
                             },
                                 React.createElement('thead', null,
-                                    React.createElement('tr', { 
-                                        style: { 
+                                    React.createElement('tr', {
+                                        style: {
                                             borderBottom: '2px solid rgba(255,255,255,0.2)',
                                             textAlign: 'left'
-                                        } 
+                                        }
                                     },
                                         React.createElement('th', { style: { padding: '1rem', fontWeight: '600' } }, 'Année'),
-                                        React.createElement('th', { style: { padding: '1rem', fontWeight: '600', textAlign: 'center' } }, 'Randonnées'),
+                                        React.createElement('th', { style: { padding: '1rem', fontWeight: '600' } }, 'Type'),
+                                        React.createElement('th', { style: { padding: '1rem', fontWeight: '600', textAlign: 'center' } }, 'Sorties'),
                                         React.createElement('th', { style: { padding: '1rem', fontWeight: '600', textAlign: 'center' } }, 'Photos'),
                                         React.createElement('th', { style: { padding: '1rem', fontWeight: '600', textAlign: 'center' } }, 'Distance (km)'),
                                         React.createElement('th', { style: { padding: '1rem', fontWeight: '600', textAlign: 'center' } }, 'Dénivelé (m)')
                                     )
                                 ),
                                 React.createElement('tbody', null,
-                                    yearlyData.map((year, index) => 
-                                        React.createElement('tr', { 
-                                            key: year.year,
-                                            style: { 
+                                    yearlyData.flatMap((year, yIndex) => {
+                                        const acts = Object.keys(year.byActivity || {}).sort(
+                                            (a, b) => ['rando','velo','neige'].indexOf(a) - ['rando','velo','neige'].indexOf(b)
+                                        );
+                                        const labels = { rando: 'Randonnée', velo: 'Vélo', neige: 'Neige' };
+                                        const colors = { rando: '#10b981', velo: '#eab308', neige: '#3b82f6' };
+                                        return acts.map((act, aIndex) => {
+                                            const s = year.byActivity[act];
+                                            return React.createElement('tr', {
+                                                key: `${year.year}-${act}`,
+                                                style: {
+                                                    borderBottom: '1px solid rgba(255,255,255,0.1)',
+                                                    backgroundColor: (yIndex + aIndex) % 2 === 0 ? 'rgba(255,255,255,0.02)' : 'transparent'
+                                                }
+                                            },
+                                                aIndex === 0 && React.createElement('td', {
+                                                    rowSpan: acts.length,
+                                                    style: { padding: '1rem', fontWeight: '600', color: '#4facfe', verticalAlign: 'top' }
+                                                }, year.year),
+                                                React.createElement('td', { style: { padding: '1rem', fontWeight: '500' } },
+                                                    React.createElement('span', {
+                                                        style: {
+                                                            display: 'inline-block',
+                                                            width: '10px', height: '10px',
+                                                            borderRadius: '50%',
+                                                            backgroundColor: colors[act] || '#667eea',
+                                                            marginRight: '0.4rem'
+                                                        }
+                                                    }), labels[act] || act
+                                                ),
+                                                React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, s.hikes),
+                                                React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, (s.photos || 0).toLocaleString()),
+                                                React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, (s.km || 0).toFixed(1)),
+                                                React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, (s.denivele || 0).toLocaleString())
+                                            );
+                                        });
+                                    })
+                                )
+                            )
+                        )
+                    ),
+
+                    // Cumuls par type d'activité (fin de page)
+                    activityTotals && activityTotals.length > 0 && React.createElement('div', { className: 'chart-container' },
+                        React.createElement('h2', { className: 'chart-title' }, 'Cumuls par type d\'activité'),
+                        React.createElement('div', { style: { overflowX: 'auto' } },
+                            React.createElement('table', {
+                                style: { width: '100%', borderCollapse: 'collapse', color: '#fff', fontSize: '0.95rem' }
+                            },
+                                React.createElement('thead', null,
+                                    React.createElement('tr', { style: { borderBottom: '2px solid rgba(255,255,255,0.2)', textAlign: 'left' } },
+                                        React.createElement('th', { style: { padding: '1rem', fontWeight: '600' } }, 'Type'),
+                                        React.createElement('th', { style: { padding: '1rem', fontWeight: '600', textAlign: 'center' } }, 'Sorties'),
+                                        React.createElement('th', { style: { padding: '1rem', fontWeight: '600', textAlign: 'center' } }, 'Distance (km)'),
+                                        React.createElement('th', { style: { padding: '1rem', fontWeight: '600', textAlign: 'center' } }, 'Dénivelé (m)')
+                                    )
+                                ),
+                                React.createElement('tbody', null,
+                                    activityTotals.map((a, index) =>
+                                        React.createElement('tr', {
+                                            key: a.activity,
+                                            style: {
                                                 borderBottom: '1px solid rgba(255,255,255,0.1)',
                                                 backgroundColor: index % 2 === 0 ? 'rgba(255,255,255,0.02)' : 'transparent'
                                             }
                                         },
-                                            React.createElement('td', { style: { padding: '1rem', fontWeight: '600', color: '#4facfe' } }, year.year),
-                                            React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, year.hikes),
-                                            React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, year.photos.toLocaleString()),
-                                            React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, year.totalKm.toFixed(1)),
-                                            React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, year.elevation.toLocaleString())
+                                            React.createElement('td', { style: { padding: '1rem', fontWeight: '600' } },
+                                                React.createElement('span', {
+                                                    style: {
+                                                        display: 'inline-block',
+                                                        width: '12px', height: '12px',
+                                                        borderRadius: '50%',
+                                                        backgroundColor: a.color,
+                                                        marginRight: '0.5rem'
+                                                    }
+                                                }), a.label
+                                            ),
+                                            React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, a.hikes),
+                                            React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, a.km.toLocaleString()),
+                                            React.createElement('td', { style: { padding: '1rem', textAlign: 'center' } }, a.denivele.toLocaleString())
                                         )
                                     )
                                 )
@@ -344,10 +412,13 @@
             function createCharts(data) {
                 const { yearlyData } = data;
 
-                // Préparer les données pour Chart.js
+                // Préparer les données pour Chart.js : sorties par type d'activité
                 const chartLabels = yearlyData.map(y => y.year.toString());
-                const hikesData = yearlyData.map(y => y.hikes);
-                const kmData = yearlyData.map(y => Math.round(y.totalKm));
+                const ACT_META = [
+                    { key: 'rando', label: 'Randonnée', color: '#10b981' },
+                    { key: 'velo', label: 'Vélo', color: '#eab308' },
+                    { key: 'neige', label: 'Neige', color: '#3b82f6' }
+                ];
 
                 // Graphique en barres
                 const yearCtx = document.getElementById('yearChart');
@@ -356,22 +427,13 @@
                         type: 'bar',
                         data: {
                             labels: chartLabels,
-                            datasets: [
-                                {
-                                    label: 'Randonnées',
-                                    data: hikesData,
-                                    backgroundColor: '#4facfe',
-                                    borderColor: '#4facfe',
-                                    borderWidth: 1
-                                },
-                                {
-                                    label: 'Kilomètres',
-                                    data: kmData,
-                                    backgroundColor: '#00f2fe',
-                                    borderColor: '#00f2fe',
-                                    borderWidth: 1
-                                }
-                            ]
+                            datasets: ACT_META.map(act => ({
+                                label: act.label,
+                                data: yearlyData.map(y => (y.byActivity && y.byActivity[act.key]) ? y.byActivity[act.key].hikes : 0),
+                                backgroundColor: act.color,
+                                borderColor: act.color,
+                                borderWidth: 1
+                            }))
                         },
                         options: {
                             responsive: true,
@@ -412,7 +474,7 @@
                         data: {
                             labels: chartLabels,
                             datasets: [{
-                                data: hikesData,
+                                data: yearlyData.map(y => y.hikes),
                                 backgroundColor: COLORS.slice(0, chartLabels.length),
                                 borderColor: '#1a1a1a',
                                 borderWidth: 2
