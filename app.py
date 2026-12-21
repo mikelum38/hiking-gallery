@@ -605,6 +605,14 @@ def save_projects(projects):
     with open('projects.json', 'w', encoding='utf-8') as f:
         json.dump(projects, f, ensure_ascii=False, indent=4)
 
+def projects_redirect(year):
+    """Retourne la route projets adaptée à l'année d'un projet."""
+    if year == 2026:
+        return url_for('projets_2026')
+    if year == 2027:
+        return url_for('projets_2027')
+    return url_for('projets')
+
 
 def load_flowers_data():
     """Charge les données des fleurs et optimise les URLs des images."""
@@ -1588,7 +1596,7 @@ def projets():
         all_projects = load_projects()
         
         # Filtrer pour ne garder que les projets de 2025 ou sans année spécifiée
-        photos = [p for p in all_projects if p.get('year', 2025) != 2026]
+        photos = [p for p in all_projects if p.get('year', 2025) == 2025]
         app.logger.info(f"Nombre de projets chargés : {len(photos)}")
 
         # Trier les projets par date (du plus récent au plus ancien)
@@ -1661,6 +1669,8 @@ def add_project(year=None):
         # Rediriger vers la page appropriée en fonction de l'année
         if year == 2026:
             return redirect(url_for('projets_2026'))
+        elif year == 2027:
+            return redirect(url_for('projets_2027'))
         else:
             return redirect(url_for('projets'))
         
@@ -1693,7 +1703,7 @@ def edit_project(project_id):
             project['url'] = upload_result['secure_url']
         
         save_projects(projects)
-        return redirect(url_for('projets'))
+        return redirect(projects_redirect(project.get('year')))
         
     except Exception as e:
         app.logger.error(f"Erreur lors de la modification du projet: {str(e)}")
@@ -1707,9 +1717,11 @@ def delete_project(project_id):
     
     try:
         projects = load_projects()
+        project = next((p for p in projects if p['id'] == project_id), None)
         projects = [p for p in projects if p['id'] != project_id]
         save_projects(projects)
         flash("Projet supprimé avec succès")
+        return redirect(projects_redirect(project.get('year') if project else None))
         
     except Exception as e:
         app.logger.error(f"Erreur lors de la suppression du projet: {str(e)}")
@@ -2663,11 +2675,33 @@ def projets_2026():
         return render_template(
             'projets-2026.html',
             photos=year_projects_sorted,  # Utilisation de 'photos' pour la cohérence avec le template
-            dev_mode=app.config['DEV_MODE']
+            dev_mode=app.config['DEV_MODE'],
+            year=2026
         )
     except Exception as e:
         app.logger.error(f"Erreur lors du chargement des projets 2026: {str(e)}")
         return render_template('error.html', error_message="Une erreur est survenue lors du chargement des projets 2026.")
+
+@app.route('/projets-2027')
+def projets_2027():
+    """Affiche la page des projets pour l'année 2027."""
+    try:
+        projects = load_projects()
+        year_projects = [p for p in projects if p.get('year', 2025) == 2027]
+        year_projects_sorted = sorted(
+            year_projects,
+            key=lambda x: datetime.strptime(x['date'], '%Y-%m-%d'),
+            reverse=True
+        )
+        return render_template(
+            'projets-2027.html',
+            photos=year_projects_sorted,
+            dev_mode=app.config['DEV_MODE'],
+            year=2027
+        )
+    except Exception as e:
+        app.logger.error(f"Erreur lors du chargement des projets 2027: {str(e)}")
+        return render_template('error.html', error_message="Une erreur est survenue lors du chargement des projets 2027.")
 
 # À ajouter dans app.py après les autres routes
 
