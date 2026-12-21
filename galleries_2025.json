@@ -16530,5 +16530,124 @@
     "day": 29,
     "lat": 44.9167,
     "lon": 5.2
+  },
+  "80e76157-7649-44b0-a0a0-7d98eb4f2b57": {
+    "name": "Col des Ayes",
+    "date": "2025-09-11",
+    "description": "Reprise vélo ( pas roulé de l'année ) , et direct un col , avec entrainement été rando",
+    "distance": 36.0,
+    "denivele": 876,
+    "photos": [
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846616/qi5udwovjglbnv5p9nxo.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846617/cswbcgzvvp3js2w4nkwl.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846618/fh2qrdu76vcjh4gsmteh.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846619/cnapvu0njxv5ik6ruuje.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846620/jbk9zhegdbuzit0beerj.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846621/a2uytix7bkfgmavqiqnu.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846621/iobbngwcjflnjqdnkqza.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846622/i2d20odnpmqrymsfpqhw.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846623/rxwknfbdxdnw1jvrpx3r.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846625/klmi6y9y6pdqwaiws8g3.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846627/u0jpqh77t6lwp8jprrix.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846628/y2zpt1jtgs3dd2lfocy7.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846629/nfzckzgzshejova7ridn.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846630/lmrinmdxabmer1avnfc5.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846631/fuv8eze3fthstv0sacua.jpg"
+      }
+    ],
+    "lat": 45.923638,
+    "lon": 6.869822,
+    "year": 2025,
+    "month": 9,
+    "day": 11,
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846460/iirtwweup2id00hnxowx.jpg",
+    "activity": "velo"
+  },
+  "3077e26c-3e1f-4c7a-b045-123925c538e8": {
+    "name": "Col des Ayes",
+    "date": "2025-09-17",
+    "description": "Un second col des ayes , par hurtières",
+    "distance": 36.0,
+    "denivele": 857,
+    "photos": [
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847023/adxpor6bqqhb2wvqwdix.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847025/vjqa2wjljgetyiudhgc1.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847027/gnao4fd6azf3toesqeeg.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847028/yq50mxbhwzjptdyjmjjt.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847029/oygmzlkohyibtcnywjzj.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847030/pexfk2pj1njg6s1mirvg.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847031/e8udykjmtdvbx2vnvamy.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847032/jy1cyyebqt1qtohqxb96.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847033/pv1fj8xctssmpkkpkp3m.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847035/xznmwuqnsyz6jacgigdq.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847036/xy1dbioe4trw4hqzfadv.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847037/h6mjezawanemlxyc08i6.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847037/t5s0wofhifp78ssobmkr.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797847038/axhz1fpierdkezhfnfm9.jpg"
+      }
+    ],
+    "lat": 45.923638,
+    "lon": 6.869822,
+    "year": 2025,
+    "month": 9,
+    "day": 17,
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1797846894/n7dzjcnboianrwuje8pv.jpg",
+    "activity": "velo"
   }
 }

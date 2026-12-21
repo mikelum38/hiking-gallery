@@ -180,7 +180,7 @@
             </div>
 
             <div class="chart-container">
-                <h2 class="chart-title">Répartition par année</h2>
+                <h2 class="chart-title">Répartition des activités par année</h2>
                 <div id="pieChart" style="height: 400px;"></div>
             </div>
         </div>
@@ -287,7 +287,7 @@
                     ),
 
                     React.createElement('div', { className: 'chart-container' },
-                        React.createElement('h2', { className: 'chart-title' }, 'Répartition des randonnées par année'),
+                        React.createElement('h2', { className: 'chart-title' }, 'Répartition des activités par année'),
                         React.createElement('canvas', { id: 'pieChart', style: { maxHeight: '400px' } })
                     ),
 
@@ -323,7 +323,7 @@
                                         const acts = Object.keys(year.byActivity || {}).sort(
                                             (a, b) => ['rando','velo','neige'].indexOf(a) - ['rando','velo','neige'].indexOf(b)
                                         );
-                                        const labels = { rando: 'Randonnée', velo: 'Vélo', neige: 'Neige' };
+                                        const labels = { rando: 'Randonnée', velo: 'Vélo (cols)', neige: 'Neige (ski, raquettes)' };
                                         const colors = { rando: '#10b981', velo: '#eab308', neige: '#3b82f6' };
                                         return acts.map((act, aIndex) => {
                                             const s = year.byActivity[act];
@@ -416,8 +416,8 @@
                 const chartLabels = yearlyData.map(y => y.year.toString());
                 const ACT_META = [
                     { key: 'rando', label: 'Randonnée', color: '#10b981' },
-                    { key: 'velo', label: 'Vélo', color: '#eab308' },
-                    { key: 'neige', label: 'Neige', color: '#3b82f6' }
+                    { key: 'velo', label: 'Vélo (cols)', color: '#eab308' },
+                    { key: 'neige', label: 'Neige (ski, raquettes)', color: '#3b82f6' }
                 ];
 
                 // Graphique en barres

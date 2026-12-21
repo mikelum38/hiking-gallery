@@ -2798,5 +2798,197 @@
     "year": 2026,
     "month": 8,
     "day": 1
+  },
+  "80e76157-7649-44b0-a0a0-7d98eb4f2b57": {
+    "name": "Col des Ayes",
+    "date": "2025-09-11",
+    "description": "Reprise vélo ( pas roulé de l'année ) , et direct un col , avec entrainement été rando",
+    "year": 2025,
+    "month": 9,
+    "day": 11
+  },
+  "3077e26c-3e1f-4c7a-b045-123925c538e8": {
+    "name": "Col des Ayes",
+    "date": "2025-09-17",
+    "description": "Un second col des ayes , par hurtières",
+    "year": 2025,
+    "month": 9,
+    "day": 17
+  },
+  "ef404c24-9a96-47e7-aa49-8df28d337401": {
+    "name": "Col des Ayes",
+    "date": "2024-02-14",
+    "description": "Premier col de l'année , après quelques sorties d'entrainement depuis le 25 janvier",
+    "year": 2024,
+    "month": 2,
+    "day": 14
+  },
+  "415cfe2b-e3bd-46bc-945c-1dbb96ddde5b": {
+    "name": "col du Barioz",
+    "date": "2024-02-18",
+    "description": "retour par Allevard , en boucle",
+    "year": 2024,
+    "month": 2,
+    "day": 18
+  },
+  "2be600d7-fd42-4f02-8a0e-2aa367227256": {
+    "name": "col du Barioz",
+    "date": "2024-03-09",
+    "description": "En boucle retour par Allevard",
+    "year": 2024,
+    "month": 3,
+    "day": 9
+  },
+  "900a59d3-330f-4305-8526-639c1caa19dc": {
+    "name": "Balcons de Belledonne",
+    "date": "2024-03-13",
+    "description": "Grosse sortie avec 3 cols , et pousse un peu en vallée ensuite .",
+    "year": 2024,
+    "month": 3,
+    "day": 13
+  },
+  "c3709979-4167-4a98-9c36-d2a5e8dfd487": {
+    "name": "Col de Marcieu",
+    "date": "2024-03-21",
+    "description": "Premier col de Marcieu de la saison",
+    "year": 2024,
+    "month": 3,
+    "day": 21
+  },
+  "b8c6c5ef-c5fa-4340-8445-a01d6a1c0030": {
+    "name": "Col des Ayes",
+    "date": "2024-03-25",
+    "description": "un petit col des ayes de plus",
+    "year": 2024,
+    "month": 3,
+    "day": 25
+  },
+  "11683961-dda8-4610-b69a-8912e11a276b": {
+    "name": "Col de Marcieu",
+    "date": "2024-04-06",
+    "description": "Redoutable défi, par belle chambre .\r\nplusieurs années que je n'avais pas tenté .",
+    "year": 2024,
+    "month": 4,
+    "day": 6
+  },
+  "2769eec6-6252-4132-a2dd-581a81447e47": {
+    "name": "Col des Ayes",
+    "date": "2024-04-12",
+    "description": "Par hurtières",
+    "year": 2024,
+    "month": 4,
+    "day": 12
+  },
+  "33bd6676-43c6-46ef-99b9-840c42274f54": {
+    "name": "Col des Ayes",
+    "date": "2024-04-19",
+    "description": "encore un !",
+    "year": 2024,
+    "month": 4,
+    "day": 19
+  },
+  "2ccfdd50-4260-4dd8-a72a-55f196ae61c3": {
+    "name": "col du Barioz",
+    "date": "2024-04-27",
+    "description": "Un petit Barioz de plus , enchainé avec les ayes , par hurtières",
+    "year": 2024,
+    "month": 4,
+    "day": 27
+  },
+  "8bc40905-7e46-4b3a-871f-bad56f554708": {
+    "name": "Col de Marcieu",
+    "date": "2024-04-30",
+    "description": "Marcieu ; toujours difficile",
+    "year": 2024,
+    "month": 4,
+    "day": 30
+  },
+  "68ab27b3-36b5-4948-abaa-a0e1fdf0387f": {
+    "name": "col du Barioz",
+    "date": "2024-05-08",
+    "description": "Un Barioz de plus",
+    "year": 2024,
+    "month": 5,
+    "day": 8
+  },
+  "58c0f733-2ab6-40fe-9be6-fca0fcbd6584": {
+    "name": "col du Barioz",
+    "date": "2024-06-11",
+    "description": "Par allevard",
+    "year": 2024,
+    "month": 6,
+    "day": 11
+  },
+  "4dfe0ba6-1fbb-4c65-b877-ce852236f6d6": {
+    "name": "Prapoutel les 7 laux ( en vélo )",
+    "date": "2024-06-23",
+    "description": "Challenge relevé",
+    "year": 2024,
+    "month": 6,
+    "day": 23
+  },
+  "663c9521-5a4b-4cb6-a4a1-b319ddcf123a": {
+    "name": "Col de Portes",
+    "date": "2024-07-05",
+    "description": "Celui du Bugey , dans l'ain .",
+    "year": 2024,
+    "month": 7,
+    "day": 5
+  },
+  "6e9d9e81-2471-468a-bdf4-62e8d9886743": {
+    "name": "Col de Marcieu",
+    "date": "2024-07-10",
+    "description": "un autre marcieu",
+    "year": 2024,
+    "month": 7,
+    "day": 10
+  },
+  "57754011-0ef6-454f-8c83-2674469aeb1e": {
+    "name": "Col des Ayes",
+    "date": "2024-07-19",
+    "description": "Un autre",
+    "year": 2024,
+    "month": 7,
+    "day": 19
+  },
+  "81b7c2f3-1ca3-44eb-ae9d-7ce93db231d8": {
+    "name": "Col des Ayes",
+    "date": "2024-10-27",
+    "description": "Un dernier col pour cette saison , après 3 mois de coupure !\r\nCe sera aussi ma dernière sortie vélo .",
+    "year": 2024,
+    "month": 10,
+    "day": 27
+  },
+  "b1bd29d5-f99c-4381-8afa-71ddb000e187": {
+    "name": "Crey du Quart",
+    "date": "2021-07-22",
+    "description": "Séjour à Valloire ; escapade à Valmeinier , petit sommet ",
+    "year": 2021,
+    "month": 7,
+    "day": 22
+  },
+  "cccb3d0c-6583-4b21-b2b1-4db36eba107f": {
+    "name": "Galibier",
+    "date": "2021-07-23",
+    "description": "Escapade au Galibier , au milieu des cyclos .",
+    "year": 2021,
+    "month": 7,
+    "day": 23
+  },
+  "2dea17d0-a2c5-4acd-9b9a-e7a8e1ad9a24": {
+    "name": "Jardin Alpin du Lautaret",
+    "date": "2021-07-23",
+    "description": "Les fleurs alpines ",
+    "year": 2021,
+    "month": 7,
+    "day": 23
+  },
+  "57e7c78a-2138-4ebc-ac98-71727f2ccec5": {
+    "name": "Valloire",
+    "date": "2021-07-22",
+    "description": "En été , la station est animée ",
+    "year": 2021,
+    "month": 7,
+    "day": 22
   }
 }

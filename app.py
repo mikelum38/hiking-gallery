@@ -296,17 +296,13 @@ def save_single_gallery_to_year(gallery_id, gallery_data):
     cleaned_gallery = clean_gallery_data(gallery_data)
     
     try:
-        # Déterminer l'année de la galerie
-        if 'year' in cleaned_gallery:
-            year = cleaned_gallery['year']
-            # Les champs year/month/day sont déjà présents et dans le bon ordre
-        else:
-            date = datetime.strptime(cleaned_gallery['date'], '%Y-%m-%d')
-            year = date.year
-            # Ajouter les champs seulement s'ils n'existent pas (pour les galeries plus anciennes)
-            cleaned_gallery['year'] = year
-            cleaned_gallery['month'] = date.month
-            cleaned_gallery['day'] = date.day
+        # Déterminer l'année de la galerie à partir de la date
+        date = datetime.strptime(cleaned_gallery['date'], '%Y-%m-%d')
+        year = date.year
+        # year/month/day suivent toujours la date (évite les incohérences si la date change)
+        cleaned_gallery['year'] = year
+        cleaned_gallery['month'] = date.month
+        cleaned_gallery['day'] = date.day
         
         # Charger uniquement le fichier de l'année concernée
         year_file = f"galleries_{year}.json"
@@ -1338,6 +1334,10 @@ def edit_gallery(gallery_id):
         # PAS de formatted_date - champ inutile
         # Déterminer la nouvelle année
         new_year = datetime.strptime(new_date, '%Y-%m-%d').year
+        # Garder year/month/day cohérents avec la date
+        gallery['year'] = new_year
+        gallery['month'] = datetime.strptime(new_date, '%Y-%m-%d').month
+        gallery['day'] = datetime.strptime(new_date, '%Y-%m-%d').day
     
     # Si l'année a changé, supprimer de l'ancien fichier
     if new_year and new_year != int(old_year):
@@ -1366,6 +1366,10 @@ def edit_gallery(gallery_id):
             'month': gallery.get('month', datetime.strptime(gallery['date'], '%Y-%m-%d').month),
             'day': gallery.get('day', datetime.strptime(gallery['date'], '%Y-%m-%d').day)
         })
+        
+        # Si l'année a changé, reconstruire l'index galleries_index.json
+        if new_year and new_year != int(old_year):
+            rebuild_galleries_index()
         
         flash('Galerie mise à jour avec succès')
     except Exception as e:
@@ -3668,7 +3672,7 @@ def api_stats():
             total_stats['avgPhotosPerHike'] = round(total_stats['totalPhotos'] / total_stats['totalHikes'])
         
         # Cumuls par activité avec libellés et couleurs
-        ACTIVITY_LABELS = {'velo': 'Vélo', 'neige': 'Neige', 'rando': 'Randonnée'}
+        ACTIVITY_LABELS = {'velo': 'Vélo (cols)', 'neige': 'Neige (ski, raquettes)', 'rando': 'Randonnée'}
         ACTIVITY_COLORS = {'velo': '#eab308', 'neige': '#3b82f6', 'rando': '#10b981'}
         activity_totals = []
         for act, vals in global_activity.items():
