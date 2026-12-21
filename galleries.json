@@ -3006,5 +3006,45 @@
     "year": 2020,
     "month": 7,
     "day": 19
+  },
+  "f8bc3980-a33d-42b6-aa99-5fa359b967cd": {
+    "name": "Pralognan",
+    "date": "2020-07-06",
+    "description": "",
+    "year": 2020,
+    "month": 7,
+    "day": 6
+  },
+  "354e6d9c-5609-476c-8c21-61c7a6fab804": {
+    "name": "autour de Pralo",
+    "date": "2020-07-07",
+    "description": "Les alentours de Pralognan ; les prioux ",
+    "year": 2020,
+    "month": 7,
+    "day": 7
+  },
+  "de7b28ea-b5d4-491d-9bc1-6d7c18e93e71": {
+    "name": "Col de la Vanoise",
+    "date": "2020-07-08",
+    "description": "Rando classique jusqu'au col de la Vanoise",
+    "year": 2020,
+    "month": 7,
+    "day": 8
+  },
+  "167c8bd7-b0fd-4f8e-9c3a-4ab6e70b249e": {
+    "name": "Petit Mt Blanc",
+    "date": "2020-07-09",
+    "description": "Retour au petit Mt blanc ",
+    "year": 2020,
+    "month": 7,
+    "day": 9
+  },
+  "8108f222-2f02-42c2-b711-7023d56007e1": {
+    "name": "Refuge du roc de la Pêche",
+    "date": "2020-07-17",
+    "description": "Un tour en direction des prioux ",
+    "year": 2020,
+    "month": 7,
+    "day": 17
   }
 }
