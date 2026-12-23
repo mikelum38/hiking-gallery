@@ -360,8 +360,7 @@ def update_galleries_json_search():
         rebuild_galleries_index()
         
         # Mettre à jour le moteur de recherche
-        global search_engine
-        search_engine = SearchEngine('galleries.json')
+        search_engine.reload()
         
         app.logger.info(f"✅ galleries.json et index mis à jour ({len(all_galleries)} galeries)")
         
@@ -427,8 +426,7 @@ def save_gallery_data(data):
     update_galleries_metadata()
     
     # Mettre à jour l'index de recherche
-    global search_engine
-    search_engine = SearchEngine('galleries.json')
+    search_engine.reload()
     app.logger.info("✅ Tous les fichiers sauvegardés et index mis à jour")
 
 def load_gallery_data():
@@ -735,8 +733,7 @@ def save_gallery_to_search_only(gallery_id, gallery_data):
         app.logger.info(f"✅ Galerie {gallery_id} ajoutée à galleries.json (search-only)")
         
         # Mettre à jour le moteur de recherche
-        global search_engine
-        search_engine = SearchEngine('galleries.json')
+        search_engine.reload()
         
     except Exception as e:
         app.logger.error(f"Erreur lors de la sauvegarde search-only: {e}")
@@ -785,8 +782,7 @@ def update_gallery_in_search_only(gallery_id, gallery_data):
             app.logger.info(f"✅ Galerie {gallery_id} mise à jour dans galleries.json (search-only)")
             
             # Mettre à jour le moteur de recherche
-            global search_engine
-            search_engine = SearchEngine('galleries.json')
+            search_engine.reload()
         else:
             app.logger.warning(f"Galerie {gallery_id} non trouvée dans galleries.json")
         
@@ -814,8 +810,7 @@ def remove_gallery_from_search_only(gallery_id):
             app.logger.info(f"✅ Galerie {gallery_id} supprimée de galleries.json")
             
             # Mettre à jour le moteur de recherche
-            global search_engine
-            search_engine = SearchEngine('galleries.json')
+            search_engine.reload()
         
     except Exception as e:
         app.logger.error(f"Erreur lors de la suppression search-only: {e}")

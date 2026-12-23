@@ -25,6 +25,11 @@ class SearchEngine:
         except FileNotFoundError:
             return {}
     
+    def reload(self):
+        """Recharge les données et reconstruit l'index (sans changer d'instance)"""
+        self.galleries = self._load_galleries()
+        self._build_index()
+    
     def _normalize_text(self, text: str) -> str:
         """Normalise le texte pour la recherche"""
         if not text:
@@ -57,6 +62,7 @@ class SearchEngine:
     def _build_index(self):
         """Construit un index inversé pour recherche rapide"""
         self.index = {}
+        self.texts = {}
         
         for gallery_id, gallery in self.galleries.items():
             # Extraire tous les mots cherchables
@@ -68,7 +74,9 @@ class SearchEngine:
             ])
             
             # Normaliser et splitter
-            words = self._normalize_text(searchable_text).split()
+            normalized_text = self._normalize_text(searchable_text)
+            self.texts[gallery_id] = normalized_text
+            words = normalized_text.split()
             
             # Ajouter à l'index
             for word in words:
@@ -98,17 +106,29 @@ class SearchEngine:
         normalized_query = self._normalize_text(query)
         query_words = normalized_query.split()
         
+        # Requête multi-mots : privilégier la correspondance de phrase exacte
+        if len(query_words) > 1:
+            phrase_ids = {
+                gid for gid, text in self.texts.items()
+                if normalized_query in text
+            }
+            if phrase_ids:
+                matching_ids = phrase_ids
+                return self._build_results(matching_ids, filters)
+        
         # Rechercher dans l'index
         matching_ids = None
         
-        for word in query_words:
+        for i, word in enumerate(query_words):
             # Recherche exacte
-            word_matches = self.index.get(word, set())
+            word_matches = set(self.index.get(word, set()))
             
-            # Recherche partielle (commence par)
-            for indexed_word, ids in self.index.items():
-                if indexed_word.startswith(word):
-                    word_matches = word_matches.union(ids)
+            # Recherche partielle (commence par) : uniquement sur le dernier mot
+            # pour éviter les faux positifs (ex. "grand" -> "grandes")
+            if i == len(query_words) - 1:
+                for indexed_word, ids in self.index.items():
+                    if indexed_word.startswith(word):
+                        word_matches = word_matches.union(ids)
             
             # Intersection des résultats (AND logique)
             if matching_ids is None:
@@ -116,7 +136,10 @@ class SearchEngine:
             else:
                 matching_ids = matching_ids.intersection(word_matches)
         
-        # Récupérer les galeries complètes
+        return self._build_results(matching_ids, filters)
+    
+    def _build_results(self, matching_ids, filters):
+        """Construit la liste de résultats triée à partir des IDs correspondants"""
         results = []
         for gallery_id in (matching_ids or []):
             gallery = self.galleries[gallery_id].copy()
