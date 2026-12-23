@@ -3635,7 +3635,7 @@ def api_stats():
         global_activity = {}
         
         # Années retenues pour les stats (les plus renseignées)
-        STATS_MIN_YEAR = 2023
+        STATS_MIN_YEAR = 2022
         
         for gallery_id, gallery in galleries.items():
             try:

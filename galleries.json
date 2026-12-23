@@ -3126,5 +3126,45 @@
     "year": 2022,
     "month": 12,
     "day": 28
+  },
+  "9602d6c0-bc44-4dc1-9767-6da6c548b39d": {
+    "name": "Pic St Michel",
+    "date": "2021-01-19",
+    "description": "En raquette super enneigé ",
+    "year": 2021,
+    "month": 1,
+    "day": 19
+  },
+  "5fd576a5-b856-48d3-a4a0-759805d4ded1": {
+    "name": "La Belle Etoile ( Bauges )",
+    "date": "2021-03-06",
+    "description": "La Belle Étoile est un sommet des Bauges culminant à 1 841 mètres, en bordure est du massif, entre Faverges-Seythenex et Mercury",
+    "year": 2021,
+    "month": 3,
+    "day": 6
+  },
+  "e298eb94-72e2-470d-9fdc-b5cf2b13fced": {
+    "name": "Refuge Temple écrins",
+    "date": "2021-04-03",
+    "description": "Depuis la Bérarde , dans la neige de printemps .",
+    "year": 2021,
+    "month": 4,
+    "day": 3
+  },
+  "f39989f5-e908-4b7e-8920-12e5598d4a7a": {
+    "name": "Ski de rando à l'Alpe d'Huez",
+    "date": "2021-05-08",
+    "description": "Prolonge la saison en ski de rando solo !",
+    "year": 2021,
+    "month": 5,
+    "day": 8
+  },
+  "3cb68d02-b3cc-42fd-a64c-b9d3370aa063": {
+    "name": "Pointe de Talamarche",
+    "date": "2021-06-10",
+    "description": "La Pointe de Talamarche est un sommet du massif des Bornes en Haute-Savoie culminant à 1 850 m, réputé pour son panorama sur le lac d'Annecy.",
+    "year": 2021,
+    "month": 6,
+    "day": 10
   }
 }
