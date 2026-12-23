@@ -104,12 +104,22 @@
         .months-scroll {
             display: flex;
             overflow-x: auto;
-            scroll-snap-type: x mandatory;
             scroll-behavior: smooth;
             -webkit-overflow-scrolling: touch;
             gap: 1rem;
             padding: 1rem 0;
             scrollbar-width: none;
+            -ms-overflow-style: none;
+            position: relative;
+            cursor: grab;
+        }
+        
+        .months-scroll:active {
+            cursor: grabbing;
+        }
+
+        .months-scroll::-webkit-scrollbar {
+            display: none;
         }
 
         .month-card {
@@ -129,6 +139,54 @@
         .month-card:hover {
             transform: translateY(-5px);
             box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .months-container {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .months-scroll {
+            flex: 1;
+            min-width: 0;
+        }
+
+        .nav-button {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.9);
+            border: none;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            z-index: 10;
+            transition: all 0.3s ease;
+        }
+
+        .nav-button:hover {
+            background: white;
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .nav-button.prev {
+            left: 10px;
+        }
+
+        .nav-button.next {
+            right: 10px;
+        }
+
+        .nav-button svg {
+            width: 24px;
+            height: 24px;
+            fill: #333;
         }
 
         .month-cover {
@@ -437,6 +495,16 @@
     </div>
 
     <div class="months-container">
+        <button class="nav-button prev" onclick="scrollMonths('prev')">
+            <svg viewBox="0 0 24 24">
+                <path d="M15.41 7.41L14 6l-6 6 6 6 1.41-1.41L10.83 12z"/>
+            </svg>
+        </button>
+        <button class="nav-button next" onclick="scrollMonths('next')">
+            <svg viewBox="0 0 24 24">
+                <path d="M8.59 16.59L10 18l6-6-6-6-1.41 1.41L13.17 12z"/>
+            </svg>
+        </button>
         <div class="months-scroll">
             {% for month, data in galleries_by_month.items()|sort(attribute='1.month') %}
             <a href="{{ url_for('month_galleries', year=data.year, month=data.month) }}" class="month-card">
@@ -497,6 +565,80 @@
             const form = document.getElementById('createGalleryForm');
             form.style.display = form.style.display === 'none' ? 'block' : 'none';
         }
+
+        function scrollMonths(direction) {
+            const container = document.querySelector('.months-scroll');
+            const cardWidth = document.querySelector('.month-card').offsetWidth + 16;
+            const scrollAmount = direction === 'next' ? cardWidth : -cardWidth;
+            container.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const monthsScroll = document.querySelector('.months-scroll');
+            const prevButton = document.querySelector('.nav-button.prev');
+            const nextButton = document.querySelector('.nav-button.next');
+            
+            // Vérifier si le défilement est nécessaire et masquer/afficher les flèches
+            function checkScrollNeeded() {
+                const isOverflowing = monthsScroll.scrollWidth > monthsScroll.clientWidth;
+                
+                if (isOverflowing) {
+                    prevButton.style.display = 'flex';
+                    nextButton.style.display = 'flex';
+                } else {
+                    prevButton.style.display = 'none';
+                    nextButton.style.display = 'none';
+                }
+            }
+            
+            checkScrollNeeded();
+            window.addEventListener('resize', checkScrollNeeded);
+            
+            monthsScroll.addEventListener('wheel', (e) => {
+                if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+                    e.preventDefault();
+                    monthsScroll.scrollLeft += e.deltaY * 0.8;
+                }
+            }, { passive: false });
+
+            let isDown = false;
+            let startX;
+            let scrollLeft;
+
+            monthsScroll.addEventListener('mousedown', (e) => {
+                isDown = true;
+                startX = e.pageX - monthsScroll.offsetLeft;
+                scrollLeft = monthsScroll.scrollLeft;
+                monthsScroll.style.cursor = 'grabbing';
+                monthsScroll.style.userSelect = 'none';
+            });
+
+            monthsScroll.addEventListener('mouseleave', () => {
+                isDown = false;
+                monthsScroll.style.cursor = 'grab';
+                monthsScroll.style.removeProperty('user-select');
+            });
+
+            monthsScroll.addEventListener('mouseup', () => {
+                isDown = false;
+                monthsScroll.style.cursor = 'grab';
+                monthsScroll.style.removeProperty('user-select');
+            });
+
+            monthsScroll.addEventListener('mousemove', (e) => {
+                if (!isDown) return;
+                e.preventDefault();
+                const x = e.pageX - monthsScroll.offsetLeft;
+                const walk = (x - startX) * 2;
+                monthsScroll.scrollLeft = scrollLeft - walk;
+            });
+
+            document.addEventListener('selectstart', (e) => {
+                if (isDown) {
+                    e.preventDefault();
+                }
+            });
+        });
     </script>
 </body>
 </html>

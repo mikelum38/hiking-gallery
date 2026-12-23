@@ -3166,5 +3166,77 @@
     "year": 2021,
     "month": 6,
     "day": 10
+  },
+  "828de39e-7b42-466d-b219-69a6810ddb66": {
+    "name": "Le Grand Arc (2484 m)",
+    "date": "2021-09-12",
+    "description": "Le Grand Arc (2 484 m) est un sommet du massif de la Lauzière, en Savoie, accessible par plusieurs itinéraires de randonnée. ⁠\r\n\r\nItinéraire principal : depuis le parking de Tioulévé (Montsapey, 1 263 m), environ 13 km pour 1 250 m de dénivelé en 5h30–6h, en passant par le Lac Noir (2 014 m). ⁠",
+    "year": 2021,
+    "month": 9,
+    "day": 12
+  },
+  "f8fc32c5-bfa6-4bdb-bf32-5f1abfdc5159": {
+    "name": "Le Taillefer (2857 m)",
+    "date": "2021-11-13",
+    "description": "Aventure au taillefer sans atteindre le sommet .\r\n\r\nLe Taillefer (2 857 m), point culminant du massif du même nom en Isère, s'atteint principalement par une boucle depuis le parking des Chalets de Poursollet. ⁠\r\n\r\nItinéraire classique : départ à ~1 649 m, montée par le Lac Fourchu puis le col du Grand Van et l'Arête de Brouffier pour le retour — environ 15–17 km, 1 200–1 380 m de dénivelé, 5 à 7 h.",
+    "year": 2021,
+    "month": 11,
+    "day": 13
+  },
+  "b5506831-3f52-4541-a409-26199702be8d": {
+    "name": "Refuge de l'Aup Bernard",
+    "date": "2021-12-31",
+    "description": "Vallée du haut bréda , pour terminer l'année .",
+    "year": 2021,
+    "month": 12,
+    "day": 31
+  },
+  "949bd381-b664-405e-b163-384272db0434": {
+    "name": "Croix de l'Alpe",
+    "date": "2020-12-13",
+    "description": "Aventure solo , réussit à me perdre dans la descente ! \r\nFinal à la nuit !",
+    "year": 2020,
+    "month": 12,
+    "day": 13
+  },
+  "e75c6f68-ddc9-4816-a094-26df037e544d": {
+    "name": "Du côté de Bellachat ",
+    "date": "2020-06-24",
+    "description": "secteur Grand Arc , son voisin , échec passage d'un col.",
+    "year": 2020,
+    "month": 6,
+    "day": 24
+  },
+  "3a09f9ba-262e-4772-ae26-11b9d91c7a1c": {
+    "name": "Lac de Crop",
+    "date": "2020-10-29",
+    "description": "Avant le deuxième confinement !\r\nUne der au lac de Crop",
+    "year": 2020,
+    "month": 10,
+    "day": 29
+  },
+  "2d521283-2ed6-4b8a-8e66-8a8dabd25403": {
+    "name": "Avril : confiné !",
+    "date": "2020-04-01",
+    "description": "confinement printemps 2020",
+    "year": 2020,
+    "month": 4,
+    "day": 1
+  },
+  "d2453f6d-dc5e-40cf-aff8-c735b11bf403": {
+    "name": "Confinement Mars 2020",
+    "date": "2020-03-01",
+    "description": "enfermement du printemps 2020",
+    "year": 2020,
+    "month": 3,
+    "day": 1
+  },
+  "0c16798f-eaca-42b4-a0ad-6d7bea7c5a06": {
+    "name": "Belledonne ",
+    "date": "2020-02-01",
+    "description": "Début confinement ...",
+    "year": 2020,
+    "month": 2,
+    "day": 1
   }
 }
