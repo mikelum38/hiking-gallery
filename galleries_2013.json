@@ -421,5 +421,23 @@
     "month": 7,
     "day": 24,
     "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1771349777/aodrpakzxehl62vjy4m8.jpg"
+  },
+  "23f72ae6-5c03-4b73-baec-59424e8e0720": {
+    "name": "Croix de l'Alpe",
+    "date": "2013-06-25",
+    "description": "Photos en cours de recherche ...",
+    "distance": null,
+    "denivele": null,
+    "photos": [
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798489553/vj5wbrop59b2peye3mw3.jpg"
+      }
+    ],
+    "lat": 45.188529,
+    "lon": 5.724524,
+    "year": 2013,
+    "month": 6,
+    "day": 25,
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798489533/sp9jqs0rizculcima2df.jpg"
   }
 }

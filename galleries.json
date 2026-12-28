@@ -929,8 +929,8 @@
   },
   "c80475cc-0faf-425f-b4d6-10e3d78118a9": {
     "name": "Féerie à la croix de l'Alpe ( Chartreuse )",
-    "description": "Après un beau retour de belles chutes de neige dans la nuit précédente , c'était un décor bien hivernal au lendemain d'une journée printanière avec des températures très élevées.\r\nLe vent tempétueux s'est levé à midi et nous a contraint à faire demi tour avant le sommet !",
     "date": "2025-01-26",
+    "description": "Après un beau retour de belles chutes de neige dans la nuit précédente , c'était un décor bien hivernal au lendemain d'une journée printanière avec des températures très élevées.\r\nLe vent tempétueux s'est levé à midi et nous a contraint à faire demi tour avant le sommet !\r\n\r\nAmbiance dantesque à la croix de l'Alpe hier !\r\n🌬️🌬️🌬️🌬️🌬️🌬️\r\nAvec un froid intense et 20/40 cm de fraîche tombée dans la nuit précédente ( ça enfonçait jusqu'au genou , voir la taille par endroits ! ).\r\nEnvole moi, envole moi 🎶🎶🎶🎶🎶",
     "year": 2025,
     "month": 1,
     "day": 26
@@ -3193,11 +3193,11 @@
   },
   "949bd381-b664-405e-b163-384272db0434": {
     "name": "Croix de l'Alpe",
-    "date": "2020-12-13",
+    "date": "2020-12-16",
     "description": "Aventure solo , réussit à me perdre dans la descente ! \r\nFinal à la nuit !",
     "year": 2020,
     "month": 12,
-    "day": 13
+    "day": 16
   },
   "e75c6f68-ddc9-4816-a094-26df037e544d": {
     "name": "Du côté de Bellachat ",
@@ -3238,5 +3238,61 @@
     "year": 2020,
     "month": 2,
     "day": 1
+  },
+  "bc72fbf0-7f63-4531-9f7e-cc03a462b436": {
+    "name": "Pravouta",
+    "date": "2026-12-24",
+    "description": "Après 4j de neige et une bonne livraison , on trouve la neige au départ à 1000m ; plusieurs erreurs de parcours mais finalement le sommet atteint , via le col des ayes , pas comme prévu .",
+    "year": 2026,
+    "month": 12,
+    "day": 24
+  },
+  "78ffca78-5968-47bc-8549-484105e42ab9": {
+    "name": "Croix de l'Alpe",
+    "date": "2021-02-14",
+    "description": "Un 14 février sous le soleil de Chartreuse avec une bonne quantité de neige ",
+    "year": 2021,
+    "month": 2,
+    "day": 14
+  },
+  "ff50bd3b-17c1-4593-89c2-c9c8364afd7a": {
+    "name": "Croix de l'Alpe",
+    "date": "2018-05-12",
+    "description": "En solo au printemps ",
+    "year": 2018,
+    "month": 5,
+    "day": 12
+  },
+  "cd982547-ab2d-4f2b-beab-d08dee82b2b2": {
+    "name": "Croix de l'Alpe",
+    "date": "2022-12-13",
+    "description": "On a fêté  Noël  à la croix de l'alpe \r\nChampagne, Green chaud, et \r\ndeco de Noël ",
+    "year": 2022,
+    "month": 12,
+    "day": 13
+  },
+  "84ca70e5-8ddd-4a80-8956-082211061b31": {
+    "name": "Croix de l'Alpe",
+    "date": "2022-03-20",
+    "description": "Belle journée avec une top team 💪, air très frais au sommet .\r\nFondue et boissons revigorantes 😁",
+    "year": 2022,
+    "month": 3,
+    "day": 20
+  },
+  "662163e6-939c-4b0d-9074-f8976b398797": {
+    "name": "Croix de l'Alpe",
+    "date": "2019-11-26",
+    "description": "Solo au départ de pré Orcel , sans neige ...",
+    "year": 2019,
+    "month": 11,
+    "day": 26
+  },
+  "23f72ae6-5c03-4b73-baec-59424e8e0720": {
+    "name": "Croix de l'Alpe",
+    "date": "2013-06-25",
+    "description": "Photos en cours de recherche ...",
+    "year": 2013,
+    "month": 6,
+    "day": 25
   }
 }
