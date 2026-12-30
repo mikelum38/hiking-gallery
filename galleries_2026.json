@@ -11518,8 +11518,6 @@
     "name": "Pravouta",
     "date": "2026-12-24",
     "description": "Après 4j de neige et une bonne livraison , on trouve la neige au départ à 1000m ; plusieurs erreurs de parcours mais finalement le sommet atteint , via le col des ayes , pas comme prévu .",
-    "distance": null,
-    "denivele": null,
     "photos": [
       {
         "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798484731/ila2uizvwuyojedbvwne.jpg"
@@ -11626,6 +11624,78 @@
     "year": 2026,
     "month": 12,
     "day": 24,
-    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798484694/mcu9slkwp3jyvjnszb3x.jpg"
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798484694/mcu9slkwp3jyvjnszb3x.jpg",
+    "activity": "neige"
+  },
+  "09508220-6893-4aad-bba1-53e0ffa79b18": {
+    "name": "Croix de l'Alpe",
+    "date": "2026-12-29",
+    "description": "Deux ans après , retour à la croix de l'alpe , en partant du village de st marie du mont .\r\nNeige lessivée par les pluies jusqu'à 1500m , on se contente des crampons ; le brouillard ne nous quitte pas , on ne verra pas le soleil pour cette dernière de l'année .",
+    "photos": [
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632300/h9ymcpri7gqgrr2giy83.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632301/tcy1uytlsxrjupcvhkdk.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632303/pvrydpixyrcp27hrbzse.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632303/qk6pogilqqxakyb5mk4u.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632304/cbwexdbvrrm4wfaisex1.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632305/bq9ef4y6a3l2kurnecgd.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632306/h6afgtfekg8z5hz1oydv.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632308/zh1v6gqgblwqs4crcpx1.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632309/hjpkttdj56xrnlmuvzmw.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632310/fnvlqxwuow4cvy0eddzp.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632311/xketmesxyokahh1wy7qw.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632312/nu5idkm5hsnqchxe4jtf.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632313/osbkictdbse5rq6xj2hq.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632315/polij2eej38smtivzqls.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632316/ewbdxfxces6yrtaebvk5.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632317/ecrukpvbqiijuub5uheu.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632319/ils8t2dnnlxzqoqnnqju.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632320/gq9dd2hq8cqhleitlntc.jpg"
+      },
+      {
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632322/perl3nidzakdjop1izhp.jpg"
+      }
+    ],
+    "lat": 45.188529,
+    "lon": 5.724524,
+    "year": 2026,
+    "month": 12,
+    "day": 29,
+    "cover_image": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798632236/q43hu9jj7usobfanghbh.jpg",
+    "activity": "neige"
   }
 }
