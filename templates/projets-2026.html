@@ -481,7 +481,7 @@
                 </div>
                 <div class="form-group">
                     <label for="editProjectImage">Image (laisser vide pour ne pas changer)</label>
-                    <input type="file" id="editProjectImage" name="image" accept="image/*">
+                    <input type="file" id="editProjectImage" name="cover_image" accept="image/*">
                 </div>
                 <div class="form-actions">
                     <button type="button" class="btn btn-secondary" onclick="hideEditForm()">Annuler</button>
@@ -537,6 +537,7 @@
         // Fonction pour afficher le formulaire de modification
         function showEditForm(id, title, date, description, imageUrl) {
             document.getElementById('editProjectId').value = id;
+            document.getElementById('editProjectForm').action = '/edit_project/' + id;
             document.getElementById('editProjectTitle').value = title;
             document.getElementById('editProjectDate').value = date;
             document.getElementById('editProjectDescription').value = description;

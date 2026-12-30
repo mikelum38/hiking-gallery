@@ -1594,12 +1594,11 @@ def projets():
         photos = [p for p in all_projects if p.get('year', 2025) == 2025]
         app.logger.info(f"Nombre de projets chargés : {len(photos)}")
 
-        # Trier les projets par date (du plus récent au plus ancien)
+        # Trier les projets par date (ordre chronologique : du plus ancien au plus récent)
         app.logger.info("Tentative de tri des projets")
         photos_sorted = sorted(
             photos,
-            key=lambda x: datetime.strptime(x['date'], '%Y-%m-%d'),
-            reverse=True
+            key=lambda x: datetime.strptime(x['date'], '%Y-%m-%d')
         )
         app.logger.info("Tri des projets réussi")
 
@@ -2660,11 +2659,10 @@ def projets_2026():
         # Si le projet n'a pas d'année spécifiée, on le considère comme 2025 pour la rétrocompatibilité
         year_projects = [p for p in projects if p.get('year', 2025) == 2026]
         
-        # Trier les projets par date (du plus récent au plus ancien)
+        # Trier les projets par date (ordre chronologique : du plus ancien au plus récent)
         year_projects_sorted = sorted(
             year_projects,
-            key=lambda x: datetime.strptime(x['date'], '%Y-%m-%d'),
-            reverse=True
+            key=lambda x: datetime.strptime(x['date'], '%Y-%m-%d')
         )
         
         return render_template(
@@ -2685,8 +2683,7 @@ def projets_2027():
         year_projects = [p for p in projects if p.get('year', 2025) == 2027]
         year_projects_sorted = sorted(
             year_projects,
-            key=lambda x: datetime.strptime(x['date'], '%Y-%m-%d'),
-            reverse=True
+            key=lambda x: datetime.strptime(x['date'], '%Y-%m-%d')
         )
         return render_template(
             'projets-2027.html',

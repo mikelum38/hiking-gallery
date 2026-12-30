@@ -70,11 +70,29 @@
     },
     {
         "id": "e12e1fa7-10d1-4e5f-81ee-54c8041f61e7",
-        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/f_auto,q_auto/image_316571ba_jtxomu",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798662329/lsbg3ixc1p55paw6afut.webp",
         "gallery_name": "Séjour aux 2 Alpes",
-        "date": "2027-02-14",
-        "formatted_date": "14 Février 2027",
-        "description": "Séjour aux 2 Alpes",
+        "date": "2027-07-14",
+        "formatted_date": "14 Juillet 2027",
+        "description": "Séjour été aux 2 Alpes",
+        "year": 2027
+    },
+    {
+        "id": "1dafc0a5-ed2c-42a3-a13e-b2e3ea7860a3",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798662040/ofte1f84afvtrbcjrbij.webp",
+        "gallery_name": "le Gross Bigerhorn (3 625 m)",
+        "date": "2027-09-01",
+        "formatted_date": "1 Septembre 2027",
+        "description": "Le plus haut sommet suisse randonnable par un sentier balisé est le Gross Bigerhorn (3 625 m), dans le Mattertal, depuis août 2024. ⁠\r\n\r\nItinéraire : départ de Gasenried, via la Bordierhütte (2 886 m) jusqu'au sommet — environ 11 h réparties sur 2 jours, difficulté T3+/T4.",
+        "year": 2027
+    },
+    {
+        "id": "a21f2ec6-0096-471f-b695-949555d4a52c",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798662446/rytta4mirtlthmxbwsvm.webp",
+        "gallery_name": "Val Maira",
+        "date": "2027-08-01",
+        "formatted_date": "1 Août 2027",
+        "description": "Trek en Italie ",
         "year": 2027
     }
 ]

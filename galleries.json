@@ -121,16 +121,16 @@
   },
   "59dc1f9b-b3d9-49cf-ae48-df1212f2a519": {
     "name": "Tête Chevalière (1951m) par le Pas de l'Aiguille",
-    "description": "Avec une fine équipe , véritable balcon sur les Hauts Plateaux du Vercors, les sommets des Écrins et du Dévoluy, Tête Chevalière est un objectif honorable avec un passage un peu raide au pas de l'aiguille , mais c'était peu enneigé à cet endroit .",
     "date": "2021-02-28",
+    "description": "Avec une fine équipe , véritable balcon sur les Hauts Plateaux du Vercors, les sommets des Écrins et du Dévoluy, Tête Chevalière est un objectif honorable avec un passage un peu raide au pas de l'aiguille , mais c'était peu enneigé à cet endroit .",
     "year": 2021,
     "month": 2,
     "day": 28
   },
   "b02b279a-c4e7-48a0-911c-f4b9531c1a08": {
     "name": "Rocher du Baconnet (1808m)",
-    "description": "Par l'alpage du Serpaton , magnifique randonnée qui offre un panorama fabuleux. \r\nLes rochers du Baconnet sont un fil tendu entre les parois du Vercors Est et la douceur du Trièves, une randonnée au panorama 360° permanent sur les massifs les moins fréquentés de l’Isère, de la Matheysine au Valgaudemar, sous l’oeil du roi du Trièves, le mont Aiguille.",
     "date": "2021-02-11",
+    "description": "Par l'alpage du Serpaton , magnifique randonnée qui offre un panorama fabuleux. \r\nLes rochers du Baconnet sont un fil tendu entre les parois du Vercors Est et la douceur du Trièves, une randonnée au panorama 360° permanent sur les massifs les moins fréquentés de l’Isère, de la Matheysine au Valgaudemar, sous l’oeil du roi du Trièves, le mont Aiguille.",
     "year": 2021,
     "month": 2,
     "day": 11
@@ -3130,7 +3130,7 @@
   "9602d6c0-bc44-4dc1-9767-6da6c548b39d": {
     "name": "Pic St Michel",
     "date": "2021-01-19",
-    "description": "En raquette super enneigé ",
+    "description": "En raquette super enneigé",
     "year": 2021,
     "month": 1,
     "day": 19
@@ -3250,7 +3250,7 @@
   "78ffca78-5968-47bc-8549-484105e42ab9": {
     "name": "Croix de l'Alpe",
     "date": "2021-02-14",
-    "description": "Un 14 février sous le soleil de Chartreuse avec une bonne quantité de neige ",
+    "description": "Un 14 février sous le soleil de Chartreuse avec une bonne quantité de neige",
     "year": 2021,
     "month": 2,
     "day": 14
@@ -3310,5 +3310,45 @@
     "year": 2013,
     "month": 9,
     "day": 1
+  },
+  "c8e1827d-4d5d-4053-a62a-98c42bef7ab5": {
+    "name": "Crêtes du mont Fromage",
+    "date": "2021-01-18",
+    "description": "Au départ du col de portes , c'est une belle boucle enneigée , avec des panoramas sur la Chartreuse .",
+    "year": 2021,
+    "month": 1,
+    "day": 18
+  },
+  "7c0fdb61-2d58-42ce-b3ed-b63fd0e39bef": {
+    "name": "Grand Rocher",
+    "date": "2021-01-31",
+    "description": "Un grand rocher très enneigé",
+    "year": 2021,
+    "month": 1,
+    "day": 31
+  },
+  "d946a701-1539-4c10-b3b7-1ef110139bf9": {
+    "name": "Anniversaire en Belledonne",
+    "date": "2021-02-20",
+    "description": "Au chalet de la grande valloire , un we bien festif",
+    "year": 2021,
+    "month": 2,
+    "day": 20
+  },
+  "581012fb-83cb-464d-8c5b-f49b5ab9e3ea": {
+    "name": "La Petite Moucherolle",
+    "date": "2021-02-24",
+    "description": "Le village de Corrençon est dominé par deux sommets majeurs: La Grande Moucherolle et la Petite Moucherolle. Cette dernière culmine à 2 156 mètres et offre un panorama de 360° depuis le Moucherotte jusqu'aux étendues forestières des Hauts Plateaux.",
+    "year": 2021,
+    "month": 2,
+    "day": 24
+  },
+  "a952282c-0f83-458f-9c04-6f67f57d473e": {
+    "name": "Pas de Serpaton",
+    "date": "2021-02-11",
+    "description": "Le Pas du Serpaton se trouve dans le massif du Vercors, à proximité du village de Gresse-en-Vercors, et culmine à 1586 mètres d'altitude, avec un prolongement possible jusqu'à 1605 mètres pour un panorama complet sur Grenoble, le Massif des Écrins et le Mont Aiguille",
+    "year": 2021,
+    "month": 2,
+    "day": 11
   }
 }
