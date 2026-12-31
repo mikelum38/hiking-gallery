@@ -11,15 +11,18 @@
         body {
             margin: 0;
             padding: 0;
-            min-height: 100vh;
+            height: 100vh;
             background: #f4e4bc;
             font-family: 'Poppins', sans-serif;
             overflow: hidden;
+            display: flex;
+            flex-direction: column;
         }
 
         .cork-board {
             max-width: 1800px;
-            height: calc(100vh - 60px);
+            flex: 1;
+            min-height: 0;
             margin: 0 auto;
             padding: 2rem;
             background: #b87d3b;
@@ -30,7 +33,29 @@
             gap: 2rem;
             position: relative;
             overflow-y: auto;
-            margin-top: 60px;
+            width: 100%;
+            box-sizing: border-box;
+            scrollbar-width: none;
+        }
+
+        .cork-board::-webkit-scrollbar {
+            width: 0;
+        }
+
+        /* Scrollbar visible uniquement si le contenu déborde */
+        .cork-board.has-scroll {
+            scrollbar-width: thin;
+            scrollbar-color: rgba(0, 0, 0, 0.4) transparent;
+        }
+
+        .cork-board.has-scroll::-webkit-scrollbar {
+            width: 8px;
+            display: block;
+        }
+
+        .cork-board.has-scroll::-webkit-scrollbar-thumb {
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 4px;
         }
 
         .back-link {
@@ -88,15 +113,45 @@
             border-radius: 8px;
             overflow: hidden;
             box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            transition: transform 0.3s ease, box-shadow 0.3s ease, rotate 0.3s ease;
             position: relative;
             cursor: pointer;
             height: 300px; /* Hauteur fixe pour toutes les cartes */
             display: flex;
             flex-direction: column;
             break-inside: avoid-column;
-            margin-bottom: 1.5rem;
             border: 1px solid #e0e0e0;
+            /* Photo épinglée : légère inclinaison aléatoire + balancement doux */
+            rotate: var(--tilt, 0deg);
+            animation: cardSway 3.5s ease-in-out infinite, cardAppear 0.6s ease-out backwards;
+            animation-delay: var(--appear-delay, 0s), var(--appear-delay, 0s);
+        }
+
+        @keyframes cardSway {
+            0%, 100% { rotate: calc(var(--tilt, 0deg) - 1.8deg); }
+            50% { rotate: calc(var(--tilt, 0deg) + 1.8deg); }
+        }
+
+        @keyframes cardAppear {
+            from { opacity: 0; translate: 0 25px; }
+            to { opacity: 1; translate: 0 0; }
+        }
+
+        .photo-card:hover {
+            animation: none;
+            rotate: 0deg;
+            transform: translateY(-4px);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        @keyframes titleReveal {
+            from { opacity: 0; letter-spacing: 0.5em; filter: blur(4px); }
+            to { opacity: 1; letter-spacing: normal; filter: blur(0); }
+        }
+
+        @keyframes titleShine {
+            0% { background-position: 100% 0; }
+            100% { background-position: -100% 0; }
         }
         
         /* Punaise rouge en haut de la carte */
@@ -277,12 +332,9 @@
             }
 
             .cork-board {
-                height: auto;
-                min-height: calc(100vh - 60px);
                 padding: 1rem;
                 grid-template-columns: 1fr;
                 gap: 1rem;
-                margin-top: 50px;
                 border: 10px solid #8b5e2e;
             }
 
@@ -375,8 +427,8 @@
     {% endif %}
 
     <div class="page-title" style="text-align: center; margin: 20px 0; padding-top: 50px;">
-        <h1 style="font-family: 'Shadows Into Light', cursive; font-size: 2.5rem; color: #2c3e50; margin: 0; padding: 20px 0;">
-            Les projets de l'année {{ year }}
+        <h1 style="font-family: 'Shadows Into Light', cursive; font-size: 2.5rem; margin: 0; padding: 20px 0; background: linear-gradient(110deg, #2c3e50 30%, #b8860b 45%, #f5d76e 50%, #b8860b 55%, #2c3e50 70%); background-size: 250% 100%; -webkit-background-clip: text; background-clip: text; color: transparent; animation: titleReveal 1s ease-out both, titleShine 4s linear 1s infinite;">
+            Les projets de l'année {{ year }}, qui furent réalisés
         </h1>
     </div>
 
@@ -500,6 +552,25 @@
     </div>
 
     <script>
+        // Inclinaison aléatoire façon photo épinglée + apparition en cascade
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.photo-card').forEach((card, i) => {
+                const tilt = (Math.random() * 5 - 2.5).toFixed(2); // -2.5° à +2.5°
+                card.style.setProperty('--tilt', tilt + 'deg');
+                card.style.setProperty('--appear-delay', (i * 0.12) + 's');
+            });
+
+            // Afficher la scrollbar uniquement si le contenu déborde
+            const corkBoard = document.querySelector('.cork-board');
+            function updateScrollClass() {
+                corkBoard.classList.toggle('has-scroll', corkBoard.scrollHeight > corkBoard.clientHeight + 10);
+            }
+            updateScrollClass();
+            window.addEventListener('resize', updateScrollClass);
+            window.addEventListener('load', updateScrollClass);
+            setTimeout(updateScrollClass, 1500); // après les animations d'apparition
+        });
+
         // Fonction pour afficher les détails d'un projet
         function showDetails(card) {
             const modal = document.getElementById('photoModal');

@@ -61,7 +61,7 @@
             padding: 12px 12px 0 12px;
             border-radius: 8px;
             box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-            transition: all 0.3s ease;
+            transition: all 0.3s ease, rotate 0.3s ease;
             cursor: pointer;
             position: relative;
             display: flex;
@@ -69,6 +69,20 @@
             align-items: center;
             margin-top: 10px;
             overflow: visible; /* Permet aux boutons de déborder si nécessaire */
+            /* Photo épinglée : légère inclinaison aléatoire + balancement doux */
+            rotate: var(--tilt, 0deg);
+            animation: cardSway 3.5s ease-in-out infinite, cardAppear 0.6s ease-out backwards;
+            animation-delay: var(--appear-delay, 0s), var(--appear-delay, 0s);
+        }
+
+        @keyframes cardSway {
+            0%, 100% { rotate: calc(var(--tilt, 0deg) - 1.8deg); }
+            50% { rotate: calc(var(--tilt, 0deg) + 1.8deg); }
+        }
+
+        @keyframes cardAppear {
+            from { opacity: 0; translate: 0 25px; }
+            to { opacity: 1; translate: 0 0; }
         }
 
         .photo-card::before {
@@ -85,8 +99,15 @@
         }
 
         .photo-card:hover {
+            animation: none;
+            rotate: 0deg;
             transform: translateY(-5px);
             box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+        }
+
+        @keyframes titleReveal {
+            from { opacity: 0; letter-spacing: 0.5em; filter: blur(4px); }
+            to { opacity: 1; letter-spacing: normal; filter: blur(0); }
         }
 
         .photo-card img {
@@ -135,6 +156,7 @@
             color: #2c3e50;
             font-size: 1.4rem;
             font-family: 'Shadows Into Light', cursive;
+            animation: titleReveal 1s ease-out both;
         }
 
         .add-btn {
@@ -471,6 +493,15 @@
     {% endif %}
 
     <script>
+        // Inclinaison aléatoire façon photo épinglée + apparition en cascade
+        document.addEventListener('DOMContentLoaded', () => {
+            document.querySelectorAll('.photo-card').forEach((card, i) => {
+                const tilt = (Math.random() * 5 - 2.5).toFixed(2); // -2.5° à +2.5°
+                card.style.setProperty('--tilt', tilt + 'deg');
+                card.style.setProperty('--appear-delay', (i * 0.12) + 's');
+            });
+        });
+
         function showDetails(card) {
             const modal = document.getElementById('photoModal');
             const modalImage = document.getElementById('modalImage');

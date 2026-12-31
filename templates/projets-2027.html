@@ -11,15 +11,18 @@
         body {
             margin: 0;
             padding: 0;
-            min-height: 100vh;
+            height: 100vh;
             background: #f4e4bc;
             font-family: 'Poppins', sans-serif;
             overflow: hidden;
+            display: flex;
+            flex-direction: column;
         }
 
         .cork-board {
             max-width: 1800px;
-            height: calc(100vh - 60px);
+            flex: 1;
+            min-height: 0;
             margin: 0 auto;
             padding: 2rem;
             background: #b87d3b;
@@ -30,7 +33,29 @@
             gap: 2rem;
             position: relative;
             overflow-y: auto;
-            margin-top: 60px;
+            width: 100%;
+            box-sizing: border-box;
+            scrollbar-width: none;
+        }
+
+        .cork-board::-webkit-scrollbar {
+            width: 0;
+        }
+
+        /* Scrollbar visible uniquement si le contenu déborde */
+        .cork-board.has-scroll {
+            scrollbar-width: thin;
+            scrollbar-color: rgba(0, 0, 0, 0.4) transparent;
+        }
+
+        .cork-board.has-scroll::-webkit-scrollbar {
+            width: 8px;
+            display: block;
+        }
+
+        .cork-board.has-scroll::-webkit-scrollbar-thumb {
+            background: rgba(0, 0, 0, 0.35);
+            border-radius: 4px;
         }
 
         .back-link {
@@ -95,7 +120,6 @@
             display: flex;
             flex-direction: column;
             break-inside: avoid-column;
-            margin-bottom: 1.5rem;
             border: 1px solid #e0e0e0;
             /* Photo épinglée : légère inclinaison aléatoire + balancement doux */
             rotate: var(--tilt, 0deg);
@@ -301,6 +325,61 @@
                 margin-bottom: 1rem;
             }
         }
+        /* Bouton musique flottant */
+        .audio-control {
+            position: fixed;
+            bottom: 30px;
+            left: 30px;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            font-size: 1.2rem;
+            cursor: pointer;
+            backdrop-filter: blur(5px);
+            z-index: 1002;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .audio-control:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: scale(1.05);
+        }
+
+        /* Bouton musique adapté au fond clair de la page projets */
+        .audio-control.light {
+            background: rgba(44, 62, 80, 0.15);
+            border-color: rgba(44, 62, 80, 0.25);
+            color: #2c3e50;
+        }
+
+        .audio-control.light:hover {
+            background: rgba(44, 62, 80, 0.25);
+        }
+
+        .audio-hint {
+            position: fixed;
+            bottom: 90px;
+            left: 30px;
+            background: rgba(0, 0, 0, 0.6);
+            color: white;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            z-index: 1002;
+            animation: fadeIn 1s ease-out 2s both;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
         /* Styles pour les appareils mobiles */
         @media (max-width: 768px) {
             body {
@@ -308,12 +387,9 @@
             }
 
             .cork-board {
-                height: auto;
-                min-height: calc(100vh - 60px);
                 padding: 1rem;
                 grid-template-columns: 1fr;
                 gap: 1rem;
-                margin-top: 50px;
                 border: 10px solid #8b5e2e;
             }
 
@@ -538,6 +614,16 @@
                 card.style.setProperty('--tilt', tilt + 'deg');
                 card.style.setProperty('--appear-delay', (i * 0.12) + 's');
             });
+
+            // Afficher la scrollbar uniquement si le contenu déborde
+            const corkBoard = document.querySelector('.cork-board');
+            function updateScrollClass() {
+                corkBoard.classList.toggle('has-scroll', corkBoard.scrollHeight > corkBoard.clientHeight + 10);
+            }
+            updateScrollClass();
+            window.addEventListener('resize', updateScrollClass);
+            window.addEventListener('load', updateScrollClass);
+            setTimeout(updateScrollClass, 1500); // après les animations d'apparition
         });
 
         // Fonction pour afficher les détails d'un projet
@@ -617,6 +703,44 @@
         // Empêcher la propagation des clics dans la modale
         document.querySelector('.modal-content').addEventListener('click', function(e) {
             e.stopPropagation();
+        });
+    </script>
+
+    <audio id="bgMusic" loop preload="auto">
+        <source src="{{ url_for('cached_static', filename='audio/2027.mp3') }}" type="audio/mp3">
+        Votre navigateur ne supporte pas l'élément audio.
+    </audio>
+
+    <button id="audioBtn" class="audio-control light" onclick="toggleAudio()" title="Musique">
+        <i class="fas fa-volume-mute" id="audioIcon"></i>
+    </button>
+
+    <div id="audioHint" class="audio-hint">
+        🎵 Cliquez pour la musique de 2027
+    </div>
+
+    <script>
+        // Fond musical de la page projets 2027 (reprend le morceau de la page 2027)
+        document.addEventListener('DOMContentLoaded', () => {
+            const bgMusic = document.getElementById('bgMusic');
+            const audioIcon = document.getElementById('audioIcon');
+            const audioHint = document.getElementById('audioHint');
+            let isPlaying = false;
+
+            window.toggleAudio = function() {
+                if (isPlaying) {
+                    bgMusic.pause();
+                    audioIcon.className = 'fas fa-volume-mute';
+                } else {
+                    bgMusic.play().catch(() => {});
+                    audioIcon.className = 'fas fa-volume-up';
+                }
+                isPlaying = !isPlaying;
+            };
+
+            document.getElementById('audioBtn').addEventListener('click', () => {
+                audioHint.style.display = 'none';
+            });
         });
     </script>
 </body>

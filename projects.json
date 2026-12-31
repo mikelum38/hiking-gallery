@@ -94,5 +94,59 @@
         "formatted_date": "1 Août 2027",
         "description": "Trek en Italie ",
         "year": 2027
+    },
+    {
+        "id": "41d38cec-276a-4200-b245-018794b3294c",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798715094/kvsos3wlmjzpkts9cact.jpg",
+        "gallery_name": "Grand Ferrand ",
+        "date": "2027-10-01",
+        "formatted_date": "1 Octobre 2027",
+        "description": "Le Grand Ferrand (2 758 m) est le second plus haut sommet du massif du Dévoluy dans les Alpes françaises. Il est beaucoup moins connu et fréquenté que l'Obiou et le pic de Bure.",
+        "year": 2027
+    },
+    {
+        "id": "79c30f4b-e1df-49df-996a-de9b5afe73b0",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798717057/qo2izeqvozxmjagztxa0.jpg",
+        "gallery_name": "Séjour névaches en automne",
+        "date": "2026-10-27",
+        "formatted_date": "27 Octobre 2026",
+        "description": "Juste avant la neige , superbes couleurs d'automne dans la vallée de la clarée",
+        "year": 2026
+    },
+    {
+        "id": "5f9a2b68-d03d-4e6c-b96b-4a3d8f668ba5",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798718079/tthfnhk6856jnwjueyvx.jpg",
+        "gallery_name": "Séjour refuge de la blanche",
+        "date": "2026-09-04",
+        "formatted_date": "4 Septembre 2026",
+        "description": "Séjour dans le queyras avec de superbes 3000",
+        "year": 2026
+    },
+    {
+        "id": "3e405b40-f41c-4754-9072-4409df7c5430",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798717398/sojq4oas9qanazz3vrpf.jpg",
+        "gallery_name": "We refuge de la Selle",
+        "date": "2026-08-22",
+        "formatted_date": "22 Août 2026",
+        "description": "Superbe refuge ambiance haute montagne ",
+        "year": 2026
+    },
+    {
+        "id": "54b560ea-e370-4648-b290-c6a9323763c9",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798717538/eb0q0greqffblsizpzjz.jpg",
+        "gallery_name": "we refuge de la Muzelle",
+        "date": "2026-08-30",
+        "formatted_date": "30 Août 2026",
+        "description": "Au lac de la Muzelle , en boucle retour par le col du vallon",
+        "year": 2026
+    },
+    {
+        "id": "955014d4-232c-458d-94f3-fac31f0a8a17",
+        "url": "https://res.cloudinary.com/dfuzvu8c5/image/upload/v1798717690/c8anl8bmeoszfo9tykmo.jpg",
+        "gallery_name": "Cormet de Roselend",
+        "date": "2026-05-24",
+        "formatted_date": "24 Mai 2026",
+        "description": "Défi cycliste après 3 mois d'entrainement",
+        "year": 2026
     }
 ]

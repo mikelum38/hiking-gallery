@@ -367,7 +367,7 @@
         .nav-btn {
             position: fixed;
             top: 20px;
-            right: 30px;
+            right: 20px;
             background: rgba(255, 255, 255, 0.2);
             border: 2px solid rgba(255, 255, 255, 0.3);
             color: white;
@@ -510,6 +510,24 @@
         <a href="{{ url_for('flowers') }}" class="flowers-btn">
             <i class="fas fa-spa"></i> Flower Power
         </a>
+
+        <div class="side-buttons">
+            <a href="{{ url_for('wheel_of_fortune') }}" class="side-btn" title="Roue de la Fortune">
+                <i class="fas fa-dharmachakra"></i><span>Roue</span>
+            </a>
+            <a href="{{ url_for('inmy_landing') }}" class="side-btn" title="In My Life">
+                <i class="fas fa-book"></i><span>In My Life</span>
+            </a>
+            <a href="{{ url_for('mountain_flowers') }}" class="side-btn" title="Fleurs">
+                <i class="fas fa-seedling"></i><span>Fleurs</span>
+            </a>
+            <a href="{{ url_for('mountain_animals') }}" class="side-btn" title="Animaux">
+                <i class="fas fa-paw"></i><span>Animaux</span>
+            </a>
+            <a href="{{ url_for('dreams') }}" class="side-btn" title="Souvenirs">
+                <i class="fas fa-mountain"></i><span>Souvenirs</span>
+            </a>
+        </div>
 
         <h1 class="main-title">La roue du temps</h1>
 
@@ -1053,3 +1071,87 @@
     }
     </style>
 
+    <style>
+    /* Largeur uniforme des boutons de droite (desktop) */
+    @media (min-width: 769px) {
+        .nav-btn,
+        .treks-btn,
+        .flowers-btn,
+        .search-btn,
+        .stats-btn {
+            width: 200px;
+            justify-content: center;
+            box-sizing: border-box;
+        }
+    }
+    </style>
+    <style>
+    /* Colonne de boutons latérale (transférée des pages années) */
+    .side-buttons {
+        position: fixed;
+        right: 20px;
+        top: 50%;
+        transform: translateY(-50%);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        z-index: 100;
+        background: rgba(0, 0, 0, 0.35);
+        padding: 10px 8px;
+        border-radius: 30px;
+        backdrop-filter: blur(5px);
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .side-btn {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.2);
+        border: 2px solid rgba(255, 255, 255, 0.3);
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        font-size: 0.95rem;
+        transition: all 0.3s ease;
+        overflow: hidden;
+        white-space: nowrap;
+    }
+
+    .side-btn span {
+        opacity: 0;
+        width: 0;
+        transition: opacity 0.3s ease, width 0.3s ease;
+        font-size: 0.85rem;
+        margin-left: 4px;
+    }
+
+    .side-btn:hover {
+        background: rgba(255, 255, 255, 0.35);
+        transform: scale(1.08);
+        width: auto;
+        padding: 0 14px;
+        border-radius: 20px;
+    }
+
+    .side-btn:hover span {
+        opacity: 1;
+        width: auto;
+    }
+
+    @media (max-width: 768px) {
+        .side-buttons {
+            right: 10px;
+            padding: 8px;
+            gap: 6px;
+        }
+
+        .side-btn {
+            width: 34px;
+            height: 34px;
+            font-size: 0.85rem;
+        }
+    }
+    </style>
