@@ -327,22 +327,40 @@
         }
         /* Styles pour les appareils mobiles */
         @media (max-width: 768px) {
+            /* La page entière scrolle : les projets restent entiers */
             body {
+                height: auto;
+                min-height: 100vh;
+                display: block;
                 overflow-y: auto;
             }
 
             .cork-board {
+                flex: none;
+                height: auto;
+                min-height: calc(100vh - 160px);
+                overflow-y: visible;
                 padding: 1rem;
                 grid-template-columns: 1fr;
                 gap: 1rem;
                 border: 10px solid #8b5e2e;
             }
 
+            .page-title {
+                padding-top: 60px !important;
+                margin: 0 0 10px;
+            }
+
+            .page-title h1 {
+                font-size: 1.6rem !important;
+                padding: 10px 0;
+            }
+
             .back-link {
-                top: 10px;
-                left: 10px;
-                font-size: 0.9rem;
-                padding: 6px 12px;
+                top: 12px;
+                left: 12px;
+                font-size: 0.8rem;
+                padding: 0.5rem 0.9rem;
             }
 
             .add-project-btn {

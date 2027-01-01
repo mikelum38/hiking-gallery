@@ -780,6 +780,22 @@
     <i class="fas fa-chart-bar"></i> Statistiques
     </a>
 
+    <!-- Navigation mobile : grille 3x4 en bas d'écran -->
+    <nav class="mobile-nav">
+        <a href="/map"><i class="fas fa-map"></i>Carte</a>
+        <a href="/mes-treks"><i class="fas fa-mountain"></i>Carnets</a>
+        <a href="{{ url_for('flowers') }}"><i class="fas fa-spa"></i>Flower Power</a>
+        <a href="{{ url_for('wheel_of_fortune') }}"><i class="fas fa-dharmachakra"></i>Roue</a>
+        <a href="{{ url_for('inmy_landing') }}"><i class="fas fa-book"></i>In My Life</a>
+        <a href="{{ url_for('mountain_flowers') }}"><i class="fas fa-seedling"></i>Fleurs</a>
+        <a href="{{ url_for('mountain_animals') }}"><i class="fas fa-paw"></i>Animaux</a>
+        <a href="{{ url_for('dreams') }}"><i class="fas fa-images"></i>Souvenirs</a>
+        <a href="/galerie-ulm"><i class="fas fa-plane"></i>Vol ULM</a>
+        <a href="/inmy"><i class="fas fa-archive"></i>Archives</a>
+        <a href="/search"><i class="fas fa-search"></i>Recherche</a>
+        <a href="/stats"><i class="fas fa-chart-bar"></i>Stats</a>
+    </nav>
+
     <style>
     .stats-btn {
     position: fixed;
@@ -942,6 +958,8 @@
     </style>
     <style>
     /* ===== Correctifs mobile : roue, titre et boutons ===== */
+    .mobile-nav { display: none; }
+
     /* Desktop : texte foncé pour contraste sur les cartes pastel */
     @media (min-width: 769px) {
         .year-card h2,
@@ -956,7 +974,7 @@
         .wheel-container {
             animation: none;
             transform: scale(0.56);
-            margin-top: 0;
+            margin-top: 90px;
         }
 
         .main-title {
@@ -965,34 +983,59 @@
             letter-spacing: 2px;
         }
 
-        /* Boutons du haut : version icône seule pour ne pas masquer le titre */
+        /* Boutons avec libellé visible : pas de survol sur écran tactile */
         .nav-btn,
         .treks-btn,
         .flowers-btn {
-            font-size: 0;
-            gap: 0;
-            padding: 0.7rem;
+            font-size: 0.78rem;
+            gap: 0.4rem;
+            padding: 0.5rem 0.85rem;
+            right: 10px;
+            width: auto;
+            white-space: nowrap;
         }
 
         .nav-btn i,
         .treks-btn i,
         .flowers-btn i {
-            font-size: 1.05rem;
+            font-size: 1rem;
         }
 
         .nav-btn {
             top: 20px;
-            right: 15px;
         }
 
         .treks-btn {
-            top: 78px;
-            right: 15px;
+            top: 70px;
         }
 
         .flowers-btn {
-            top: 136px;
-            right: 15px;
+            top: 120px;
+        }
+
+        /* Les boutons de section prolongent la colonne sous les 3 du haut */
+        .side-buttons {
+            top: 175px;
+            right: 10px;
+            transform: none;
+            padding: 6px;
+            gap: 6px;
+            border-radius: 20px;
+        }
+
+        .side-btn {
+            width: auto;
+            height: auto;
+            padding: 0.45rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.78rem;
+            gap: 0.35rem;
+        }
+
+        .side-btn span {
+            opacity: 1;
+            width: auto;
+            font-size: 0.78rem;
         }
 
         /* Cartes de la roue plus lisibles sur petit écran */
@@ -1033,21 +1076,66 @@
             font-size: 1.1rem;
         }
 
-        /* Boutons du bas remontés et bien visibles */
-        .ulm-btn {
-            bottom: 185px;
-        }
-
-        .archives-btn {
-            bottom: 125px;
-        }
-
+        /* ===== Navigation mobile : grille 3x4 en bas d'écran ===== */
+        .nav-btn,
+        .treks-btn,
+        .flowers-btn,
+        .side-buttons,
+        .ulm-btn,
+        .archives-btn,
+        .search-btn,
         .stats-btn {
-            bottom: 175px;
+            display: none;
         }
 
-        .search-btn {
-            bottom: 115px;
+        .mobile-nav {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            position: fixed;
+            bottom: 10px;
+            left: 10px;
+            right: 10px;
+            z-index: 1100;
+            background: rgba(0, 0, 0, 0.45);
+            padding: 10px;
+            border-radius: 16px;
+            backdrop-filter: blur(6px);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .mobile-nav a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 4px;
+            color: white;
+            text-decoration: none;
+            font-size: clamp(0.55rem, 2.4vw, 0.72rem);
+            font-weight: 500;
+            line-height: 1.15;
+            text-align: center;
+            padding: 7px 4px;
+            border-radius: 10px;
+            background: rgba(255, 255, 255, 0.14);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            transition: background 0.2s ease;
+        }
+
+        .mobile-nav a i {
+            font-size: 1.05rem;
+        }
+
+        .mobile-nav a:active {
+            background: rgba(255, 255, 255, 0.3);
+        }
+
+        /* La roue remonte pour laisser la place à la navigation */
+        .wheel-container {
+            animation: none;
+            transform: scale(0.56);
+            margin-top: -50px;
         }
     }
 
@@ -1146,15 +1234,27 @@
 
     @media (max-width: 768px) {
         .side-buttons {
-            right: 10px;
-            padding: 8px;
-            gap: 6px;
+            display: none;
         }
 
         .side-btn {
             width: 34px;
             height: 34px;
             font-size: 0.85rem;
+        }
+
+        /* Flèches de la roue remontées au-dessus de la grille de navigation */
+        .controls {
+            bottom: 280px;
+        }
+
+        /* Bouton retour plus discret sur mobile */
+        .back-link {
+            font-size: 0.8rem;
+            padding: 0.5rem 0.9rem;
+            gap: 0.4rem;
+            top: 12px;
+            left: 12px;
         }
     }
     </style>

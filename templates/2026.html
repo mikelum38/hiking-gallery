@@ -515,26 +515,47 @@
         }
 
         @media (max-width: 768px) {
-            /* Boutons de navigation : version compacte 2 colonnes sous le titre */
+            /* Bouton Projets : texte entier, en bas au-dessus des mois, plus discret */
             .right-buttons {
-                top: 230px;
+                top: auto;
+                bottom: 210px;
                 right: 10px;
-                flex-direction: row;
-                flex-wrap: wrap;
-                justify-content: flex-start;
-                width: 78px;
-                gap: 6px;
-                padding: 8px;
+                flex-direction: column;
+                padding: 0.5rem 0.4rem;
+                gap: 0.5rem;
+                border-radius: 20px;
                 background: rgba(0, 0, 0, 0.35);
             }
 
             .right-buttons .nav-btn {
-                width: 32px;
-                height: 32px;
-                padding: 0;
+                width: auto;
+                height: auto;
+                padding: 0.45rem 0.9rem;
+                font-size: 0.8rem;
             }
 
-            .right-buttons .nav-btn i {
+            .right-buttons .nav-btn span {
+                opacity: 1;
+                width: auto;
+            }
+
+            .right-buttons .nav-btn:hover {
+                width: auto;
+                padding: 0.45rem 0.9rem;
+            }
+
+            /* Bouton retour plus discret sur mobile */
+            .back-link {
+                font-size: 0.8rem;
+                padding: 0.5rem 0.9rem;
+                gap: 0.4rem;
+            }
+
+            .home-hero {
+                padding-top: 5rem;
+            }
+
+            .back-link i {
                 font-size: 0.95rem;
             }
         }
