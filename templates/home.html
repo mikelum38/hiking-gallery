@@ -203,6 +203,10 @@
             }
         }
 
+        .fullscreen-btn {
+            display: none;
+        }
+
         .quote-container {
             margin-top: 2rem;
             max-width: 800px;
@@ -251,6 +255,35 @@
             .overlay-title {
                 width: 90%;
                 top: 45%;
+            }
+
+            .fullscreen-btn {
+                display: flex;
+                position: fixed;
+                bottom: 2rem;
+                left: 2rem;
+                z-index: 1001;
+                background: rgba(0, 0, 0, 0.4);
+                border: none;
+                color: white;
+                padding: 1rem;
+                border-radius: 50%;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                backdrop-filter: blur(5px);
+                width: 48px;
+                height: 48px;
+                align-items: center;
+                justify-content: center;
+            }
+
+            .fullscreen-btn:hover {
+                background: rgba(0, 0, 0, 0.6);
+                transform: scale(1.1);
+            }
+
+            .fullscreen-btn i {
+                font-size: 1.2rem;
             }
         }
     </style>
@@ -369,6 +402,10 @@
     <button class="audio-control" onclick="toggleAudio()" title="Contrôle de la musique">
         <i class="fas fa-volume-up" id="audioIcon"></i>
     </button>
+
+    <button class="fullscreen-btn" id="fullscreenBtn" aria-label="Plein écran" title="Plein écran">
+        <i class="fas fa-expand"></i>
+    </button>
     
     <div id="audioHint" class="audio-hint" style="display: none;">
         🎵 Cliquez sur le bouton pour démarrer la musique
@@ -437,6 +474,34 @@
                 titleHidden = true;
             }
         }, 8000); // Disparaît après 8 secondes si aucun changement de slide
+    </script>
+
+    <script>
+    // Bouton plein écran (mobile)
+    (function () {
+        var btn = document.getElementById('fullscreenBtn');
+        if (!btn) return;
+        var supported = document.documentElement.requestFullscreen ||
+                        document.documentElement.webkitRequestFullscreen;
+        if (!supported) { btn.style.display = 'none'; return; }
+
+        btn.addEventListener('click', function () {
+            if (document.fullscreenElement || document.webkitFullscreenElement) {
+                (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+            } else {
+                var req = document.documentElement.requestFullscreen ||
+                          document.documentElement.webkitRequestFullscreen;
+                req.call(document.documentElement).catch(function () {});
+            }
+        });
+
+        document.addEventListener('fullscreenchange', updateIcon);
+        document.addEventListener('webkitfullscreenchange', updateIcon);
+        function updateIcon() {
+            var fs = document.fullscreenElement || document.webkitFullscreenElement;
+            btn.innerHTML = fs ? '<i class="fas fa-compress"></i>' : '<i class="fas fa-expand"></i>';
+        }
+    })();
     </script>
 </body>
 </html>
