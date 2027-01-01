@@ -135,6 +135,45 @@ def allowed_file(filename):
     return '.' in filename and \
            filename.rsplit('.', 1)[1].lower() in ALLOWED_EXTENSIONS
 
+def compress_image(file, max_side=2048, quality=80):
+    """Réduit une image avant upload Cloudinary : max max_side px, JPEG qualité ~quality.
+    Retourne un BytesIO, ou le fichier original si la compression échoue."""
+    try:
+        from PIL import Image
+        import io
+        file.seek(0)
+        img = Image.open(file)
+        img.load()
+        # Convertir en RGB (JPEG) en aplatissant la transparence sur fond blanc
+        if img.mode in ('RGBA', 'LA', 'P'):
+            background = Image.new('RGB', img.size, (255, 255, 255))
+            if img.mode == 'P':
+                img = img.convert('RGBA')
+            background.paste(img, mask=img.split()[-1] if img.mode in ('RGBA', 'LA') else None)
+            img = background
+        else:
+            img = img.convert('RGB')
+        w, h = img.size
+        if max(w, h) > max_side:
+            ratio = max_side / max(w, h)
+            img = img.resize((int(w * ratio), int(h * ratio)), Image.LANCZOS)
+        buf = io.BytesIO()
+        img.save(buf, format='JPEG', quality=quality, optimize=True)
+        buf.seek(0)
+        buf.name = getattr(file, 'filename', 'photo.jpg') or 'photo.jpg'
+        buf.content_type = 'image/jpeg'
+        return buf
+    except Exception:
+        try:
+            file.seek(0)
+        except Exception:
+            pass
+        return file
+
+def upload_image(source, **kwargs):
+    """Upload Cloudinary avec compression automatique des images."""
+    return cloudinary.uploader.upload(compress_image(source), **kwargs)
+
 def allowed_gpx_file(filename):
     return '.' in filename and \
            filename.rsplit('.', 1)[1].lower() in ALLOWED_GPX_EXTENSIONS
@@ -1051,7 +1090,7 @@ def upload_photos(gallery_id):
                 app.logger.info(f"API Key présente: {'Oui' if cloudinary.config().api_key else 'Non'}")
                 
                 # Upload to Cloudinary
-                result = cloudinary.uploader.upload(file)
+                result = upload_image(file)
                 app.logger.info(f"Upload réussi: {result['secure_url']}")
                 
                 # Ajouter la photo à la galerie
@@ -1242,7 +1281,7 @@ def create_gallery():
         if cover_file and allowed_file(cover_file.filename):
             try:
                 # Upload vers Cloudinary
-                upload_result = cloudinary.uploader.upload(cover_file)
+                upload_result = upload_image(cover_file)
                 new_gallery_full['cover_image'] = upload_result['secure_url']
             except Exception as e:
                 app.logger.error(f"Erreur lors de l'upload Cloudinary: {str(e)}")
@@ -1633,7 +1672,7 @@ def add_project(year=None):
         file = request.files['cover_image']
         
         if file:
-            upload_result = cloudinary.uploader.upload(file)
+            upload_result = upload_image(file)
             image_url = upload_result['secure_url']
             
             # Si l'année n'est pas spécifiée dans l'URL, on la déduit de la date
@@ -1693,7 +1732,7 @@ def edit_project(project_id):
         
         if 'cover_image' in request.files and request.files['cover_image'].filename:
             file = request.files['cover_image']
-            upload_result = cloudinary.uploader.upload(file)
+            upload_result = upload_image(file)
             project['url'] = upload_result['secure_url']
         
         save_projects(projects)
@@ -1759,7 +1798,7 @@ def add_century_memory():
     
     try:
         # Upload de la photo sur Cloudinary
-        upload_result = cloudinary.uploader.upload(photo)
+        upload_result = upload_image(photo)
         
         # Récupérer les données existantes
         try:
@@ -1818,7 +1857,7 @@ def edit_century_memory(memory_id):
                     
                     if 'photo' in request.files and request.files['photo'].filename:
                         file = request.files['photo']
-                        upload_result = cloudinary.uploader.upload(file)
+                        upload_result = upload_image(file)
                         memory['url'] = upload_result['secure_url']
                         memory['optimized_url'] = get_optimized_memory_url(upload_result['secure_url'], page_type="centuries")
                     
@@ -1934,7 +1973,7 @@ def upload_ulm_slide():
         
         if file and allowed_file(file.filename):
             # Upload to Cloudinary
-            upload_result = cloudinary.uploader.upload(
+            upload_result = upload_image(
                 file,
                 folder='ulm',
                 resource_type='image',
@@ -1995,7 +2034,7 @@ def add_flower():
 
     try:
         # Upload de l'image à Cloudinary
-        upload_result = cloudinary.uploader.upload(file)
+        upload_result = upload_image(file)
         
         new_flower = {
             'id': str(uuid.uuid4()),
@@ -2050,7 +2089,7 @@ def edit_flower():
                 return jsonify({'error': 'File type not allowed'}), 400
 
             # Upload de la nouvelle image à Cloudinary
-            upload_result = cloudinary.uploader.upload(file)
+            upload_result = upload_image(file)
             flower['image_url'] = upload_result['secure_url']
             flower['thumbnail_url'] = cloudinary.utils.cloudinary_url(upload_result['public_id'], 
                                                                     width=300, 
@@ -2188,7 +2227,7 @@ def add_animal():
     try:
         app.logger.info("Tentative d'upload vers Cloudinary")
         # Upload de l'image à Cloudinary
-        upload_result = cloudinary.uploader.upload(file)
+        upload_result = upload_image(file)
         app.logger.info(f"Upload Cloudinary réussi: {upload_result['secure_url']}")
         
         new_animal = {
@@ -2239,7 +2278,7 @@ def edit_animal(animal_id):
                 return jsonify({'error': 'File type not allowed'}), 400
 
             # Upload de la nouvelle image à Cloudinary
-            upload_result = cloudinary.uploader.upload(file)
+            upload_result = upload_image(file)
             animal['image_url'] = upload_result['secure_url']
             animal['thumbnail_url'] = cloudinary.utils.cloudinary_url(upload_result['public_id'], 
                                                               width=300, 
@@ -3104,7 +3143,7 @@ def upload_inmy_life_photo():
             return jsonify({'error': 'Numéro de page invalide'}), 400
         
         # Upload vers Cloudinary
-        upload_result = cloudinary.uploader.upload(file)
+        upload_result = upload_image(file)
         image_url = upload_result['secure_url']
         
         # Charger les données existantes
@@ -3171,7 +3210,7 @@ def add_inmy_life_page():
         text = request.form.get('text', '')
         
         # Upload vers Cloudinary
-        upload_result = cloudinary.uploader.upload(file)
+        upload_result = upload_image(file)
         image_url = upload_result['secure_url']
         
         # Charger les données existantes
@@ -3309,7 +3348,7 @@ def edit_inmy_life_page():
         # Mettre à jour l'image si fournie
         if 'image' in request.files and request.files['image'].filename:
             file = request.files['image']
-            upload_result = cloudinary.uploader.upload(file)
+            upload_result = upload_image(file)
             data['pages'][page_num - 1]['image'] = upload_result['secure_url']
         
         # Sauvegarder les données
@@ -3482,7 +3521,7 @@ def create_flower_gallery():
         cover_file = request.files['cover_image']
         if cover_file and cover_file.filename and allowed_file(cover_file.filename):
             try:
-                result = cloudinary.uploader.upload(cover_file, folder='flowers')
+                result = upload_image(cover_file, folder='flowers')
                 new_gallery['cover_image'] = result['secure_url']
             except Exception as e:
                 app.logger.error(f"Erreur upload cover fleur: {e}")
@@ -3520,7 +3559,7 @@ def upload_flower_photos(gallery_id):
             flash(f'{file.filename} : type non autorisé', 'warning')
             continue
         try:
-            result = cloudinary.uploader.upload(file, folder='flowers')
+            result = upload_image(file, folder='flowers')
             gallery['photos'].append({'url': result['secure_url']})
             uploaded += 1
         except Exception as e:
@@ -3577,7 +3616,7 @@ def edit_flower_gallery(gallery_id):
         cover_file = request.files['cover_image']
         if cover_file and cover_file.filename and allowed_file(cover_file.filename):
             try:
-                result = cloudinary.uploader.upload(cover_file, folder='flowers')
+                result = upload_image(cover_file, folder='flowers')
                 gallery['cover_image'] = result['secure_url']
             except Exception as e:
                 app.logger.error(f"Erreur upload cover fleur: {e}")
