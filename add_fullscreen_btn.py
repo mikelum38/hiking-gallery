@@ -53,8 +53,8 @@ BLOCK = """
         var supported = document.documentElement.requestFullscreen ||
                         document.documentElement.webkitRequestFullscreen;
         if (!supported) { btn.style.display = 'none'; return; }
-        var ICON_EXPAND = """"" + EXPAND + """"";
-        var ICON_COMPRESS = """"" + COMPRESS + """"";
+        var ICON_EXPAND = __EXPAND__;
+        var ICON_COMPRESS = __COMPRESS__;
         btn.addEventListener('click', function () {
             if (document.fullscreenElement || document.webkitFullscreenElement) {
                 (document.exitFullscreen || document.webkitExitFullscreen).call(document);
@@ -73,6 +73,11 @@ BLOCK = """
     })();
     </script>
 """
+
+import json
+BLOCK = (BLOCK
+         .replace('__EXPAND__', json.dumps(EXPAND))
+         .replace('__COMPRESS__', json.dumps(COMPRESS)))
 
 EXCLUDED = {'years.html', 'home.html'}
 count = 0
