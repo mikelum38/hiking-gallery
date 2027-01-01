@@ -888,6 +888,12 @@ def cached_static(filename):
     return send_file(io.BytesIO(content), mimetype='audio/mp3')
 
 
+@app.route('/sw.js')
+def sw():
+    """Service worker a la racine : scope '/' pour couvrir tout le site (PWA)."""
+    return send_file('static/sw.js', mimetype='application/javascript')
+
+
 # optimisations images cloudinary 
 
 def get_optimized_cover_url(cover_image_url, width=400, height=300, crop_mode='c_fill'):
