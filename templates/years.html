@@ -1093,7 +1093,7 @@
             grid-template-columns: repeat(3, 1fr);
             gap: 6px;
             position: fixed;
-            bottom: max(76px, calc(16px + env(safe-area-inset-bottom, 0px)));
+            bottom: max(96px, calc(24px + env(safe-area-inset-bottom, 0px)));
             left: 10px;
             right: 10px;
             z-index: 1100;
@@ -1135,14 +1135,14 @@
         .wheel-container {
             animation: none;
             transform: scale(0.56);
-            margin-top: -170px;
+            margin-top: -200px;
         }
     }
 
     @media (max-width: 480px) {
         .wheel-container {
             transform: scale(0.4);
-            margin-top: -110px;
+            margin-top: -140px;
         }
 
         .main-title {
@@ -1246,7 +1246,7 @@
 
         /* Flèches de la roue remontées au-dessus de la grille de navigation */
         .controls {
-            bottom: 320px;
+            bottom: 355px;
         }
 
         /* Bouton retour plus discret sur mobile */
