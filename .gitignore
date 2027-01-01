@@ -19,3 +19,4 @@ env/
 
 # Vercel env (secrets)
 vercel.env
+orphans.txt

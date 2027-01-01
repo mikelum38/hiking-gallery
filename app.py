@@ -174,6 +174,32 @@ def upload_image(source, **kwargs):
     """Upload Cloudinary avec compression automatique des images."""
     return cloudinary.uploader.upload(compress_image(source), **kwargs)
 
+def cloudinary_public_id(image_url):
+    """Extrait le public_id Cloudinary depuis une URL (secure_url ou URL optimisee)."""
+    if not image_url or '/upload/' not in image_url:
+        return None
+    try:
+        parts = [p for p in image_url.split('/upload/', 1)[1].split('?')[0].split('/') if p]
+        cleaned = [p for p in parts
+                   if not re.match(r'^v\d+$', p) and ',' not in p and '=' not in p]
+        if not cleaned:
+            return None
+        pid = '/'.join(cleaned)
+        return re.sub(r'\.[a-zA-Z0-9]+$', '', pid)
+    except Exception:
+        return None
+
+def delete_cloudinary_image(image_url):
+    """Supprime une image Cloudinary a partir de son URL (no-op si invalide)."""
+    pid = cloudinary_public_id(image_url)
+    if not pid:
+        return
+    try:
+        cloudinary.uploader.destroy(pid, resource_type='image', invalidate=True)
+        app.logger.info(f"Image Cloudinary supprimee : {pid}")
+    except Exception as e:
+        app.logger.warning(f"Suppression Cloudinary impossible pour {pid}: {e}")
+
 def allowed_gpx_file(filename):
     return '.' in filename and \
            filename.rsplit('.', 1)[1].lower() in ALLOWED_GPX_EXTENSIONS
@@ -1120,9 +1146,10 @@ def delete_gallery(gallery_id):
         
     galleries = load_gallery_data()
     if gallery_id in galleries:
+        deleted_gallery = galleries[gallery_id]
         # Récupérer l'année de la galerie avant suppression
         try:
-            gallery_date = datetime.strptime(galleries[gallery_id]['date'], '%Y-%m-%d')
+            gallery_date = datetime.strptime(deleted_gallery['date'], '%Y-%m-%d')
             year = gallery_date.year
         except (ValueError, KeyError):
             year = 2025  # Valeur par défaut en cas d'erreur
@@ -1143,6 +1170,11 @@ def delete_gallery(gallery_id):
         # Supprimer aussi de galleries.json (search-only)
         remove_gallery_from_search_only(gallery_id)
                 
+        # Nettoyer les images Cloudinary orphelines
+        delete_cloudinary_image(deleted_gallery.get('cover_image'))
+        for photo in deleted_gallery.get('photos', []):
+            delete_cloudinary_image(photo.get('url'))
+        
         clear_gallery_cache()
         flash('Galerie supprimée avec succès', 'success')
         
@@ -1730,12 +1762,15 @@ def edit_project(project_id):
         project['formatted_date'] = format_date(data['date'])
         project['description'] = data['description']
         
+        old_url = project.get('url')
         if 'cover_image' in request.files and request.files['cover_image'].filename:
             file = request.files['cover_image']
             upload_result = upload_image(file)
             project['url'] = upload_result['secure_url']
         
         save_projects(projects)
+        if project.get('url') and project['url'] != old_url:
+            delete_cloudinary_image(old_url)
         return redirect(projects_redirect(project.get('year')))
         
     except Exception as e:
@@ -1753,6 +1788,8 @@ def delete_project(project_id):
         project = next((p for p in projects if p['id'] == project_id), None)
         projects = [p for p in projects if p['id'] != project_id]
         save_projects(projects)
+        if project:
+            delete_cloudinary_image(project.get('url'))
         flash("Projet supprimé avec succès")
         return redirect(projects_redirect(project.get('year') if project else None))
         
@@ -1848,23 +1885,31 @@ def edit_century_memory(memory_id):
             memories = json.load(f)
         
         # Trouver et mettre à jour le souvenir
+        old_url = None
+        new_url = None
         for year in memories.values():
             for memory in year:
                 if memory['id'] == memory_id:
                     memory['title'] = request.form['title']
                     memory['year'] = request.form['year']
                     memory['description'] = request.form['description']
+                    old_url = memory.get('url')
+                    new_url = old_url
                     
                     if 'photo' in request.files and request.files['photo'].filename:
                         file = request.files['photo']
                         upload_result = upload_image(file)
                         memory['url'] = upload_result['secure_url']
                         memory['optimized_url'] = get_optimized_memory_url(upload_result['secure_url'], page_type="centuries")
+                        new_url = memory['url']
                     
                     break
         
         with open('century_memories.json', 'w', encoding='utf-8') as f:
             json.dump(memories, f, ensure_ascii=False, indent=4)
+        
+        if old_url and new_url != old_url:
+            delete_cloudinary_image(old_url)
             
         return redirect(url_for('memories_of_centuries'))
         
@@ -1883,8 +1928,12 @@ def delete_century_memory(memory_id):
         with open('century_memories.json', 'r', encoding='utf-8') as f:
             memories = json.load(f)
         
+        deleted_url = None
         # Supprimer le souvenir
         for year in memories:
+            for m in memories[year]:
+                if m['id'] == memory_id:
+                    deleted_url = m.get('url')
             memories[year] = [m for m in memories[year] if m['id'] != memory_id]
             
         # Supprimer les années vides
@@ -1892,7 +1941,9 @@ def delete_century_memory(memory_id):
         
         with open('century_memories.json', 'w', encoding='utf-8') as f:
             json.dump(memories, f, ensure_ascii=False, indent=4)
-            
+        
+        if deleted_url:
+            delete_cloudinary_image(deleted_url)
         return '', 204
         
     except Exception as e:
@@ -2082,6 +2133,7 @@ def edit_flower():
         flower = flowers[flower_index]
         flower['name'] = request.form.get('name')
         flower['description'] = request.form.get('description')
+        old_image_url = flower.get('image_url')
 
         if 'image' in request.files and request.files['image'].filename:
             file = request.files['image']
@@ -2097,6 +2149,8 @@ def edit_flower():
                                                                     crop='fill')[0]
 
         save_flowers_data(flowers)
+        if old_image_url and flower.get('image_url') != old_image_url:
+            delete_cloudinary_image(old_image_url)
         flower['position'] = flower_index + 1
         return jsonify(flower), 200
 
@@ -2116,9 +2170,12 @@ def delete_flower(flower_id):
         return jsonify({'error': 'Flower not found'}), 404
 
     try:
+        deleted_image_url = flowers[flower_index].get('image_url')
         # Supprimer la fleur de la liste
         flowers.pop(flower_index)
         save_flowers_data(flowers)
+        if deleted_image_url:
+            delete_cloudinary_image(deleted_image_url)
         
         return jsonify({'success': True, 'position': flower_index + 1}), 200
 
@@ -2271,6 +2328,7 @@ def edit_animal(animal_id):
         animal = animals[animal_index]
         animal['name'] = request.form.get('name')
         animal['description'] = request.form.get('description')
+        old_image_url = animal.get('image_url')
 
         if 'image' in request.files and request.files['image'].filename:
             file = request.files['image']
@@ -2286,6 +2344,8 @@ def edit_animal(animal_id):
                                                               crop='fill')[0]
 
         save_animals_data(animals)
+        if old_image_url and animal.get('image_url') != old_image_url:
+            delete_cloudinary_image(old_image_url)
         return jsonify(animal)
         
     except Exception as e:
@@ -2301,8 +2361,11 @@ def delete_animal(animal_id):
         if animal_index is None:
             return jsonify({'error': 'Animal not found'}), 404
 
+        deleted_image_url = animals[animal_index].get('image_url')
         del animals[animal_index]
         save_animals_data(animals)
+        if deleted_image_url:
+            delete_cloudinary_image(deleted_image_url)
 
         return jsonify({'success': True})
     except Exception as e:
@@ -2602,8 +2665,10 @@ def delete_photo(gallery_id, photo_index):
         return redirect(url_for('gallery', gallery_id=gallery_id))
         
     # Supprimer la photo
+    deleted_photo_url = gallery['photos'][photo_index].get('url')
     del gallery['photos'][photo_index]
     save_single_gallery_to_year(gallery_id, gallery)
+    delete_cloudinary_image(deleted_photo_url)
     
     flash('Photo supprimée avec succès')
     return redirect(url_for('gallery', gallery_id=gallery_id))
@@ -3160,6 +3225,9 @@ def upload_inmy_life_photo():
         
         # Vérifier si la page existe déjà dans le tableau "pages"
         page_index = page - 1
+        old_image_url = None
+        if 'pages' in data and isinstance(data['pages'], list) and page_index < len(data['pages']):
+            old_image_url = data['pages'][page_index].get('image')
         
         # Si le format JSON est différent (ancienne structure), adapter
         if 'pages' in data and isinstance(data['pages'], list):
@@ -3187,6 +3255,8 @@ def upload_inmy_life_photo():
         with open('inmy_life_texts.json', 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=4)
         
+        if old_image_url and old_image_url != image_url:
+            delete_cloudinary_image(old_image_url)
         return jsonify({'success': True, 'image_url': image_url})
         
     except Exception as e:
@@ -3295,7 +3365,8 @@ def delete_inmy_life_page():
             return jsonify({'error': 'Page non trouvée'}), 404
         
         # Supprimer la page (index = page_num - 1)
-        data['pages'].pop(page_num - 1)
+        deleted_page = data['pages'].pop(page_num - 1)
+        deleted_image_url = deleted_page.get('image')
         
         # Réorganiser les IDs des pages restantes
         for i, page in enumerate(data['pages']):
@@ -3304,6 +3375,9 @@ def delete_inmy_life_page():
         # Sauvegarder les données
         with open('inmy_life_texts.json', 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=4)
+        
+        if deleted_image_url:
+            delete_cloudinary_image(deleted_image_url)
         
         return jsonify({
             'success': True,
@@ -3346,6 +3420,7 @@ def edit_inmy_life_page():
         data['pages'][page_num - 1]['text'] = text
         
         # Mettre à jour l'image si fournie
+        old_image_url = data['pages'][page_num - 1].get('image')
         if 'image' in request.files and request.files['image'].filename:
             file = request.files['image']
             upload_result = upload_image(file)
@@ -3354,6 +3429,10 @@ def edit_inmy_life_page():
         # Sauvegarder les données
         with open('inmy_life_texts.json', 'w', encoding='utf-8') as f:
             json.dump(data, f, ensure_ascii=False, indent=4)
+        
+        new_image_url = data['pages'][page_num - 1].get('image')
+        if old_image_url and old_image_url != new_image_url:
+            delete_cloudinary_image(old_image_url)
         
         return jsonify({
             'success': True,
@@ -3579,6 +3658,7 @@ def delete_flower_gallery(gallery_id):
         abort(403)
 
     galleries = load_flower_galleries()
+    deleted_gallery = next((g for g in galleries if g['id'] == gallery_id), None)
     before = len(galleries)
     galleries = [g for g in galleries if g['id'] != gallery_id]
 
@@ -3586,6 +3666,10 @@ def delete_flower_gallery(gallery_id):
         flash('Galerie introuvable', 'error')
     else:
         save_flower_galleries(galleries)
+        if deleted_gallery:
+            delete_cloudinary_image(deleted_gallery.get('cover_image'))
+            for photo in deleted_gallery.get('photos', []):
+                delete_cloudinary_image(photo.get('url'))
         flash('Galerie supprimée avec succès', 'success')
         app.logger.info(f"✅ Galerie de fleurs supprimée : {gallery_id}")
 
@@ -3612,6 +3696,7 @@ def edit_flower_gallery(gallery_id):
         gallery['date'] = date
 
     # Mise à jour de l'image de couverture si fournie
+    old_cover_url = gallery.get('cover_image')
     if 'cover_image' in request.files:
         cover_file = request.files['cover_image']
         if cover_file and cover_file.filename and allowed_file(cover_file.filename):
@@ -3623,6 +3708,8 @@ def edit_flower_gallery(gallery_id):
                 flash("Erreur lors de l'upload de l'image", 'warning')
 
     save_flower_galleries(galleries)
+    if gallery.get('cover_image') and gallery['cover_image'] != old_cover_url:
+        delete_cloudinary_image(old_cover_url)
     flash('Galerie mise à jour', 'success')
     return redirect(url_for('flower_gallery', gallery_id=gallery_id))
 
@@ -3650,6 +3737,7 @@ def delete_flower_photo(gallery_id):
         return jsonify({'error': 'Photo introuvable'}), 404
 
     save_flower_galleries(galleries)
+    delete_cloudinary_image(photo_url)
     app.logger.info(f"✅ Photo supprimée de la galerie {gallery_id}")
     return jsonify({'success': True})
 
