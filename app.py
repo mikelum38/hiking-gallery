@@ -890,8 +890,14 @@ def cached_static(filename):
 
 @app.route('/sw.js')
 def sw():
-    """Service worker a la racine : scope '/' pour couvrir tout le site (PWA)."""
-    return send_file('static/sw.js', mimetype='application/javascript')
+    """Service worker a la racine : scope '/' pour couvrir tout le site (PWA).
+    Contenu inline : evite toute dependance au systeme de fichiers (Vercel)."""
+    js = """
+self.addEventListener('install', function (e) { self.skipWaiting(); });
+self.addEventListener('activate', function (e) { e.waitUntil(self.clients.claim()); });
+self.addEventListener('fetch', function () {});
+"""
+    return app.response_class(js, mimetype='application/javascript')
 
 
 # optimisations images cloudinary 
