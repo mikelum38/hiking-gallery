@@ -498,6 +498,10 @@
         <a href="/" class="back-link">
             <i class="fas fa-arrow-left"></i> Retour
         </a>
+
+        <button class="fullscreen-btn" id="fullscreenBtn" aria-label="Plein écran">
+            <i class="fas fa-expand"></i>
+        </button>
         
         <a href="/map" class="nav-btn">
             <i class="fas fa-map"></i> Carte Interactive
@@ -849,6 +853,34 @@
         }
     }
     </style>
+
+    <script>
+    // Bouton plein écran (mobile)
+    (function () {
+        var btn = document.getElementById('fullscreenBtn');
+        if (!btn) return;
+        var supported = document.documentElement.requestFullscreen ||
+                        document.documentElement.webkitRequestFullscreen;
+        if (!supported) { btn.style.display = 'none'; return; }
+
+        btn.addEventListener('click', function () {
+            if (document.fullscreenElement || document.webkitFullscreenElement) {
+                (document.exitFullscreen || document.webkitExitFullscreen).call(document);
+            } else {
+                var req = document.documentElement.requestFullscreen ||
+                          document.documentElement.webkitRequestFullscreen;
+                req.call(document.documentElement).catch(function () {});
+            }
+        });
+
+        document.addEventListener('fullscreenchange', updateIcon);
+        document.addEventListener('webkitfullscreenchange', updateIcon);
+        function updateIcon() {
+            var fs = document.fullscreenElement || document.webkitFullscreenElement;
+            btn.innerHTML = fs ? '<i class="fas fa-compress"></i>' : '<i class="fas fa-expand"></i>';
+        }
+    })();
+    </script>
 </body>
 </html>
     <style>
@@ -1179,6 +1211,10 @@
     </style>
     <style>
     /* Colonne de boutons latérale (transférée des pages années) */
+    .fullscreen-btn {
+        display: none;
+    }
+
     .side-buttons {
         position: fixed;
         right: 20px;
@@ -1256,6 +1292,32 @@
             gap: 0.4rem;
             top: 12px;
             left: 12px;
+        }
+
+        /* Bouton plein écran visible uniquement sur mobile */
+        .fullscreen-btn {
+            display: flex;
+            position: fixed;
+            top: 12px;
+            right: 12px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            color: white;
+            font-size: 0.85rem;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        .fullscreen-btn:active {
+            background: rgba(255, 255, 255, 0.35);
+            transform: scale(1.08);
         }
     }
     </style>
