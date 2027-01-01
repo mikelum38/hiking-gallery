@@ -107,6 +107,14 @@
             color: white;
             text-decoration: none;
         }
+
+        .nav-link.nav-right {
+            left: auto;
+            right: 2rem;
+        }
+        .nav-link.nav-right:hover {
+            transform: translateX(5px);
+        }
         
         .navbar {
             position: absolute;
@@ -327,6 +335,10 @@
             <a class="nav-link" href="/years">
                 <i class="fas fa-home"></i>
                 Accueil
+            </a>
+            <a class="nav-link nav-right" href="/aide">
+                <i class="fas fa-question-circle"></i>
+                Aide
             </a>
         </div>
     </nav>

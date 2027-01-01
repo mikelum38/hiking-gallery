@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mode d'emploi — La galerie</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}">
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            color: #f0ead9;
+            background:
+                radial-gradient(ellipse at 20% 0%, rgba(70, 100, 140, 0.25), transparent 55%),
+                radial-gradient(ellipse at 85% 100%, rgba(120, 90, 50, 0.18), transparent 50%),
+                linear-gradient(160deg, #101820 0%, #1a2430 45%, #141a24 100%);
+            padding: 60px 20px 80px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: rgba(240, 234, 217, 0.7);
+            text-decoration: none;
+            font-size: 0.9rem;
+            margin-bottom: 30px;
+            transition: color 0.3s;
+        }
+        .back-link:hover { color: #e8c96a; }
+
+        header { text-align: center; margin-bottom: 50px; }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 300;
+            font-size: 2.6rem;
+            letter-spacing: 3px;
+            color: #f5f0e1;
+        }
+        h1 .accent {
+            background: linear-gradient(90deg, #d9b25f, #f0d9a0, #d9b25f);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .subtitle {
+            margin-top: 12px;
+            color: rgba(240, 234, 217, 0.6);
+            font-weight: 300;
+            font-size: 1rem;
+        }
+        .divider {
+            width: 120px;
+            height: 1px;
+            margin: 22px auto 0;
+            background: linear-gradient(90deg, transparent, #d9b25f, transparent);
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 14px;
+            padding: 26px 30px;
+            margin-bottom: 22px;
+            backdrop-filter: blur(6px);
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        .section:hover {
+            transform: translateY(-2px);
+            border-color: rgba(217, 178, 95, 0.35);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-weight: 400;
+            font-size: 1.35rem;
+            color: #e8c96a;
+            margin-bottom: 14px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        h2 i { font-size: 1rem; opacity: 0.8; }
+
+        p, li { font-weight: 300; line-height: 1.75; font-size: 0.95rem; color: rgba(240,234,217,0.85); }
+        ul { list-style: none; padding-left: 4px; }
+        li { padding-left: 22px; position: relative; margin-bottom: 8px; }
+        li::before {
+            content: '▸';
+            position: absolute;
+            left: 4px;
+            color: #d9b25f;
+        }
+
+        .links a {
+            color: #e8c96a;
+            text-decoration: none;
+            border-bottom: 1px dashed rgba(232, 201, 106, 0.5);
+        }
+        .links a:hover { border-bottom-style: solid; }
+
+        .tag {
+            display: inline-block;
+            font-size: 0.72rem;
+            font-weight: 500;
+            letter-spacing: 0.5px;
+            padding: 3px 10px;
+            border-radius: 20px;
+            background: rgba(217, 178, 95, 0.12);
+            border: 1px solid rgba(217, 178, 95, 0.3);
+            color: #e8c96a;
+            margin-left: 8px;
+            vertical-align: middle;
+        }
+
+        .dot {
+            display: inline-block;
+            width: 10px; height: 10px;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+        .dot.green { background: #6fbf73; }
+        .dot.yellow { background: #e8c96a; }
+        .dot.blue { background: #6aa8e8; }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            color: rgba(240,234,217,0.4);
+            font-size: 0.8rem;
+            font-weight: 300;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            .section { padding: 20px 18px; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <a href="/" class="back-link"><i class="fas fa-arrow-left"></i> Retour à l'accueil</a>
+
+    <header>
+        <h1>Mode <span class="accent">d'emploi</span></h1>
+        <p class="subtitle">Tout ce qu'il faut savoir pour explorer la galerie</p>
+        <div class="divider"></div>
+    </header>
+
+    <div class="section">
+        <h2><i class="fas fa-compass"></i>Par où commencer ?</h2>
+        <p>La page d'accueil <strong>"La roue du temps"</strong> est le point de départ : cliquez sur une année pour plonger dans les souvenirs de cette saison. Les boutons de droite donnent accès aux grandes sections du site, et la recherche en bas à droite permet de retrouver une sortie par son nom ou son lieu.</p>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-calendar-alt"></i>Les années et les mois</h2>
+        <ul>
+            <li>Chaque <strong>année</strong> regroupe ses randonnées par <strong>mois</strong>.</li>
+            <li>Sur mobile ou écran étroit, faites <strong>glisser horizontalement</strong> la rangée de mois, ou utilisez les flèches sur les côtés.</li>
+            <li>Chaque sortie est présentée sous forme de <strong>vignette</strong> : cliquez dessus pour ouvrir la galerie photo.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-images"></i>Les galeries photo</h2>
+        <ul>
+            <li>Une galerie rassemble les photos d'une sortie, avec sa date, son lieu et sa description.</li>
+            <li>Les photos se parcourent en <strong>plein écran</strong> : flèches du clavier, clic ou balayage pour naviguer.</li>
+            <li>Le badge coloré indique le type de sortie :
+                <span class="dot green"></span>randonnée
+                <span class="dot yellow"></span>vélo (cols)
+                <span class="dot blue"></span>neige (ski, raquettes)
+            </li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-map-marked-alt"></i>La carte interactive</h2>
+        <p>La <a href="/map" class="links">carte</a> géolocalise toutes les sorties : chaque pastille est un point de départ. Les filtres latéraux permettent de n'afficher que certaines années ou activités, et les traces GPX des randonnées peuvent être affichées directement sur la carte.</p>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-project-diagram"></i>Les projets</h2>
+        <p>Au-delà des sorties à la journée, la section <strong>Projets</strong> présente les voyages et expéditions de l'année (treks, séjours en montagne…). Chaque projet a sa propre page, accessible depuis la page de l'année correspondante.</p>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-leaf"></i>Les autres sections</h2>
+        <ul>
+            <li><strong>Carnets d'altitude</strong> : récits et carnets de voyage.</li>
+            <li><strong>Flower Power</strong> : la galerie botanique des fleurs de montagne.</li>
+            <li><strong>Fleurs &amp; Animaux</strong> : les espèces rencontrées sur les sentiers.</li>
+            <li><strong>Souvenirs</strong> : les photos et moments qui ont marqué le parcours.</li>
+            <li><strong>In My Life</strong> : un album personnel, page après page.</li>
+            <li><strong>Vol ULM</strong> : les photos prises depuis les airs.</li>
+            <li><strong>Archives</strong> : les souvenirs les plus anciens du site.</li>
+            <li><strong>Statistiques</strong> : les chiffres de l'aventure (kilomètres, dénivelé, sorties par année et par activité).</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-search"></i>La recherche</h2>
+        <p>Le bouton <strong>Recherche</strong> (en bas à droite) permet de trouver une sortie par son nom, son lieu ou sa description — essayez "portetta", "valloire" ou "grand rocher". Les résultats mènent directement à la galerie correspondante.</p>
+    </div>
+
+    <div class="section">
+        <h2><i class="fas fa-music"></i>Petites astuces</h2>
+        <ul>
+            <li>Certaines pages proposent un <strong>fond musical</strong> : cliquez sur le bouton rond en bas à gauche (le navigateur demande toujours un premier clic avant de jouer du son).</li>
+            <li>Sur la carte, les marqueurs peuvent être <strong>déplacés</strong> pour corriger une position.</li>
+            <li>En cas de doute sur une photo ou une sortie, la <strong>recherche</strong> est souvent le chemin le plus rapide.</li>
+        </ul>
+    </div>
+
+    <footer>
+        La roue du temps — une vie de randonnées, à pied, à vélo et sous la neige.
+    </footer>
+</div>
+</body>
+</html>

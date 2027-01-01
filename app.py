@@ -1084,6 +1084,11 @@ def dreams():
    return render_template('dreams.html', dev_mode=app.config['DEV_MODE'], optimized_url=optimized_url)
 
 
+@app.route('/aide')
+def aide():
+    return render_template('aide.html')
+
+
 @app.route('/upload_photos/<gallery_id>', methods=['POST'])
 def upload_photos(gallery_id):
     app.logger.info(f"Début de l'upload pour gallery_id: {gallery_id}")
