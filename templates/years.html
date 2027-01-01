@@ -1136,6 +1136,12 @@
             box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
         }
 
+        /* En plein écran, plus de barre navigateur : la grille redescend */
+        html:fullscreen .mobile-nav,
+        html:-webkit-full-screen .mobile-nav {
+            bottom: 16px;
+        }
+
         .mobile-nav a {
             display: flex;
             flex-direction: column;
